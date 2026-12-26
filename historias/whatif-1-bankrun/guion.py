@@ -1,0 +1,22 @@
+import json
+c=lambda a,b=None:dict(de=a,a=b or a)
+G=dict(id="whatif-1-bankrun",serie="What If",titulo="What If Everyone Wants Their Cash Today?",
+descripcion="What would happen if everyone in the US asked for their bank money on the same day? One bank found out in March 2023.\n\nOn screen: US commercial banks held $3.1 trillion in cash assets against $20.0 trillion in deposits (week ending Dec 9, 2026), about $16 per $100. US deposit insurance covers $250,000 per depositor, per insured bank, for each account ownership category.\n\nSources:\nFederal Reserve H.8, Dec 18, 2026: https://www.federalreserve.gov/releases/h8/current/\nFederal Reserve, review of Silicon Valley Bank, Apr 28, 2023: https://www.federalreserve.gov/publications/2023-April-SVB-Key-Takeaways.htm\nFDIC, Mar 29, 2023 ($42 billion in one day): https://www.fdic.gov/news/speeches/2023/spmar2923.html\nCNBC, Mar 28, 2023 ($175 billion in deposits): https://www.cnbc.com/2023/03/28/svb-customers-tried-to-pull-nearly-all-deposits-in-two-days-barr-says.html\nFDIC, deposit insurance: https://fdic.gov/resources\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+comentario="Everyone runs to the bank. A: run faster. B: stay on the couch.",etiquetas=["money","banks","economy"],
+voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(semilla=31,raiz=43,bpm=130),silencios=[["f",2.0,"g",.4],["h",.8,"h",1.9]],
+miniatura=dict(dibujo="mini",lineas=["EVERYONE","AT ONCE"],resalta=1,y=170),
+fin=dict(pregunta="Everyone runs|to the bank. You?",A="Run faster",B="Stay on the couch",voz="Comment A or B.",seg=2.6,tras=.3),
+lineas=[
+ dict(id="a",voz="N",texto="What if everyone in America asked for their cash, today?",sub="What if everyone in America asked for their cash today?",efectos=[["silbido",0,.8,.3],["papel",.3,2.4,.16]],plano=dict(dibujo="estampida",p={},**c([540,1010,1.0],[600,1050,1.12]))),
+ dict(id="b",voz="K",texto="Easy. Mine is in the vault, with my name on it.",efectos=[["pop",0]],plano=dict(dibujo="camara",p={},**c([540,1010,1.0],[540,1040,1.08]))),
+ dict(id="c",voz="D",texto="For every hundred dollars in deposits, American banks hold about sixteen in cash.",sub="For every $100 in deposits, US banks hold about $16 in cash.",efectos=[["silbido",1.7,.9,.28],["caja",2.6]],plano=dict(dibujo="cien",p=dict(t0=1.7),**c([540,1000,1.0],[540,1010,1.04]))),
+ dict(id="d",voz="K",texto="Where is the rest?",efectos=[["boing",0]],plano=dict(dibujo="vacio",p={},**c([540,1080,1.05],[540,1100,1.18]))),
+ dict(id="e",voz="D",texto="In your neighbor's house. And his car.",despues=.3,efectos=[["pop",.05],["pop",.25,.3,520],["pop",.5,.3,620]],plano=dict(dibujo="barrio",p={},**c([540,1010,1.0],[540,1020,1.05]))),
+ dict(id="f",voz="N",texto="Most days, that works fine. Then came March ninth, twenty twenty-three.",sub="Most days, that works fine. Then came March 9 2023.",despues=.3,efectos=[["papel",1.6,.5,.2],["pum",2.0,.8]],plano=dict(dibujo="fecha",p=dict(t0=1.7),**c([540,1000,1.0],[540,1010,1.1]))),
+ dict(id="g",voz="N",texto="Silicon Valley Bank lost forty-two billion dollars in one day. And a hundred billion more was lining up for the next.",sub="Silicon Valley Bank lost $42 billion in one day. And $100 billion more was lining up for the next.",efectos=[["silbido",1.0,1.2,.3],["pum",2.2,.5],["silbido",3.7,1.2,.35],["pum",4.9,.7]],plano=dict(dibujo="fuga",p=dict(t1=1.0,t2=3.8),**c([540,1010,1.0],[540,1010,1.04]))),
+ dict(id="h",voz="N",texto="By Friday, it was closed.",despues=.4,efectos=[["mazo",.95]],plano=dict(dibujo="cerrado",p=dict(t0=1.0),**c([540,1030,1.0],[540,1060,1.12]))),
+ dict(id="i",voz="K",texto="That's it. Mine goes under the mattress.",efectos=[["boing",.6]],plano=dict(dibujo="colchon",p={},**c([540,1050,1.05],[540,1050,1.14]))),
+ dict(id="j",voz="D",texto="Relax. In the US, deposits are insured. Up to two hundred fifty thousand dollars per person, per bank.",sub="Relax. In the US, deposits are insured. Up to $250,000 per person, per bank.",efectos=[["pop",.1],["caja",2.6]],plano=dict(dibujo="paraguas",p={},**c([540,1010,1.0],[540,1010,1.04]))),
+ dict(id="k",voz="D",texto="Since nineteen thirty-three, nobody has lost a penny of insured money.",sub="Since 1933, nobody has lost a penny of insured money.",efectos=[["teclas",.3,1.2,.18],["mensaje",1.7]],plano=dict(dibujo="paraguas",p=dict(anios=1),**c([540,1010,1.04],[540,1010,1.08]))),
+])
+json.dump(G,open("guion.json","w"),ensure_ascii=False,indent=1)
