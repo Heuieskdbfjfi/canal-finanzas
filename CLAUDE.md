@@ -18,7 +18,7 @@ Canal de YouTube Shorts en inglés: https://www.youtube.com/@NickelVsDime. Finan
 - No escribir «Claude» ni «Anthropic» en el canal. Títulos sin engaño, nada copiado, sin bots ni visitas compradas.
 - No gastar dinero sin permiso. Contraseñas y códigos, siempre él. No inventar datos ni prometer visitas o dinero.
 - No tocar nada de Las Tres y Diez. Comprobar el nombre del canal antes de programar.
-- Primer vídeo en privado y esperar el «sí» de Artur. Después, publicar sin preguntar dentro de estas normas.
+- **Artur ya dio el «sí» (26-12-2026):** publicar sin preguntar, dentro de estas normas.
 
 ## Hacer un vídeo
 `bash instalar.sh` → escribir `historias/<id>/guion.py` y `escenas.py` (copiar la forma de oops-1-typo) → `python3 kit/historia.py <id> todo` → mirar `hoja` y miniatura, pasar `asr2.py`, volumen cerca de -14 LUFS. De uno en uno.
@@ -26,9 +26,10 @@ Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada 
 
 ## Cuando Artur escriba «haz vídeos» o «vídeos finanzas»
 1. **Estadísticas:** Buffer `list_posts` con `includeMetrics` del canal; completar con YouTube Studio en el navegador de la app si hace falta. Una fila por vídeo en `datos/estadisticas.csv` y lo aprendido en `datos/aprendizajes.md`. Con menos de 10 vídeos o menos de 48 h publicados, no sacar conclusiones.
-2. **Ideas nuevas** que no repitan historia, giro ni estructura (`datos/publicados.json`). Comprobar los datos antes de escribir.
+2. **Aprender de los datos** (encargo de Artur, 26-12-2026): elegir temas, ganchos y series según lo que mejor funcionó antes; repetir lo que retiene, no la misma historia, y dejar uno de cada cuatro vídeos para probar algo nuevo. Decir siempre en qué dato se basa.
+   **Ideas nuevas** que no repitan historia, giro ni estructura (`datos/publicados.json`). Comprobar los datos antes de escribir.
 3. **Hacer los vídeos que falten para cubrir los dos días siguientes**, de series distintas, y revisarlos.
-4. `bash kit/subir.sh <id>`, Buffer `upload_asset` con el enlace y `create_post`. Poner la miniatura en YouTube Studio cuando esté publicado (Buffer no la pone).
+4. `bash kit/subir.sh <id>`, Buffer `upload_asset` con el enlace y `create_post`. Poner la miniatura en YouTube Studio cuando esté publicado (Buffer no la pone), y escribir el primer comentario con las opciones A y B (campo `comentario` del guion) desde youtube.com, con la cuenta Nickel vs Dime. Al empezar cada encargo, hacerlo con los que ya hayan salido y no lo tengan.
 5. Guardar: `publicados.json`, `git add -A`, commit y push a main. Contar en pocas líneas qué sale, a qué hora y qué cambia. Los lunes, añadir un resumen corto de la semana.
 «estadísticas» = solo el paso 1. «para» = no publicar más: borrar de Buffer lo programado y no publicado de este canal, y decirlo.
 

@@ -3,23 +3,36 @@
   "id": "oops-1-typo",
   "serie": "Expensive Oops",
   "titulo": "One Typo Cost $330 Million",
-  "youtube": "sm18P-pASao",
   "buffer": "6b2f92c21190b2fe84fa8043",
-  "estado": "privado, esperando el sí de Artur",
-  "giro": "el ordenador no deja cancelar"
+  "estado": "publicado 2026-12-26 15:25; miniatura y primer comentario puestos",
+  "giro": "el ordenador no deja cancelar",
+  "youtube": "sm18P-pASao"
  },
  {
   "id": "pays-1-costco",
   "serie": "Who's Paying?",
   "titulo": "How Costco Survives a $1.50 Hot Dog",
-  "estado": "hecho, sin programar",
-  "giro": "se paga por entrar"
+  "buffer": "6b2fd0d63b7750b7ea063026",
+  "estado": "programado 2026-12-27 21:00; falta miniatura y primer comentario",
+  "giro": "se paga por entrar",
+  "youtube": null
  },
  {
   "id": "pick-1-1000",
   "serie": "Pick One",
   "titulo": "$1,000 Now or $100 a Month?",
-  "estado": "hecho, sin programar",
-  "giro": "importa quién paga"
+  "buffer": "6b2fd0d673b72b98a426caf0",
+  "estado": "programado 2026-12-28 21:00; falta miniatura y primer comentario",
+  "giro": "importa quién paga",
+  "youtube": null
+ },
+ {
+  "id": "whatif-1-bankrun",
+  "serie": "What If",
+  "titulo": "What If Everyone Wants Their Cash Today?",
+  "buffer": "6b2fd2411190b2fe841152ee",
+  "estado": "programado 2026-12-29 21:00; falta miniatura y primer comentario",
+  "giro": "el dinero está en casa del vecino",
+  "youtube": null
  }
 ]
