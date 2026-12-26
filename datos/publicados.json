@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "id": "oops-1-typo",
+  "serie": "Expensive Oops",
+  "titulo": "One Typo Cost $330 Million",
+  "youtube": "sm18P-pASao",
+  "buffer": "6b2f92c21190b2fe84fa8043",
+  "estado": "privado, esperando el sí de Artur",
+  "giro": "el ordenador no deja cancelar"
+ },
+ {
+  "id": "pays-1-costco",
+  "serie": "Who's Paying?",
+  "titulo": "How Costco Survives a $1.50 Hot Dog",
+  "estado": "hecho, sin programar",
+  "giro": "se paga por entrar"
+ },
+ {
+  "id": "pick-1-1000",
+  "serie": "Pick One",
+  "titulo": "$1,000 Now or $100 a Month?",
+  "estado": "hecho, sin programar",
+  "giro": "importa quién paga"
+ }
+]

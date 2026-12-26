@@ -1,0 +1,494 @@
+{
+ "id": "pick-1-1000",
+ "serie": "Pick One",
+ "titulo": "$1,000 Now or $100 a Month?",
+ "descripcion": "A: $1,000 today. B: $100 a month for one year ($1,200 in total). Which one is worth more?\n\nHow we did the math: 12 monthly payments of $100, the first one a month from now, are worth exactly $1,000 today at about 35% a year (2.92% a month). Below that rate, B is worth more on paper. Taxes and inflation are left out.\n\nSource:\nFederal Reserve (US), G.19 Consumer Credit, Dec 7, 2026. Credit card accounts assessed interest, Q3 2026: 22.36%. https://www.federalreserve.gov/releases/g19/current/\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "A: $1,000 today. B: $100 a month for a year. Which one, and why?",
+ "etiquetas": [
+  "money",
+  "math",
+  "finance"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "semilla": 23,
+  "raiz": 50,
+  "bpm": 108
+ },
+ "silencios": [
+  [
+   "h",
+   2.2,
+   "i",
+   0.6
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "$1,000 OR",
+   "$100 x 12"
+  ],
+  "resalta": 1,
+  "y": 250
+ },
+ "fin": {
+  "pregunta": "So, final answer?",
+  "A": "$1,000 today",
+  "B": "$100 a month",
+  "voz": "Comment A or B.",
+  "seg": 2.6,
+  "tras": 0.3
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "One thousand dollars today. Or, one hundred a month, for a year. Pick one.",
+   "sub": "$1,000 today. Or $100 a month, for a year. Pick one.",
+   "efectos": [
+    [
+     "pum",
+     0.05,
+     0.5
+    ],
+    [
+     "pop",
+     1.6
+    ],
+    [
+     "caja",
+     3.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "puertas",
+    "p": {
+     "tb": 1.5
+    },
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1030,
+     1.07
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "K",
+   "texto": "A! Cash. Now. Next question.",
+   "efectos": [
+    [
+     "papel",
+     0,
+     1.6,
+     0.16
+    ],
+    [
+     "boing",
+     0.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "cogeA",
+    "p": {},
+    "de": [
+     540,
+     1030,
+     1.05
+    ],
+    "a": [
+     540,
+     1050,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "D",
+   "texto": "B pays twelve hundred. That's two hundred more, for waiting.",
+   "sub": "B pays $1,200. That's $200 more, for waiting.",
+   "efectos": [
+    [
+     "pop",
+     0.2,
+     0.15,
+     360
+    ],
+    [
+     "pop",
+     0.32,
+     0.15,
+     390
+    ],
+    [
+     "pop",
+     0.44,
+     0.15,
+     420
+    ],
+    [
+     "pop",
+     0.56,
+     0.15,
+     450
+    ],
+    [
+     "pop",
+     0.6799999999999999,
+     0.15,
+     480
+    ],
+    [
+     "pop",
+     0.8,
+     0.15,
+     510
+    ],
+    [
+     "pop",
+     0.9199999999999999,
+     0.15,
+     540
+    ],
+    [
+     "pop",
+     1.04,
+     0.15,
+     570
+    ],
+    [
+     "pop",
+     1.16,
+     0.15,
+     600
+    ],
+    [
+     "pop",
+     1.28,
+     0.15,
+     630
+    ],
+    [
+     "pop",
+     1.4,
+     0.15,
+     660
+    ],
+    [
+     "pop",
+     1.5199999999999998,
+     0.15,
+     690
+    ],
+    [
+     "caja",
+     1.7
+    ]
+   ],
+   "plano": {
+    "dibujo": "cuentaB",
+    "p": {
+     "t0": 0.2,
+     "paso": 0.12
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "K",
+   "texto": "But I can make my thousand grow.",
+   "sub": "But I can make my $1,000 grow.",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "corte",
+    "p": {
+     "cerca": 1
+    },
+    "de": [
+     540,
+     1040,
+     1.05
+    ],
+    "a": [
+     540,
+     1050,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "D",
+   "texto": "Sure. By about thirty-five percent a year. That's what it takes to match B.",
+   "sub": "Sure. By about 35% a year. That's what it takes to match B.",
+   "efectos": [
+    [
+     "silbido",
+     0.7,
+     0.9,
+     0.25
+    ],
+    [
+     "pum",
+     1.75,
+     0.45
+    ]
+   ],
+   "plano": {
+    "dibujo": "corte",
+    "p": {
+     "t0": 0.7,
+     "cara": "panic"
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "Even the average American credit card with debt on it charges about twenty-two.",
+   "sub": "Even the average US credit card with debt on it charges about 22%.",
+   "efectos": [
+    [
+     "pop",
+     0.35
+    ],
+    [
+     "pop",
+     0.85
+    ]
+   ],
+   "plano": {
+    "dibujo": "tarjeta",
+    "p": {},
+    "de": [
+     540,
+     990,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "K",
+   "texto": "So B wins. Fine.",
+   "despues": 0.3,
+   "efectos": [
+    [
+     "boing",
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "tarjeta",
+    "p": {
+     "cerca": 1,
+     "cara": "flat"
+    },
+    "de": [
+     400,
+     1140,
+     1.25
+    ],
+    "a": [
+     380,
+     1150,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "On paper. But what if the payments stop, after month six?",
+   "sub": "On paper. But what if the payments stop after month 6?",
+   "efectos": [
+    [
+     "silbido",
+     2.6,
+     0.7,
+     0.35
+    ]
+   ],
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "huye",
+    "p": {
+     "mes": 6,
+     "corre": 2.6
+    },
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "D",
+   "texto": "B needs ten payments just to catch up with A.",
+   "sub": "B needs 10 payments just to catch up with A.",
+   "efectos": [
+    [
+     "pop",
+     0.1,
+     0.15,
+     360
+    ],
+    [
+     "pop",
+     0.30000000000000004,
+     0.15,
+     390
+    ],
+    [
+     "pop",
+     0.5,
+     0.15,
+     420
+    ],
+    [
+     "pop",
+     0.7000000000000001,
+     0.15,
+     450
+    ],
+    [
+     "pop",
+     0.9,
+     0.15,
+     480
+    ],
+    [
+     "pop",
+     1.1,
+     0.15,
+     510
+    ],
+    [
+     "pop",
+     1.3000000000000003,
+     0.15,
+     540
+    ],
+    [
+     "pop",
+     1.5000000000000002,
+     0.15,
+     570
+    ],
+    [
+     "pop",
+     1.7000000000000002,
+     0.15,
+     600
+    ],
+    [
+     "pop",
+     1.9000000000000001,
+     0.15,
+     630
+    ],
+    [
+     "caja",
+     2.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "empate",
+    "p": {
+     "vel": 5
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "So the real question isn't the math. It's how much you trust whoever is paying.",
+   "sub": "So the real question isn't the math. It's how much you trust whoever is paying.",
+   "efectos": [
+    [
+     "pop",
+     1.8
+    ]
+   ],
+   "plano": {
+    "dibujo": "puertas",
+    "p": {
+     "tb": -9
+    },
+    "de": [
+     540,
+     1000,
+     1.05
+    ],
+    "a": [
+     640,
+     1010,
+     1.2
+    ]
+   }
+  }
+ ]
+}

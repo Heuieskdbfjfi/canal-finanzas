@@ -1,0 +1,488 @@
+{
+ "id": "pays-1-costco",
+ "serie": "Who's Paying?",
+ "titulo": "How Costco Survives a $1.50 Hot Dog",
+ "descripcion": "Costco (US) has sold its hot dog and soda combo for $1.50 since 1985. So where does the money come from?\n\nOn screen: fiscal year 2026 (52 weeks ended August 30, 2026). \"Kept\" is net sales minus merchandise costs and operating expenses, before membership fees.\n\nSources:\nCostco fiscal 2026 results: https://finviz.com/news/395411/costco-wholesale-corporation-reports-fourth-quarter-and-fiscal-year-2026-operating-results\nThe Spokesman-Review, Mar 19, 2026 (245 million combos in fiscal 2025): https://www.spokesman.com/stories/2026/mar/19/will-costcos-famous-hot-dog-combo-stay-at-150-ceo-\nFortune, Jul 4, 2026 ($1.50 since 1985): https://fortune.com/article/costco-hotdog-price-always-1-50-ceo-says/\nMoney ($65 membership): https://money.com/costco-prices-unchanged-for-years/\n\nEducational content. Not financial advice. Not affiliated with Costco.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "Would you pay $65 a year just to shop? A: take my money. B: no way.",
+ "etiquetas": [
+  "money",
+  "business",
+  "costco"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "semilla": 11,
+  "raiz": 45,
+  "bpm": 124
+ },
+ "silencios": [
+  [
+   "e",
+   0.9,
+   "f",
+   0.5
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "$1.50",
+   "FOREVER?"
+  ],
+  "resalta": 0,
+  "y": 170
+ },
+ "fin": {
+  "pregunta": "$65 a year|just to shop?",
+  "A": "Take my money",
+  "B": "No way",
+  "voz": "Comment A or B.",
+  "seg": 2.6,
+  "tras": 0.3
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "This hot dog has cost one dollar fifty since nineteen eighty-five.",
+   "efectos": [
+    [
+     "silbido",
+     0
+    ],
+    [
+     "caja",
+     0.65
+    ],
+    [
+     "teclas",
+     2.0,
+     1.0,
+     0.18
+    ]
+   ],
+   "sub": "This hot dog has cost $1.50 since 1985.",
+   "plano": {
+    "dibujo": "perrito",
+    "p": {
+     "precio": 0.7,
+     "anio": 1.9
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     540,
+     940,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "K",
+   "texto": "They must be terrible at math.",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "tonto",
+    "p": {},
+    "de": [
+     430,
+     1080,
+     1.1
+    ],
+    "a": [
+     430,
+     1080,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "D",
+   "texto": "They sold two hundred forty-five million of them in one year.",
+   "sub": "They sold 245 million of them in one year.",
+   "efectos": [
+    [
+     "silbido",
+     0,
+     0.6,
+     0.25
+    ],
+    [
+     "pop",
+     0.5,
+     0.16,
+     380
+    ],
+    [
+     "pop",
+     0.67,
+     0.16,
+     420
+    ],
+    [
+     "pop",
+     0.8400000000000001,
+     0.16,
+     460
+    ],
+    [
+     "pop",
+     1.01,
+     0.16,
+     500
+    ],
+    [
+     "pop",
+     1.1800000000000002,
+     0.16,
+     540
+    ],
+    [
+     "pop",
+     1.35,
+     0.16,
+     380
+    ],
+    [
+     "pop",
+     1.52,
+     0.16,
+     420
+    ],
+    [
+     "pop",
+     1.6900000000000002,
+     0.16,
+     460
+    ],
+    [
+     "pop",
+     1.86,
+     0.16,
+     500
+    ],
+    [
+     "pop",
+     2.0300000000000002,
+     0.16,
+     540
+    ],
+    [
+     "pop",
+     2.2,
+     0.16,
+     380
+    ],
+    [
+     "pop",
+     2.37,
+     0.16,
+     420
+    ]
+   ],
+   "plano": {
+    "dibujo": "lluvia",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1040,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Take a hundred dollars of sales at Costco. Eighty-nine pays for the stuff. Nine runs the stores. They keep less than two.",
+   "sub": "Take $100 of sales at Costco. $89 pays for the stuff. $9 runs the stores. They keep less than $2.",
+   "efectos": [
+    [
+     "pum",
+     1.95,
+     0.45
+    ],
+    [
+     "pop",
+     4.5
+    ],
+    [
+     "pop",
+     5.65,
+     0.3,
+     700
+    ]
+   ],
+   "plano": {
+    "dibujo": "cien",
+    "p": {
+     "ks": [
+      1.9,
+      4.45,
+      5.6
+     ]
+    },
+    "de": [
+     540,
+     980,
+     1.0
+    ],
+    "a": [
+     560,
+     1000,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "K",
+   "texto": "Two bucks? How are they still open?",
+   "sub": "$2? How are they still open?",
+   "efectos": [
+    [
+     "boing",
+     0
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "cien",
+    "p": {
+     "cerca": 1
+    },
+    "de": [
+     540,
+     1040,
+     1.05
+    ],
+    "a": [
+     540,
+     1060,
+     1.14
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "D",
+   "texto": "Check your wallet.",
+   "efectos": [
+    [
+     "papel",
+     0.8,
+     0.5,
+     0.18
+    ],
+    [
+     "caja",
+     1.0
+    ]
+   ],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "cartera",
+    "p": {
+     "sale": [
+      [
+       0.9,
+       0
+      ],
+      [
+       1.3,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     1040,
+     1.0
+    ],
+    "a": [
+     560,
+     1000,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Members paid five point nine billion dollars in one year. Not for food. For permission to walk in.",
+   "sub": "Members paid $5.9 billion in one year. Not for food. For permission to walk in.",
+   "efectos": [
+    [
+     "silbido",
+     0
+    ],
+    [
+     "caja",
+     1.6
+    ],
+    [
+     "error",
+     3.0,
+     0.1
+    ],
+    [
+     "mensaje",
+     4.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "puerta",
+    "p": {
+     "abre": [
+      [
+       4.6,
+       0
+      ],
+      [
+       5.1,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "D",
+   "texto": "That equals about half of the company's operating profit.",
+   "efectos": [
+    [
+     "pum",
+     1.2,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "mitad",
+    "p": {},
+    "de": [
+     540,
+     980,
+     1.0
+    ],
+    "a": [
+     560,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h2",
+   "voz": "D",
+   "texto": "The hot dog just keeps you coming back.",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "lluvia",
+    "p": {},
+    "de": [
+     540,
+     1060,
+     1.25
+    ],
+    "a": [
+     540,
+     1100,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "K",
+   "texto": "So I pay them, to let me pay them?",
+   "sub": "So I pay them to let me pay them?",
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "kayak",
+    "p": {
+     "cara": "mad"
+    },
+    "de": [
+     430,
+     1100,
+     1.15
+    ],
+    "a": [
+     400,
+     1120,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "D",
+   "texto": "And you came for a hot dog, and left with a kayak.",
+   "sub": "And you came for a hot dog and left with a kayak.",
+   "efectos": [
+    [
+     "boing",
+     1.4
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "kayak",
+    "p": {
+     "cara": "happy"
+    },
+    "de": [
+     540,
+     980,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.05
+    ]
+   }
+  }
+ ]
+}

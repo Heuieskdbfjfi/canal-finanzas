@@ -1,4 +1,4 @@
-# Nickel vs Dime — manual del canal (borrador del 26-12-2026; se completa al conectar Buffer y GitHub)
+# Nickel vs Dime — manual del canal (26-12-2026)
 Canal de YouTube Shorts en inglés: https://www.youtube.com/@NickelVsDime. Finanzas para gente normal, contadas como comedia. Dueño: Artur (Madrid). Háblale en español de España, claro, corto y sin tecnicismos.
 
 ## La base de todo (Artur, 26-12-2026)
@@ -23,3 +23,22 @@ Canal de YouTube Shorts en inglés: https://www.youtube.com/@NickelVsDime. Finan
 ## Hacer un vídeo
 `bash instalar.sh` → escribir `historias/<id>/guion.py` y `escenas.py` (copiar la forma de oops-1-typo) → `python3 kit/historia.py <id> todo` → mirar `hoja` y miniatura, pasar `asr2.py`, volumen cerca de -14 LUFS. De uno en uno.
 Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada día.
+
+## Cuando Artur escriba «haz vídeos» o «vídeos finanzas»
+1. **Estadísticas:** Buffer `list_posts` con `includeMetrics` del canal; completar con YouTube Studio en el navegador de la app si hace falta. Una fila por vídeo en `datos/estadisticas.csv` y lo aprendido en `datos/aprendizajes.md`. Con menos de 10 vídeos o menos de 48 h publicados, no sacar conclusiones.
+2. **Ideas nuevas** que no repitan historia, giro ni estructura (`datos/publicados.json`). Comprobar los datos antes de escribir.
+3. **Hacer los vídeos que falten para cubrir los dos días siguientes**, de series distintas, y revisarlos.
+4. `bash kit/subir.sh <id>`, Buffer `upload_asset` con el enlace y `create_post`. Poner la miniatura en YouTube Studio cuando esté publicado (Buffer no la pone).
+5. Guardar: `publicados.json`, `git add -A`, commit y push a main. Contar en pocas líneas qué sale, a qué hora y qué cambia. Los lunes, añadir un resumen corto de la semana.
+«estadísticas» = solo el paso 1. «para» = no publicar más: borrar de Buffer lo programado y no publicado de este canal, y decirlo.
+
+## Publicar
+- Buffer: organización 6b2ed68683bf5bf96a63a941, canal **6b2f916301be4a856c057b96 (Nickel vs Dime)**. Mirar el nombre con `list_channels` antes de programar; el otro canal es de terror y no se toca.
+- `create_post`: schedulingType automatic, mode customScheduled, type short, categoryId 27, madeForKids false, isAiGenerated true, privacy public. Texto = descripción + tres etiquetas.
+- Buffer gratis: 1 Short cada 24 h por canal y 10 en cola; para dos al día, plan de pago de 5-6 $ al mes, solo con permiso de Artur. Sin miniatura ni primer comentario.
+- **Hora:** 21:00 de Madrid (15:00 en Nueva York). Es una apuesta inicial, se cambia cuando haya datos.
+- Canal en YouTube: UCCIS883xcYd4ED3S0w2NL8Q. Metricool está ocupado por el otro canal.
+- Foto y banner: `marca/`. Los vídeos se dejan en la rama `subidas` hasta que estén publicados.
+
+## Dinero (ayuda de YouTube, 25-12-2026)
+Desde el 1-2-2027: 1.000 suscriptores y además 8.000 horas en 365 días o 20 millones de visitas de Shorts en 90 días; y para cobrar por Shorts cada mes, 10 millones en los últimos 90 días. Después de los diez primeros Shorts, proponer un vídeo largo por semana.
