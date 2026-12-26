@@ -149,8 +149,9 @@ def parte(c,s,sz,an):
 def final(t,preg,A,B,cta="Comment A or B"):
     """A arriba con Nickel, B abajo con Dime."""
     s=C.ImageSurface(C.FORMAT_RGB24,W,H); c=C.Context(s); c.set_source_rgb(*INK); c.paint()
-    L_=[x for q in preg.split("|") for x in parte(c,q,84,900)]
-    for i,q in enumerate(L_): txt(c,q,540,330-(len(L_)-1)*48+i*98,84,WHITE)
+    zq=84;L_=[x for q in preg.split("|") for x in parte(c,q,zq,930)]
+    while len(L_)>2 and zq>58: zq-=3;L_=[x for q in preg.split("|") for x in parte(c,q,zq,930)]
+    for i,q in enumerate(L_): txt(c,q,540,330-(len(L_)-1)*48+i*98,zq,WHITE)
     for i,(k,tx,col,who) in enumerate((("A",A,CORAL,"N"),("B",B,SKY,"D"))):
         u=pop((t-.15-.35*i)/.3)
         if t<.15+.35*i: continue

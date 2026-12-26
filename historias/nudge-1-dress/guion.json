@@ -1,0 +1,452 @@
+{
+ "id": "nudge-1-dress",
+ "serie": "The Nudge",
+ "titulo": "They Raised the Price. Sales Went Up.",
+ "descripcion": "A US clothing catalog sold the same dress at different prices. Going from $34 to $39 raised demand by a third. Two researchers, from Northwestern and MIT, ran the test.\n\nThe authors say price endings in 9 work as a cue, and that the effect is weaker next to a \"Sale\" sign. It was one retailer, so results elsewhere can be different.\n\nSources:\nAnderson & Simester, Harvard Business Review, Sep 2003 (summary): https://pubmed.ncbi.nlm.nih.gov/12964397/\nAnderson & Simester, Quantitative Marketing and Economics, 2003: https://link.springer.com/content/pdf/10.1023/A:1023581927405.pdf\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "Which one feels cheaper? A: $20. B: $19.99. Be honest.",
+ "etiquetas": [
+  "money",
+  "shopping",
+  "psychology"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "semilla": 61,
+  "raiz": 52,
+  "bpm": 126
+ },
+ "silencios": [
+  [
+   "f",
+   0,
+   "f",
+   2.4
+  ],
+  [
+   "j",
+   1.3,
+   "k",
+   0.4
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "PRICE UP",
+   "SALES UP"
+  ],
+  "resalta": 1,
+  "y": 150
+ },
+ "fin": {
+  "pregunta": "Be honest.|Which feels cheaper?",
+  "A": "$20",
+  "B": "$19.99",
+  "voz": "Comment A or B.",
+  "seg": 2.6,
+  "tras": 0.3
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "A store raised the price of a dress, and more people bought it.",
+   "efectos": [
+    [
+     "silbido",
+     0.7,
+     0.5,
+     0.28
+    ],
+    [
+     "pop",
+     1.75,
+     0.2,
+     380
+    ],
+    [
+     "pop",
+     1.88,
+     0.2,
+     420
+    ],
+    [
+     "pop",
+     2.01,
+     0.2,
+     460
+    ],
+    [
+     "pop",
+     2.14,
+     0.2,
+     500
+    ],
+    [
+     "pop",
+     2.27,
+     0.2,
+     540
+    ],
+    [
+     "pop",
+     2.4,
+     0.2,
+     580
+    ],
+    [
+     "pop",
+     2.5300000000000002,
+     0.2,
+     620
+    ],
+    [
+     "pop",
+     2.66,
+     0.2,
+     660
+    ]
+   ],
+   "plano": {
+    "dibujo": "sube",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "K",
+   "texto": "That is not how math works.",
+   "efectos": [
+    [
+     "tecla",
+     0.3
+    ],
+    [
+     "tecla",
+     0.7
+    ]
+   ],
+   "plano": {
+    "dibujo": "mate",
+    "p": {},
+    "de": [
+     540,
+     1020,
+     1.0
+    ],
+    "a": [
+     540,
+     1030,
+     1.07
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "It was a real test, in an American catalog. Same dress. Thirty-four dollars, or thirty-nine.",
+   "sub": "It was a real test, in an American catalog. Same dress. $34, or $39.",
+   "efectos": [
+    [
+     "papel",
+     0,
+     0.7,
+     0.16
+    ],
+    [
+     "pop",
+     3.3
+    ],
+    [
+     "pop",
+     4.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "catalogo",
+    "p": {
+     "t1": 3.3,
+     "t2": 4.5
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "D",
+   "texto": "At thirty-nine, demand went up by a third.",
+   "sub": "At $39, demand went up by a third.",
+   "efectos": [
+    [
+     "silbido",
+     0.6,
+     0.8,
+     0.22
+    ],
+    [
+     "caja",
+     1.45
+    ]
+   ],
+   "plano": {
+    "dibujo": "tercio",
+    "p": {},
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "K",
+   "texto": "So charge forty-four! We'll be rich!",
+   "sub": "So charge $44! We'll be rich!",
+   "efectos": [
+    [
+     "boing",
+     0.2
+    ],
+    [
+     "caja",
+     1.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "codicia",
+    "p": {},
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "D",
+   "texto": "They tried. The magic was gone.",
+   "despues": 0.3,
+   "efectos": [
+    [
+     "silbido",
+     0.8,
+     1.4,
+     0.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "nada",
+    "p": {},
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "It wasn't the price. It was the nine. We read it as a signal: good deal.",
+   "sub": "It wasn't the price. It was the 9. We read it as a signal: good deal.",
+   "efectos": [
+    [
+     "pum",
+     1.35,
+     0.5
+    ],
+    [
+     "mensaje",
+     3.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "nueve",
+    "p": {
+     "t0": 1.35,
+     "t1": 3.6
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "K",
+   "texto": "That would never work on me.",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "corbata",
+    "p": {},
+    "de": [
+     500,
+     1080,
+     1.05
+    ],
+    "a": [
+     480,
+     1080,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "D",
+   "texto": "Nice tie. How much?",
+   "plano": {
+    "dibujo": "corbata",
+    "p": {
+     "mx": 0.7,
+     "my": 0.1
+    },
+    "de": [
+     600,
+     1080,
+     1.05
+    ],
+    "a": [
+     620,
+     1080,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "K",
+   "texto": "Nineteen ninety-nine.",
+   "sub": "$19.99.",
+   "despues": 0.75,
+   "efectos": [
+    [
+     "caja",
+     0.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "corbata",
+    "p": {
+     "mx": [
+      [
+       1.4,
+       0.7
+      ],
+      [
+       1.6,
+       0.1
+      ]
+     ],
+     "my": [
+      [
+       1.4,
+       0
+      ],
+      [
+       1.6,
+       0.8
+      ]
+     ],
+     "precio": 0.1
+    },
+    "de": [
+     480,
+     1100,
+     1.08
+    ],
+    "a": [
+     480,
+     1100,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "K",
+   "texto": "Oh, no.",
+   "despues": 0.3,
+   "efectos": [
+    [
+     "boing",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "corbata",
+    "p": {
+     "cara": "panic",
+     "precio": -9
+    },
+    "de": [
+     480,
+     1100,
+     1.18
+    ],
+    "a": [
+     480,
+     1110,
+     1.25
+    ]
+   }
+  }
+ ]
+}
