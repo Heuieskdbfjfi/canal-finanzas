@@ -39,6 +39,7 @@ Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada 
 - Buffer gratis: 1 Short cada 24 h por canal y 10 en cola; el segundo del día va por YouTube Studio, gratis. Sin miniatura ni primer comentario.
 - **Dos vídeos al día, de series distintas (Artur, 26-12-2026), sin pagar:** 17:00 de Madrid subido en YouTube Studio desde el navegador de la app (`kit/studio.js`, pasos dentro; ventana 1300x1000) y 21:00 con Buffer. Son horas de prueba, se cambian cuando haya datos.
 - YouTube limita las miniaturas por día sin verificación del canal (el 26-12-2026 entraron 4). Repartirlas; la verificación solo la hace Artur y no hace falta de momento.
+- **La configuración del canal la lleva el asistente (Artur, 26-12-2026); él solo pide vídeos.** Avisarle solo si hace falta su contraseña, un gasto o algo que no se pueda deshacer. País de residencia: España (puesto el 26-12-2026). No cambiarlo a EE. UU.: según la ayuda de YouTube no influye en las recomendaciones y sí cuenta para el programa de ingresos.
 - Canal en YouTube: UCCIS883xcYd4ED3S0w2NL8Q. Metricool está ocupado por el otro canal.
 - Foto y banner: `marca/`. Los vídeos se dejan en la rama `subidas` hasta que estén publicados.
 
