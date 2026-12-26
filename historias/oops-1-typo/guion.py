@@ -1,0 +1,24 @@
+import json
+c=lambda a,b=None:dict(de=a,a=b or a)
+G=dict(id="oops-1-typo",serie="Expensive Oops",titulo="One Typo Cost $330 Million",
+descripcion="In 2005, a trader in Tokyo meant to sell 1 share for ¥610,000. The order went out as 610,000 shares for ¥1.\n\nSources:\nRTÉ, Dec 22, 2005: https://www.rte.ie/news/business/2005/1222/71097-japan2-business/\nJapan Times Weekly, Dec 24, 2005: https://info.japantimes.co.jp/weekly/ed/ed20051224a1.htm\nJapan Times, Oct 18, 2006: https://japantimes.co.jp/news/2006/10/18/business/mizuho-securities-to-sue-for-j-com-loss\nJapan Times, Oct 28, 2006: https://www.japantimes.co.jp/news/2006/10/28/business/mizuho-securities-sues-tse-over-41-billion-yen-trade-fiasco/\nMizuho Securities, Sep 4, 2015: https://www.mizuhogroup.com/binaries/content/assets/pdf/securities/news/2015/9/20150904_01en.pdf\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+comentario="A store sells you a TV for $1 by mistake. A: keep it. B: give it back.",etiquetas=["money","finance","history"],
+voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(semilla=3,raiz=48,bpm=118),
+silencios=[["g",2.3,"g",3.6],["i",2.25,"i",3.0]],
+miniatura=dict(dibujo="mini",lineas=["1 TYPO","$330M"],resalta=1,y=230,cam=[540,1010,1.0]),
+fin=dict(pregunta="TV for $1.|Clearly a typo.",A="Keep it",B="Give it back",voz="Comment A, or B.",seg=2.6,tras=.3),
+lineas=[
+ dict(id="a",voz="N",texto="One typo offered forty-two times more shares than actually existed.",sub="One typo offered 42 times more shares than actually existed.",efectos=[["papel",0,2.6,.16],["pum",.95,.6]],plano=dict(dibujo="papeles",p=dict(num=.95),**c([540,1000,1.0],[540,1040,1.1]))),
+ dict(id="b",voz="N",texto="Tokyo, two thousand five. The plan: sell one share, for six hundred ten thousand yen. About five thousand dollars.",sub="Tokyo, 2005. The plan: sell 1 share, for 610,000 yen. About $5,000.",efectos=[["silbido",-.1],["teclas",1.6,3.2]],plano=dict(dibujo="mesa",p=dict(teclea=1,usd=[[5.6,0],[5.85,1]]),**c([540,960,1.0],[560,980,1.08]))),
+ dict(id="c",voz="K",texto="Easy! All done.",efectos=[["click",.75]],plano=dict(dibujo="mesa",p=dict(cerca=1,cara="happy",mx=.2,my=-.1,usd=1,sent=[[.7,0],[.75,1]]),**c([330,1160,1.7],[320,1160,1.8]))),
+ dict(id="d",voz="N",texto="Except the numbers got swapped. Six hundred ten thousand shares, for one yen each.",sub="Except the numbers got swapped. 610,000 shares, for 1 yen each.",efectos=[["silbido",.9,.6,.3],["boing",1.6]],despues=.35,plano=dict(dibujo="cambio",p=dict(u=[[.9,0],[1.7,1]]),**c([540,1010,1.0],[540,1050,1.08]))),
+ dict(id="e",voz="K",texto="Is that bad?",despues=.25,plano=dict(dibujo="mesa",p=dict(cerca=1,mal=1,cara="panic",alto=1,mx=.1,my=0),**c([360,1130,1.55],[340,1130,1.7]))),
+ dict(id="f",voz="D",texto="The whole company only has fourteen thousand five hundred.",sub="The whole company only has 14,500.",efectos=[["silbido",0],["pop",.05]],plano=dict(dibujo="barras",p=dict(mx=[[1.6,.8],[2.0,0]]),**c([540,1000,1.0],[540,1030,1.05]))),
+ dict(id="g",voz="N",texto="So they hit cancel. And the stock exchange's computer says, no.",sub="So they hit cancel. And the stock exchange's computer says: no.",efectos=[["click",.8],["click",1.1],["error",2.84]],despues=.45,plano=dict(dibujo="cancelar",p=dict(golpes=[[1.6,1],[1.7,0]],no=[[2.8,0],[2.84,1]],tno=2.82),**c([540,1010,1.0],[540,1000,1.08]))),
+ dict(id="h",voz="K",texto="No? What do you mean, no?",efectos=[["error",.2,.13],["error",.9,.13],["error",1.5,.13]],despues=.3,plano=dict(dibujo="cancelar",p=dict(cerca=1,golpes=1,no=1,tno=-9,cara="mad",mas=[[.2,0],[1.6,3]]),**c([400,1130,1.35],[400,1130,1.45]))),
+ dict(id="i",voz="N",texto="So the broker has to buy the shares back. The bill? About three hundred thirty million dollars.",sub="So the broker has to buy the shares back. The bill? About $330 million.",efectos=[["silbido",2.45,.5,.3],["pum",2.95],["caja",3.9]],despues=.35,plano=dict(dibujo="factura",p=dict(cae=3.0),**c([540,1010,1.0],[540,1000,1.06]))),
+ dict(id="j",voz="K",texto="I'm suing the computer.",efectos=[["pop",0]],plano=dict(dibujo="juicio",p={},**c([540,1080,1.1],[560,1080,1.18]))),
+ dict(id="k",voz="D",texto="They sued the stock exchange. After nearly nine years in court, they had won about a quarter of it.",sub="They sued the stock exchange. After nearly 9 years in court, they had won about a quarter of it.",efectos=[["mazo",.1],["caja",4.0]],despues=.35,plano=dict(dibujo="juicio",p=dict(reparto=[[2.6,.03],[4.2,1]]),**c([540,1010,1.0],[540,1000,1.05]))),
+ dict(id="l",voz="N",texto="Your turn. A store sells you a TV for one dollar. Clearly, a typo.",sub="Your turn. A store sells you a TV for $1. Clearly, a typo.",efectos=[["silbido",0],["pop",2.35]],plano=dict(dibujo="tienda",p=dict(precio=2.35),**c([540,1000,1.0],[540,1010,1.07]))),
+])
+json.dump(G,open("guion.json","w"),ensure_ascii=False,indent=1)

@@ -1,0 +1,544 @@
+{
+ "id": "oops-1-typo",
+ "serie": "Expensive Oops",
+ "titulo": "One Typo Cost $330 Million",
+ "descripcion": "In 2005, a trader in Tokyo meant to sell 1 share for ¥610,000. The order went out as 610,000 shares for ¥1.\n\nSources:\nRTÉ, Dec 22, 2005: https://www.rte.ie/news/business/2005/1222/71097-japan2-business/\nJapan Times Weekly, Dec 24, 2005: https://info.japantimes.co.jp/weekly/ed/ed20051224a1.htm\nJapan Times, Oct 18, 2006: https://japantimes.co.jp/news/2006/10/18/business/mizuho-securities-to-sue-for-j-com-loss\nJapan Times, Oct 28, 2006: https://www.japantimes.co.jp/news/2006/10/28/business/mizuho-securities-sues-tse-over-41-billion-yen-trade-fiasco/\nMizuho Securities, Sep 4, 2015: https://www.mizuhogroup.com/binaries/content/assets/pdf/securities/news/2015/9/20150904_01en.pdf\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "A store sells you a TV for $1 by mistake. A: keep it. B: give it back.",
+ "etiquetas": [
+  "money",
+  "finance",
+  "history"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "semilla": 3,
+  "raiz": 48,
+  "bpm": 118
+ },
+ "silencios": [
+  [
+   "g",
+   2.3,
+   "g",
+   3.6
+  ],
+  [
+   "i",
+   2.25,
+   "i",
+   3.0
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "1 TYPO",
+   "$330M"
+  ],
+  "resalta": 1,
+  "y": 230,
+  "cam": [
+   540,
+   1010,
+   1.0
+  ]
+ },
+ "fin": {
+  "pregunta": "TV for $1.|Clearly a typo.",
+  "A": "Keep it",
+  "B": "Give it back",
+  "voz": "Comment A, or B.",
+  "seg": 2.6,
+  "tras": 0.3
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "One typo offered forty-two times more shares than actually existed.",
+   "sub": "One typo offered 42 times more shares than actually existed.",
+   "efectos": [
+    [
+     "papel",
+     0,
+     2.6,
+     0.16
+    ],
+    [
+     "pum",
+     0.95,
+     0.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "papeles",
+    "p": {
+     "num": 0.95
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1040,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Tokyo, two thousand five. The plan: sell one share, for six hundred ten thousand yen. About five thousand dollars.",
+   "sub": "Tokyo, 2005. The plan: sell 1 share, for 610,000 yen. About $5,000.",
+   "efectos": [
+    [
+     "silbido",
+     -0.1
+    ],
+    [
+     "teclas",
+     1.6,
+     3.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "mesa",
+    "p": {
+     "teclea": 1,
+     "usd": [
+      [
+       5.6,
+       0
+      ],
+      [
+       5.85,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     560,
+     980,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "K",
+   "texto": "Easy! All done.",
+   "efectos": [
+    [
+     "click",
+     0.75
+    ]
+   ],
+   "plano": {
+    "dibujo": "mesa",
+    "p": {
+     "cerca": 1,
+     "cara": "happy",
+     "mx": 0.2,
+     "my": -0.1,
+     "usd": 1,
+     "sent": [
+      [
+       0.7,
+       0
+      ],
+      [
+       0.75,
+       1
+      ]
+     ]
+    },
+    "de": [
+     330,
+     1160,
+     1.7
+    ],
+    "a": [
+     320,
+     1160,
+     1.8
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Except the numbers got swapped. Six hundred ten thousand shares, for one yen each.",
+   "sub": "Except the numbers got swapped. 610,000 shares, for 1 yen each.",
+   "efectos": [
+    [
+     "silbido",
+     0.9,
+     0.6,
+     0.3
+    ],
+    [
+     "boing",
+     1.6
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "cambio",
+    "p": {
+     "u": [
+      [
+       0.9,
+       0
+      ],
+      [
+       1.7,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1050,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "K",
+   "texto": "Is that bad?",
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "mesa",
+    "p": {
+     "cerca": 1,
+     "mal": 1,
+     "cara": "panic",
+     "alto": 1,
+     "mx": 0.1,
+     "my": 0
+    },
+    "de": [
+     360,
+     1130,
+     1.55
+    ],
+    "a": [
+     340,
+     1130,
+     1.7
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "D",
+   "texto": "The whole company only has fourteen thousand five hundred.",
+   "sub": "The whole company only has 14,500.",
+   "efectos": [
+    [
+     "silbido",
+     0
+    ],
+    [
+     "pop",
+     0.05
+    ]
+   ],
+   "plano": {
+    "dibujo": "barras",
+    "p": {
+     "mx": [
+      [
+       1.6,
+       0.8
+      ],
+      [
+       2.0,
+       0
+      ]
+     ]
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1030,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "So they hit cancel. And the stock exchange's computer says, no.",
+   "sub": "So they hit cancel. And the stock exchange's computer says: no.",
+   "efectos": [
+    [
+     "click",
+     0.8
+    ],
+    [
+     "click",
+     1.1
+    ],
+    [
+     "error",
+     2.84
+    ]
+   ],
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "cancelar",
+    "p": {
+     "golpes": [
+      [
+       1.6,
+       1
+      ],
+      [
+       1.7,
+       0
+      ]
+     ],
+     "no": [
+      [
+       2.8,
+       0
+      ],
+      [
+       2.84,
+       1
+      ]
+     ],
+     "tno": 2.82
+    },
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "K",
+   "texto": "No? What do you mean, no?",
+   "efectos": [
+    [
+     "error",
+     0.2,
+     0.13
+    ],
+    [
+     "error",
+     0.9,
+     0.13
+    ],
+    [
+     "error",
+     1.5,
+     0.13
+    ]
+   ],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "cancelar",
+    "p": {
+     "cerca": 1,
+     "golpes": 1,
+     "no": 1,
+     "tno": -9,
+     "cara": "mad",
+     "mas": [
+      [
+       0.2,
+       0
+      ],
+      [
+       1.6,
+       3
+      ]
+     ]
+    },
+    "de": [
+     400,
+     1130,
+     1.35
+    ],
+    "a": [
+     400,
+     1130,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "So the broker has to buy the shares back. The bill? About three hundred thirty million dollars.",
+   "sub": "So the broker has to buy the shares back. The bill? About $330 million.",
+   "efectos": [
+    [
+     "silbido",
+     2.45,
+     0.5,
+     0.3
+    ],
+    [
+     "pum",
+     2.95
+    ],
+    [
+     "caja",
+     3.9
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "factura",
+    "p": {
+     "cae": 3.0
+    },
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "K",
+   "texto": "I'm suing the computer.",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "juicio",
+    "p": {},
+    "de": [
+     540,
+     1080,
+     1.1
+    ],
+    "a": [
+     560,
+     1080,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "D",
+   "texto": "They sued the stock exchange. After nearly nine years in court, they had won about a quarter of it.",
+   "sub": "They sued the stock exchange. After nearly 9 years in court, they had won about a quarter of it.",
+   "efectos": [
+    [
+     "mazo",
+     0.1
+    ],
+    [
+     "caja",
+     4.0
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "juicio",
+    "p": {
+     "reparto": [
+      [
+       2.6,
+       0.03
+      ],
+      [
+       4.2,
+       1
+      ]
+     ]
+    },
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "N",
+   "texto": "Your turn. A store sells you a TV for one dollar. Clearly, a typo.",
+   "sub": "Your turn. A store sells you a TV for $1. Clearly, a typo.",
+   "efectos": [
+    [
+     "silbido",
+     0
+    ],
+    [
+     "pop",
+     2.35
+    ]
+   ],
+   "plano": {
+    "dibujo": "tienda",
+    "p": {
+     "precio": 2.35
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.07
+    ]
+   }
+  }
+ ]
+}
