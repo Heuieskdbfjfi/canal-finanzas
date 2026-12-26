@@ -116,6 +116,25 @@ def ventana(c,x,y,w,h):
         for k in range(6):
             if (i*5+k*3)%4: c.rectangle(x+w*(a+.03+.06*(k%2)),y+h*(1-b*.75+.08+.12*(k//2)),w*.03,h*.05); c.fill()
     c.restore(); rr(c,x,y,w,h,18); path_fs(c,None,12)
+def billete(c,x,y,s,a=0,vivo=1,tx="$"):
+    c.save();c.translate(x,y);c.rotate(a);c.scale(s,s);rr(c,-150,-78,300,156,16)
+    if vivo:
+        path_fs(c,hx("8FE0BF"),14)
+        if tx=="$": c.arc(0,0,48,0,7);path_fs(c,WHITE,9)
+        txt(c,tx,0,24,66,hx("35B27F") if tx=="$" else INK)
+    else: c.set_source_rgba(*INK,.16);c.fill_preserve();c.set_source_rgba(*INK,.4);c.set_line_width(9);c.set_dash([24,20]);c.stroke();c.set_dash([])
+    c.restore()
+def banco(c,x,y,s,cartel=None,k=1,nombre="BANK",col=None):
+    c.save();c.translate(x,y);c.scale(s,s);p=col or hx("DDE3F5");c.rectangle(-300,-60,600,60);path_fs(c,p,13);c.rectangle(-260,-400,520,340);path_fs(c,WHITE,13)
+    for i in(-205,-95,95,205): c.rectangle(i-26,-392,52,332);path_fs(c,p,10)
+    c.rectangle(-62,-290,124,230);path_fs(c,hx("8A5A3C"),11);c.move_to(-330,-400);c.line_to(0,-590);c.line_to(330,-400);c.close_path();path_fs(c,p,14);txt(c,nombre,0,-428,82 if len(nombre)<5 else 62)
+    if cartel and k>0: c.translate(0,-215);c.rotate(-.1);c.scale(k,k);rr(c,-270,-80,540,160,24);path_fs(c,RED,16);txt(c,cartel,0,42,min(118,900/len(cartel)),WHITE)
+    c.restore()
+def tarjeta(c,x,y,s,a=0,col=None,l="CREDIT",num="5 10 25"):
+    c.save();c.translate(x,y);c.rotate(a);c.scale(s,s);rr(c,-250,-158,500,316,34);path_fs(c,col or hx("6A5AE0"),14);txt(c,l,-215,-90,56,WHITE,al=0);rr(c,-215,-45,92,70,12);path_fs(c,BUT,9);txt(c,num,-215,110,62,WHITE,al=0);c.restore()
+def globo(c,x,y,w,h,s,sz=60,col=WHITE,tc=INK,pico=1):
+    c.move_to(x+pico*20,y+h/2-6);c.line_to(x+pico*70,y+h/2+56);c.line_to(x+pico*90,y+h/2-6);c.close_path();path_fs(c,col,12);rr(c,x-w/2,y-h/2,w,h,38);path_fs(c,col,12)
+    L=s.split("|");[txt(c,q,x,y+sz*.36+(i-(len(L)-1)/2)*sz*1.12,sz,tc) for i,q in enumerate(L)]
 def escena(n,p,t,cam=(540,960,1),tl=0,quien=None,boca=0):
     s=C.ImageSurface(C.FORMAT_RGB24,W,H); c=C.Context(s); x,y,z=cam
     c.translate(W/2,H/2); c.scale(z,z); c.translate(-min(max(x,W/2/z),W-W/2/z),-min(max(y,H/2/z),H-H/2/z))

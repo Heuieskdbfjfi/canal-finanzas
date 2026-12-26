@@ -1,0 +1,438 @@
+{
+ "id": "pick-2-minimum",
+ "serie": "Pick One",
+ "titulo": "Same $86 Payment. 7 Years Apart.",
+ "descripcion": "Two people owe $3,000 on the same US credit card. Both start by paying $86. One is done in under 5 years. The other needs 12.\n\nHow we did the math: $3,000 at 22.36% a year, no new purchases, no fees. Nickel pays the minimum each month: 1% of the balance plus interest, never less than $35. Dime pays $85.90 every month. Nickel: 147 months and $4,084 in interest. Dime: 57 months and $1,895. Real cards use different formulas.\n\nSources:\nFederal Reserve (US), G.19, Dec 7, 2026 (22.36% on accounts assessed interest, Q3 2026): https://www.federalreserve.gov/releases/g19/current/\nBrookings (minimum payment formula in the US): https://www.brookings.edu/articles/revolving-debts-challenge-to-financial-health-and-one-way-to-help-consumers-pay-it-off\nCapital One (what the minimum payment warning shows): https://www.capitalone.com/credit-cards/calculators/payoff/\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "Your minimum payment gets smaller. A: pay less. B: keep paying the same.",
+ "etiquetas": [
+  "money",
+  "creditcard",
+  "math"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "semilla": 47,
+  "raiz": 46,
+  "bpm": 112
+ },
+ "silencios": [
+  [
+   "g",
+   -0.15,
+   "g",
+   1.2
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "$86 vs $86",
+   "SAME DEBT"
+  ],
+  "resalta": 0,
+  "y": 210
+ },
+ "fin": {
+  "pregunta": "Your bill shrinks.|You...",
+  "A": "Pay less",
+  "B": "Pay the same",
+  "voz": "Comment A or B.",
+  "seg": 2.6,
+  "tras": 0.3
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "Two people owe three thousand dollars on a credit card.",
+   "sub": "Two people owe $3,000 on a credit card.",
+   "efectos": [
+    [
+     "silbido",
+     0,
+     0.4,
+     0.3
+    ],
+    [
+     "pum",
+     0.28,
+     0.8
+    ]
+   ],
+   "plano": {
+    "dibujo": "deuda",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "N",
+   "texto": "Same card. Same rate. Same first payment: eighty-six dollars.",
+   "sub": "Same card. Same rate. Same first payment: $86.",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     1.0
+    ],
+    [
+     "caja",
+     2.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "iguales",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.03
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "K",
+   "texto": "I always pay the minimum. I'm responsible.",
+   "efectos": [
+    [
+     "papel",
+     0,
+     0.5,
+     0.15
+    ]
+   ],
+   "plano": {
+    "dibujo": "minimo",
+    "p": {},
+    "de": [
+     540,
+     1020,
+     1.0
+    ],
+    "a": [
+     540,
+     1040,
+     1.07
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "D",
+   "texto": "I just keep paying eighty-six.",
+   "sub": "I just keep paying $86.",
+   "efectos": [
+    [
+     "pop",
+     0.05,
+     0.2,
+     400
+    ],
+    [
+     "pop",
+     0.22000000000000003,
+     0.2,
+     460
+    ],
+    [
+     "pop",
+     0.39,
+     0.2,
+     520
+    ],
+    [
+     "pop",
+     0.56,
+     0.2,
+     580
+    ],
+    [
+     "pop",
+     0.7300000000000001,
+     0.2,
+     640
+    ],
+    [
+     "pop",
+     0.9000000000000001,
+     0.2,
+     700
+    ]
+   ],
+   "plano": {
+    "dibujo": "fijo",
+    "p": {},
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "Here's the trap. As the debt shrinks, the minimum shrinks too.",
+   "despues": 0.4,
+   "efectos": [
+    [
+     "silbido",
+     1.0,
+     2.2,
+     0.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "trampa",
+    "p": {
+     "t0": 0.9
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1000,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "K",
+   "texto": "Great! It's getting cheaper!",
+   "efectos": [
+    [
+     "boing",
+     0
+    ],
+    [
+     "papel",
+     0.2,
+     1.0,
+     0.14
+    ]
+   ],
+   "plano": {
+    "dibujo": "barato",
+    "p": {},
+    "de": [
+     540,
+     1040,
+     1.0
+    ],
+    "a": [
+     540,
+     1050,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "D",
+   "texto": "It's getting longer.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "pum",
+     0.05,
+     0.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "largo",
+    "p": {},
+    "de": [
+     540,
+     1080,
+     1.05
+    ],
+    "a": [
+     540,
+     1090,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Dime is done in under five years. Nickel needs twelve.",
+   "sub": "Dime is done in under 5 years. Nickel needs 12.",
+   "despues": 0.6,
+   "efectos": [
+    [
+     "teclas",
+     0.3,
+     3.2,
+     0.14
+    ],
+    [
+     "caja",
+     1.75
+    ],
+    [
+     "error",
+     3.75,
+     0.12
+    ]
+   ],
+   "plano": {
+    "dibujo": "carrera",
+    "p": {},
+    "de": [
+     540,
+     1010,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.02
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "K",
+   "texto": "How much did that cost me?",
+   "plano": {
+    "dibujo": "extra",
+    "p": {},
+    "de": [
+     540,
+     1020,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.03
+    ]
+   },
+   "efectos": [
+    [
+     "silbido",
+     0.2,
+     0.9,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "j",
+   "voz": "D",
+   "texto": "About twenty-two hundred dollars more, in interest alone.",
+   "sub": "About $2,200 more, in interest alone.",
+   "efectos": [
+    [
+     "caja",
+     0.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "extra",
+    "p": {
+     "_x": 1
+    },
+    "de": [
+     540,
+     1020,
+     1.03
+    ],
+    "a": [
+     540,
+     1040,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "In the US, there's a warning about it, right on the statement.",
+   "efectos": [
+    [
+     "mensaje",
+     0.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "aviso",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     560,
+     1000,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "K",
+   "texto": "I thought that was decoration.",
+   "despues": 0.35,
+   "efectos": [
+    [
+     "boing",
+     0.9
+    ]
+   ],
+   "plano": {
+    "dibujo": "aviso",
+    "p": {},
+    "de": [
+     420,
+     1080,
+     1.25
+    ],
+    "a": [
+     400,
+     1090,
+     1.35
+    ]
+   }
+  }
+ ]
+}
