@@ -34,5 +34,41 @@
   "estado": "programado 2026-12-29 21:00; falta miniatura y primer comentario",
   "giro": "el dinero está en casa del vecino",
   "youtube": null
+ },
+ {
+  "id": "pick-2-minimum",
+  "serie": "Pick One",
+  "titulo": "Same $86 Payment. 7 Years Apart.",
+  "buffer": null,
+  "estado": "programado en Studio 2026-12-26 21:00; miniatura puesta; falta primer comentario",
+  "giro": null,
+  "youtube": "9jTP6X7EiU4"
+ },
+ {
+  "id": "oops-2-900m",
+  "serie": "Expensive Oops",
+  "titulo": "The Bank That Sent $900 Million by Mistake",
+  "buffer": null,
+  "estado": "programado en Studio 2026-12-27 17:00; miniatura puesta; falta primer comentario",
+  "giro": null,
+  "youtube": "-QkaTIAhlsY"
+ },
+ {
+  "id": "nudge-1-dress",
+  "serie": "The Nudge",
+  "titulo": "They Raised the Price. Sales Went Up.",
+  "buffer": null,
+  "estado": "programado en Studio 2026-12-28 17:00; miniatura puesta; falta primer comentario",
+  "giro": null,
+  "youtube": "tbxcC5TYK84"
+ },
+ {
+  "id": "pays-2-giftcards",
+  "serie": "Who's Paying?",
+  "titulo": "$222 Million of Coffee Nobody Drank",
+  "buffer": null,
+  "estado": "programado en Studio 2026-12-29 17:00; FALTA MINIATURA (limite diario de YouTube el 26-12) y primer comentario",
+  "giro": null,
+  "youtube": "DoLi8eMCnXo"
  }
 ]

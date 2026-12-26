@@ -12,3 +12,13 @@ window.rellena=async id=>{
   const rad=async n=>{const r=q.querySelector('tp-yt-paper-radio-button[name='+n+']');r?.click();await zz(300);return r?.getAttribute('aria-checked')};
   const k=await rad('VIDEO_MADE_FOR_KIDS_NOT_MFK');q.querySelector('#toggle-button')?.click();await zz(1500);
   return {a,b,m,kids:k,ia:await rad('VIDEO_HAS_ALTERED_CONTENT_YES'),promo:await rad('VIDEO_PAID_PRODUCT_PLACEMENT_NO'),titulo:q.querySelector('#title-textarea #textbox').innerText,enlace:q.querySelector('a[href*="youtube.com/shorts"],a[href*="youtu.be"]')?.href}};
+// Todo de una vez, con la ventana «Subir vídeos» abierta. Acaba en Visibilidad con «Programar» desplegado.
+window.todo=async id=>{
+  const hasta=async(f,t=40000)=>{const i=Date.now();while(!f()){if(Date.now()-i>t)throw 'tarda demasiado';await zz(300)}};
+  const s=await sube(id);await hasta(()=>document.querySelector('ytcp-uploads-dialog #title-textarea #textbox'));await zz(2500);
+  const r=await rellena(id);const q=document.querySelector('ytcp-uploads-dialog');
+  for(let i=0;i<3;i++){q.querySelector('#next-button').click();await zz(1500)}
+  q.querySelector('#second-container-expand-button')?.click();await zz(1000);return {s,...r}};
+// Después: abrir el calendario, clic en el día; clic en la hora y ELEGIRLA EN LA LISTA (escribirla a veces falla):
+//   [...document.querySelectorAll('tp-yt-paper-item')].find(x=>x.textContent.trim()=='17:00').scrollIntoView({block:'center'}) y clic encima.
+// Captura para comprobar fecha y hora, Programar, esperar 10 s y leer el aviso. Mirar la miniatura en la lista: hay un límite diario (el 26-12-2026 entraron 4).
