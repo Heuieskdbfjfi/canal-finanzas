@@ -22,3 +22,8 @@ window.todo=async id=>{
 // Después: abrir el calendario, clic en el día; clic en la hora y ELEGIRLA EN LA LISTA (escribirla a veces falla):
 //   [...document.querySelectorAll('tp-yt-paper-item')].find(x=>x.textContent.trim()=='17:00').scrollIntoView({block:'center'}) y clic encima.
 // Captura para comprobar fecha y hora, Programar, esperar 10 s y leer el aviso. Mirar la miniatura en la lista: hay un límite diario (el 26-12-2026 entraron 4).
+
+// SI LA CONEXIÓN VA LENTA (27-12-2026): no usar «todo». Bajar antes en segundo plano y mirar PR cada minuto; usar el SHA del commit de «subidas»:
+//   window.BL={};PR={};baja=async(k,u)=>{const r=await fetch(u,{cache:'no-store'});const l=r.body.getReader(),c=[];let t=0,x;while(!(x=await l.read()).done){c.push(x.value);PR[k]=t+=x.value.length}BL[k]=new Blob(c);PR[k]='ok '+t}
+//   Con PR='ok ...': meter el Blob en input[name=Filedata] como hace «pon»; luego textos, miniatura, «no es para niños» y contenido IA, en pasos cortos (cada llamada tiene 45 s).
+// Sustituir uno programado: subir el nuevo, programarlo y dejar el viejo en privado (clic en «Programado» > Guardar o publicar > Privado > Guardar).

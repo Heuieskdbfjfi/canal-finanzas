@@ -4,10 +4,10 @@ Canal de YouTube Shorts en inglés: https://www.youtube.com/@NickelVsDime. Finan
 ## La base de todo (Artur, 26-12-2026)
 **El vídeo `historias/oops-1-typo` es el modelo del canal.** Todos los vídeos siguen su estilo:
 - **Siempre Nickel y Dime.** Nickel: moneda grande, corbata roja, seguro y casi siempre equivocado, defiende la A. Dime: pequeña, gafas rojas, lista y seca, defiende la B. En el futuro se pueden añadir personajes; estos dos no se quitan ni se rediseñan.
-- **Siempre música de fondo y efectos de sonido** (`kit/sonido.py`), con silencios cortos para los golpes de humor.
-- Mismo dibujo: colores planos y vivos, contorno azul noche, letras Poppins, subtítulos grandes arriba con un color por personaje, bocas que siguen la voz.
+- **Siempre música de fondo y efectos de sonido, y variados** (Artur, 27-12-2026: la música de antes se hacía repetitiva y quiere vídeos más fáciles de ver, más entretenidos y con más ritmo). Un estilo de música distinto en cada vídeo, sin repetir el de los dos anteriores; silencios cortos para los golpes de humor. Ver «Sonido y ritmo».
+- Mismo dibujo: colores planos y vivos, contorno azul noche, letras Poppins, subtítulos grandes arriba, con la palabra que suena dentro de una ficha del color del personaje, bocas que siguen la voz.
 - Voces fijas: ver `datos/voces.md`.
-- **Lo que sí cambia en cada vídeo:** historia, escenarios (`escenas.py` propio), estructura, chistes y música (semilla, nota y velocidad). YouTube no paga vídeos hechos en serie con la misma plantilla.
+- **Lo que sí cambia en cada vídeo:** historia, escenarios (`escenas.py` propio), estructura, chistes y música (estilo y semilla). YouTube no paga vídeos hechos en serie con la misma plantilla.
 
 ## Reglas que no se saltan
 - Enseñamos, no aconsejamos. Nada de «compra» o «invierte», ganancias prometidas, señales, apuestas ni criptomonedas de moda. Los personajes no fingen ser expertos.
@@ -23,6 +23,14 @@ Canal de YouTube Shorts en inglés: https://www.youtube.com/@NickelVsDime. Finan
 ## Hacer un vídeo
 `bash instalar.sh` → escribir `historias/<id>/guion.py` y `escenas.py` (copiar la forma de oops-1-typo) → `python3 kit/historia.py <id> todo` → mirar `hoja` y miniatura, pasar `asr2.py`, volumen cerca de -14 LUFS. De uno en uno.
 Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada día.
+
+## Sonido y ritmo (27-12-2026)
+- Música: `kit/musica.py`, instrumentos reales (GeneralUser GS, permite uso comercial) y composición propia. En el guion: `musica=dict(estilo="funk",semilla=5)`. Estilos: atraco, funk, disco, swing, western, trap, bossa, mision, mambo. El pulso se ajusta solo a los cortes y la pieza cambia de parte con la historia. En el largo, un estilo por capítulo.
+- Efectos: `kit/efectos/` (grabaciones de dominio público CC0 y golpes musicales). En el guion: `["caja",segundo,volumen]`. Nombres en `kit/efectos/indice.json`; los de comedia: trombon, platillo, chan, pizzi, orquesta, redoble, grillos, susto, bocina, frenazo, cristal, portazo. Un remate por chiste, no todos a la vez, y nunca un efecto largo encima de una palabra clave.
+- Imagen: `kit/ritmo.py` lo hace solo: saltos de encuadre con cada frase, golpe de cámara y chispas con caja/pum, barridos entre escenas y palabra resaltada. Un plano con `suave=1` no se mueve.
+- `python3 kit/historia.py <id> audio` cambia solo el sonido. Voz unos 10 dB por encima de la música. El asistente no oye: comprobar con el reconocedor que se entiende cada frase sobre el vídeo acabado.
+- Voces: Artur probó otras gratis (Kokoro) y prefiere las de siempre. No volver a proponerlo.
+- Sustituir un vídeo ya programado: Buffer `edit_post` con el archivo nuevo; en Studio hay que subirlo otra vez, programarlo y dejar el antiguo en privado.
 
 ## Vídeo largo (6-8 minutos, horizontal)
 Modelo: `historias/largo-1-hoover`. Una sola historia real que va a más, contada como comedia; Nickel hace de quien mete la pata. `python3 kit/largo.py <id> voces | subs | hoja planos 0:24 | todo | cap`. Piezas de dibujo en `kit/atrezo.py`. En el guion, "@linea+0.3" coloca un cartel justo cuando se dice. Sale un escenario nuevo cada 3-6 segundos, música distinta en cada capítulo, subtítulos abajo y 9-15 segundos finales con la pregunta A/B y huecos para la pantalla final de YouTube.

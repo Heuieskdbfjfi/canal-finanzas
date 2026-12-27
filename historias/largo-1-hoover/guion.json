@@ -2,7 +2,7 @@
  "id": "largo-1-hoover",
  "serie": "Largo",
  "titulo": "This $180 Vacuum Came With 2 Free Flights to America",
- "descripcion": "In 1992, Hoover in Britain offered two free plane tickets with a vacuum cleaner. An estimated 300,000 customers said yes. It did not go well. This is the true story of one of the most expensive promotions ever, told by two coins.\n\n0:00 The deal\n0:28 A warehouse full of vacuums\n1:09 The fine print\n1:48 Then they added America\n2:31 The rush\n3:01 The excuses\n3:19 Dave takes a hostage\n4:00 The bill arrives\n4:37 The customers strike back\n5:01 What it really cost\n5:31 The lesson\n\nNotes: dollar figures from 1992-93 use the exchange rate in the press of the time (100 pounds = about $149). Numbers vary between sources: estimates of the people who qualified go from 200,000 (UPI, March 1993) to 300,000 (The Hustle). UPI (September 1993) reported a minimum spend of 250 pounds for the American flights; other sources say 100 pounds. The phone call, the plane names and all the jokes are ours.\n\nSources:\nUPI, Mar 31, 1993 (three executives fired): https://www.upi.com/Archives/1993/03/31/Hoover-top-executives-fired-for-free-flights-offer/6398733554000/\nUPI, Apr 27, 1993 (cheapest product $177, $30 million charge): https://www.upi.com/Archives/1993/04/27/Promotion-fiasco-leaves-Maytag-with-loss/6906735883200\nUPI, Sep 29, 1993 (1,400 hours, \"extreme gullibility\"): https://www.upi.com/Archives/1993/09/29/Legal-action-over-Hoovers-free-flight-deal-ruled-out/2489749275200/\nTIME, Apr 12, 1993 (inconvenient airports and dates): https://time.com/archive/6722860/marketing-madness/\nThe Spokesman-Review, May 31, 1995 ($72 million, sale and $130 million loss): https://www.spokesman.com/stories/1995/may/31/maytag-plans-to-sell-hoover-europe-unit/\nMaytag, Form 8-K, 1995 (sale to Candy): https://www.sec.gov/Archives/edgar/data/0000063541/000006354195000011/0000063541-95-000011.txt\nMarketing Week (the expert who refused to cover it): https://www.marketingweek.com/the-perils-of-ignoring-risk-management-advice/\nThe Hustle (paperwork, 300,000 buyers, the van, the club): https://thehustle.co/the-worst-sales-promotion-in-history\nMuseum of Failure (50,000 expected, 220,000 flew, courts until 1998): https://www.museumoffailure.com/exhibits/hoover-free-flights\nNow I Know (Dave and the repairman): https://nowiknow.com/the-marketing-stunt-that-vacuumed-up-a-whole-company/\nWikipedia (Iowa meeting, royal warrant): https://en.wikipedia.org/wiki/Hoover_free_flights_promotion\n\nNot affiliated with Hoover, Maytag or Candy.\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "descripcion": "In 1992, Hoover in Britain offered two free plane tickets with a vacuum cleaner. An estimated 300,000 customers said yes. It did not go well. This is the true story of one of the most expensive promotions ever, told by two coins.\n\n0:00 The deal\n0:28 A warehouse full of vacuums\n1:09 The fine print\n1:48 Then they added America\n2:31 The rush\n3:01 The excuses\n3:19 Dave takes a hostage\n4:00 The bill arrives\n4:37 The customers strike back\n5:01 What it really cost\n5:31 The lesson\n\nNotes: dollar figures from 1992-93 use the exchange rate in the press of the time (100 pounds = about $149). Numbers vary between sources: estimates of the people who qualified go from 200,000 (UPI, March 1993) to 300,000 (The Hustle). UPI (September 1993) reported a minimum spend of 250 pounds for the American flights; other sources say 100 pounds. The phone call, the plane names and all the jokes are ours.\n\nSources:\nUPI, Mar 31, 1993 (three executives fired): https://www.upi.com/Archives/1993/03/31/Hoover-top-executives-fired-for-free-flights-offer/6398733554000/\nUPI, Apr 27, 1993 (cheapest product $177, $30 million charge): https://www.upi.com/Archives/1993/04/27/Promotion-fiasco-leaves-Maytag-with-loss/6906735883200\nUPI, Sep 29, 1993 (1,400 hours, \"extreme gullibility\"): https://www.upi.com/Archives/1993/09/29/Legal-action-over-Hoovers-free-flight-deal-ruled-out/2489749275200/\nTIME, Apr 12, 1993 (inconvenient airports and dates): https://time.com/archive/6722860/marketing-madness/\nThe Spokesman-Review, May 31, 1995 ($72 million, sale and $130 million loss): https://www.spokesman.com/stories/1995/may/31/maytag-plans-to-sell-hoover-europe-unit/\nMaytag, Form 8-K, 1995 (sale to Candy): https://www.sec.gov/Archives/edgar/data/0000063541/000006354195000011/0000063541-95-000011.txt/seq-2\nMarketing Week (the expert who refused to cover it): https://www.marketingweek.com/the-perils-of-ignoring-risk-management-advice/\nThe Hustle (paperwork, 300,000 buyers, the van, the club): https://thehustle.co/the-worst-sales-promotion-in-history\nMuseum of Failure (50,000 expected, 220,000 flew, courts until 1998): https://www.museumoffailure.com/exhibits/hoover-free-flights\nNow I Know (Dave and the repairman): https://nowiknow.com/the-marketing-stunt-that-vacuumed-up-a-whole-company/\nWikipedia (Iowa meeting, royal warrant): https://en.wikipedia.org/wiki/Hoover_free_flights_promotion\n\nNot affiliated with Hoover, Maytag or Candy.\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
  "comentario": "It's 1992 and this vacuum comes with two free flights. A: Yes, two please. B: No, what's the catch?",
  "etiquetas": [
   "money",
@@ -54,225 +54,61 @@
  "musica": [
   {
    "desde": "a1",
-   "semilla": 21,
-   "raiz": 50,
-   "bpm": 124
+   "estilo": "funk",
+   "tono": 0
   },
   {
    "desde": "b1",
-   "semilla": 5,
-   "raiz": 45,
-   "bpm": 108,
-   "prog": [
-    [
-     0,
-     4,
-     7
-    ],
-    [
-     5,
-     9,
-     12
-    ],
-    [
-     2,
-     5,
-     9
-    ],
-    [
-     7,
-     11,
-     14
-    ]
-   ]
+   "estilo": "bossa",
+   "tono": 0
   },
   {
    "desde": "c1",
-   "semilla": 9,
-   "raiz": 43,
-   "bpm": 100,
-   "prog": [
-    [
-     0,
-     3,
-     7
-    ],
-    [
-     8,
-     12,
-     15
-    ],
-    [
-     5,
-     8,
-     12
-    ],
-    [
-     7,
-     11,
-     14
-    ]
-   ]
+   "estilo": "atraco",
+   "tono": 0
   },
   {
    "desde": "d1",
-   "semilla": 14,
-   "raiz": 48,
-   "bpm": 120
+   "estilo": "mambo",
+   "tono": 0
   },
   {
    "desde": "e1",
-   "semilla": 33,
-   "raiz": 52,
-   "bpm": 132,
-   "prog": [
-    [
-     0,
-     4,
-     7
-    ],
-    [
-     7,
-     11,
-     14
-    ],
-    [
-     9,
-     12,
-     16
-    ],
-    [
-     5,
-     9,
-     12
-    ]
-   ]
+   "estilo": "disco",
+   "tono": 0
   },
   {
    "desde": "f1",
-   "semilla": 8,
-   "raiz": 45,
-   "bpm": 104,
-   "prog": [
-    [
-     0,
-     3,
-     7
-    ],
-    [
-     5,
-     8,
-     12
-    ],
-    [
-     8,
-     12,
-     15
-    ],
-    [
-     7,
-     11,
-     14
-    ]
-   ]
+   "estilo": "swing",
+   "tono": 0
   },
   {
    "desde": "g1",
-   "semilla": 17,
-   "raiz": 43,
-   "bpm": 112,
-   "prog": [
-    [
-     0,
-     4,
-     7
-    ],
-    [
-     10,
-     14,
-     17
-    ],
-    [
-     5,
-     9,
-     12
-    ],
-    [
-     0,
-     4,
-     7
-    ]
-   ]
+   "estilo": "western",
+   "tono": 0
   },
   {
    "desde": "h1",
-   "semilla": 26,
-   "raiz": 47,
-   "bpm": 110,
-   "prog": [
-    [
-     0,
-     3,
-     7
-    ],
-    [
-     8,
-     12,
-     15
-    ],
-    [
-     3,
-     7,
-     10
-    ],
-    [
-     10,
-     14,
-     17
-    ]
-   ]
+   "estilo": "trap",
+   "tono": 0
   },
   {
    "desde": "i1",
-   "semilla": 40,
-   "raiz": 50,
-   "bpm": 126
+   "estilo": "mision",
+   "tono": 0
   },
   {
    "desde": "j1",
-   "semilla": 12,
-   "raiz": 45,
-   "bpm": 98,
-   "prog": [
-    [
-     0,
-     3,
-     7
-    ],
-    [
-     5,
-     8,
-     12
-    ],
-    [
-     8,
-     12,
-     15
-    ],
-    [
-     7,
-     11,
-     14
-    ]
-   ]
+   "estilo": "atraco",
+   "tono": -2
   },
   {
    "desde": "k1",
-   "semilla": 3,
-   "raiz": 48,
-   "bpm": 116
+   "estilo": "funk",
+   "tono": 3
   }
  ],
+ "semilla": 7,
  "silencios": [
   [
    "a8",
@@ -362,6 +198,10 @@
      4.4,
      0.7,
      0.25
+    ],
+    [
+     "sube",
+     2.0
     ]
    ],
    "cap": "The deal",
@@ -426,6 +266,11 @@
      "boing",
      0.1,
      0.2
+    ],
+    [
+     "chispa",
+     0.2,
+     0.5
     ]
    ],
    "plano": {
@@ -540,6 +385,21 @@
     [
      "pop",
      6.0
+    ],
+    [
+     "billetes",
+     0.3,
+     0.6
+    ],
+    [
+     "orquesta",
+     2.4,
+     0.5
+    ],
+    [
+     "alarma",
+     5.2,
+     0.3
     ]
    ],
    "sub": "It cost tens of millions of dollars. It got 3 bosses fired. And a repair van was held hostage, for 13 days.",
@@ -636,6 +496,11 @@
     [
      "pop",
      0.05
+    ],
+    [
+     "pizzi",
+     0.9,
+     0.6
     ]
    ],
    "despues": 0.35
@@ -717,6 +582,11 @@
     [
      "pop",
      0.1
+    ],
+    [
+     "ding",
+     0.1,
+     0.5
     ]
    ],
    "despues": 0.35
@@ -813,7 +683,13 @@
    "id": "b5",
    "voz": "K",
    "texto": "Finally. A real job.",
-   "efectos": [],
+   "efectos": [
+    [
+     "arpa",
+     0,
+     0.5
+    ]
+   ],
    "despues": 0.3,
    "plano": {
     "dibujo": "oficina",
@@ -873,6 +749,11 @@
     [
      "pop",
      0.05
+    ],
+    [
+     "golpe",
+     0.9,
+     0.5
     ]
    ],
    "despues": 0.12
@@ -890,6 +771,11 @@
      "boing",
      0.5,
      0.22
+    ],
+    [
+     "confeti",
+     0.4,
+     0.6
     ]
    ],
    "despues": 0.3
@@ -981,6 +867,11 @@
      1.0,
      0.8,
      0.1
+    ],
+    [
+     "platillo",
+     2.6,
+     0.55
     ]
    ],
    "despues": 0.3
@@ -1027,6 +918,11 @@
      "pum",
      1.6,
      0.6
+    ],
+    [
+     "sello",
+     2.2,
+     0.5
     ]
    ],
    "plano": {
@@ -1077,6 +973,16 @@
     [
      "error",
      7.6
+    ],
+    [
+     "reloj",
+     0.8,
+     0.35
+    ],
+    [
+     "mal",
+     8.0,
+     0.5
     ]
    ],
    "despues": 0.2,
@@ -1156,6 +1062,11 @@
      "boing",
      0.9,
      0.2
+    ],
+    [
+     "trombon",
+     1.75,
+     0.5
     ]
    ],
    "despues": 0.4
@@ -1227,6 +1138,11 @@
     [
      "pop",
      0.05
+    ],
+    [
+     "chan",
+     0.55,
+     0.55
     ]
    ],
    "despues": 0.35,
@@ -1268,6 +1184,11 @@
      "pum",
      2.8,
      0.6
+    ],
+    [
+     "metales",
+     2.75,
+     0.55
     ]
    ],
    "despues": 0.15,
@@ -1352,6 +1273,11 @@
     [
      "caja",
      0.3
+    ],
+    [
+     "aplauso",
+     0.5,
+     0.4
     ]
    ],
    "despues": 0.3,
@@ -1379,7 +1305,13 @@
    "id": "d3",
    "voz": "N",
    "texto": "This was the perfect moment to stop. Take the win. Go home.",
-   "efectos": [],
+   "efectos": [
+    [
+     "reloj",
+     1.2,
+     0.35
+    ]
+   ],
    "despues": 0.5,
    "plano": {
     "dibujo": "parar",
@@ -1405,6 +1337,11 @@
      "pum",
      1.15,
      0.9
+    ],
+    [
+     "grave",
+     1.2,
+     0.5
     ]
    ],
    "despues": 0.75,
@@ -1501,6 +1438,11 @@
     [
      "caja",
      0.1
+    ],
+    [
+     "monedas",
+     0.4,
+     0.5
     ]
    ],
    "despues": 0.12,
@@ -1530,7 +1472,13 @@
    "id": "d10",
    "voz": "D",
    "texto": "So every time you sell one?",
-   "efectos": [],
+   "efectos": [
+    [
+     "grillos",
+     1.35,
+     0.5
+    ]
+   ],
    "despues": 0.35
   },
   {
@@ -1541,6 +1489,11 @@
     [
      "pum",
      0.4
+    ],
+    [
+     "trombon",
+     2.0,
+     0.5
     ]
    ],
    "despues": 0.2,
@@ -1582,6 +1535,11 @@
     [
      "boing",
      0.2
+    ],
+    [
+     "confeti",
+     0.3,
+     0.5
     ]
    ],
    "despues": 0.4,
@@ -1664,6 +1622,16 @@
     [
      "pop",
      4.8
+    ],
+    [
+     "bien",
+     1.9,
+     0.4
+    ],
+    [
+     "susto",
+     4.8,
+     0.45
     ]
    ],
    "sub": "Imagine a lemonade stand. Lemonade, $1. And with every cup, a free pizza.",
@@ -1704,7 +1672,13 @@
    "id": "d17",
    "voz": "D",
    "texto": "They're not here for the lemonade.",
-   "efectos": [],
+   "efectos": [
+    [
+     "pizzi",
+     1.5,
+     0.6
+    ]
+   ],
    "despues": 0.45
   },
   {
@@ -1725,6 +1699,11 @@
     [
      "caja",
      4.2
+    ],
+    [
+     "gente",
+     1.0,
+     0.4
     ]
    ],
    "cap": "The rush",
@@ -1804,6 +1783,11 @@
      "mazo",
      1.6,
      0.3
+    ],
+    [
+     "alarma",
+     0,
+     0.3
     ]
    ],
    "sub": "The factories switched to 7 days a week.",
@@ -1852,7 +1836,13 @@
    "id": "e5",
    "voz": "D",
    "texto": "Please stop saying that.",
-   "efectos": [],
+   "efectos": [
+    [
+     "golpe",
+     1.0,
+     0.5
+    ]
+   ],
    "despues": 0.3,
    "plano": {
     "dibujo": "cara",
@@ -1892,6 +1882,11 @@
      "pum",
      4.8,
      0.6
+    ],
+    [
+     "cuenta",
+     3.6,
+     0.5
     ]
    ],
    "despues": 0.15,
@@ -1923,6 +1918,11 @@
     [
      "caja",
      1.3
+    ],
+    [
+     "susto",
+     2.0,
+     0.45
     ]
    ],
    "despues": 0.2,
@@ -1977,6 +1977,11 @@
     [
      "pop",
      0.1
+    ],
+    [
+     "cristal",
+     1.1,
+     0.35
     ]
    ],
    "despues": 0.45,
@@ -2045,6 +2050,11 @@
      "mensaje",
      -0.35,
      0.2
+    ],
+    [
+     "telefono",
+     -0.9,
+     0.35
     ]
    ],
    "antes": 0.35,
@@ -2097,6 +2107,11 @@
      "boing",
      0.6,
      0.2
+    ],
+    [
+     "bocina",
+     1.15,
+     0.6
     ]
    ],
    "despues": 0.45
@@ -2143,6 +2158,11 @@
      "pum",
      0.9,
      0.6
+    ],
+    [
+     "chan",
+     1.0,
+     0.4
     ]
    ],
    "cap": "Dave takes a hostage",
@@ -2210,6 +2230,11 @@
     [
      "pum",
      2.3
+    ],
+    [
+     "explota",
+     2.35,
+     0.4
     ]
    ],
    "despues": 0.8,
@@ -2270,7 +2295,13 @@
    "id": "g6",
    "voz": "D",
    "texto": "Wrong house.",
-   "efectos": [],
+   "efectos": [
+    [
+     "portazo",
+     0.7,
+     0.7
+    ]
+   ],
    "despues": 0.35,
    "plano": {
     "dibujo": "cara",
@@ -2310,6 +2341,11 @@
      "pum",
      4.0,
      0.7
+    ],
+    [
+     "frenazo",
+     3.7,
+     0.55
     ]
    ],
    "despues": 0.55,
@@ -2338,6 +2374,11 @@
     [
      "caja",
      2.2
+    ],
+    [
+     "metales",
+     2.3,
+     0.5
     ]
    ],
    "despues": 0.4,
@@ -2383,6 +2424,21 @@
     [
      "mazo",
      5.0
+    ],
+    [
+     "foto",
+     0.5,
+     0.6
+    ],
+    [
+     "foto",
+     0.8,
+     0.6
+    ],
+    [
+     "mazo",
+     5.2,
+     0.6
     ]
    ],
    "despues": 0.35,
@@ -2444,7 +2500,13 @@
    "id": "g12",
    "voz": "K",
    "texto": "I need to know, Dime.",
-   "efectos": [],
+   "efectos": [
+    [
+     "desinfla",
+     1.2,
+     0.5
+    ]
+   ],
    "despues": 0.45,
    "plano": {
     "dibujo": "cara",
@@ -2518,6 +2580,26 @@
     [
      "caja",
      4.4
+    ],
+    [
+     "portazo",
+     3.0,
+     0.5
+    ],
+    [
+     "portazo",
+     3.4,
+     0.5
+    ],
+    [
+     "portazo",
+     3.8,
+     0.5
+    ],
+    [
+     "monedas",
+     5.0,
+     0.5
     ]
    ],
    "despues": 0.15,
@@ -2572,7 +2654,13 @@
    "id": "h4",
    "voz": "D",
    "texto": "It was a very good coupon.",
-   "efectos": [],
+   "efectos": [
+    [
+     "platillo",
+     1.5,
+     0.55
+    ]
+   ],
    "despues": 0.35
   },
   {
@@ -2616,6 +2704,11 @@
     [
      "pop",
      3.2
+    ],
+    [
+     "ding",
+     -0.05,
+     0.5
     ]
    ],
    "despues": 0.4,
@@ -2682,6 +2775,11 @@
     [
      "pum",
      0.05
+    ],
+    [
+     "orquesta",
+     0.05,
+     0.6
     ]
    ],
    "despues": 0.35,
@@ -2756,6 +2854,11 @@
      "pum",
      1.5,
      0.6
+    ],
+    [
+     "aplauso",
+     2.3,
+     0.45
     ]
    ],
    "despues": 0.4,
@@ -2830,7 +2933,13 @@
    "id": "i5",
    "voz": "D",
    "texto": "Wait. They traveled to America...",
-   "efectos": [],
+   "efectos": [
+    [
+     "frenazo",
+     0.05,
+     0.4
+    ]
+   ],
    "despues": 0.15,
    "plano": {
     "dibujo": "duo",
@@ -2864,7 +2973,13 @@
    "id": "i7",
    "voz": "D",
    "texto": "Yes.",
-   "efectos": [],
+   "efectos": [
+    [
+     "platillo",
+     0.55,
+     0.6
+    ]
+   ],
    "despues": 0.6,
    "plano": {
     "dibujo": "cara",
@@ -2889,7 +3004,13 @@
    "id": "i8",
    "voz": "K",
    "texto": "I respect that so much.",
-   "efectos": [],
+   "efectos": [
+    [
+     "arpa",
+     0.1,
+     0.5
+    ]
+   ],
    "despues": 0.4,
    "plano": {
     "dibujo": "cara",
@@ -2961,6 +3082,16 @@
     [
      "pum",
      3.05
+    ],
+    [
+     "cae",
+     2.2,
+     0.5
+    ],
+    [
+     "explota",
+     3.1,
+     0.45
     ]
    ],
    "despues": 0.2,
@@ -3038,6 +3169,11 @@
      "pum",
      5.5,
      0.7
+    ],
+    [
+     "orquesta",
+     5.2,
+     0.5
     ]
    ],
    "despues": 0.2,
@@ -3068,6 +3204,16 @@
      "error",
      0.3,
      0.14
+    ],
+    [
+     "mensaje",
+     0.9,
+     0.5
+    ],
+    [
+     "trombon",
+     1.5,
+     0.45
     ]
    ],
    "despues": 0.45,
@@ -3143,6 +3289,11 @@
      "pum",
      4.5,
      0.6
+    ],
+    [
+     "ding",
+     2.6,
+     0.4
     ]
    ],
    "despues": 0.3,
@@ -3176,6 +3327,11 @@
     [
      "pop",
      3.1
+    ],
+    [
+     "orquesta",
+     2.6,
+     0.4
     ]
    ],
    "despues": 0.4,
@@ -3231,6 +3387,11 @@
      0.8,
      1.6,
      0.2
+    ],
+    [
+     "susto",
+     1.7,
+     0.45
     ]
    ],
    "despues": 0.5,
@@ -3270,6 +3431,11 @@
      0.5,
      1.6,
      0.16
+    ],
+    [
+     "trombon",
+     0.75,
+     0.6
     ]
    ],
    "despues": 1.5,
@@ -3356,7 +3522,18 @@
    "id": "z2",
    "voz": "N",
    "texto": "And if you enjoy watching bad ideas get expensive, subscribe. We have plenty.",
-   "efectos": [],
+   "efectos": [
+    [
+     "ding",
+     2.6,
+     0.5
+    ],
+    [
+     "confeti",
+     2.6,
+     0.4
+    ]
+   ],
    "nosub": 1,
    "despues": 0.2
   }

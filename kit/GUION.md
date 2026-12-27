@@ -6,7 +6,7 @@ Cada vídeo es una carpeta `historias/<id>/` con dos archivos. Modelo: `historia
 - `lineas`: `id`, `voz`, `texto` (lo que se dice, números en letra), `sub` (lo que se lee, números en cifra), `despues` (pausa), `efectos` [[nombre, segundo, ...]] y `plano` (dibujo + `p` + cámara `de`/`a` = [x, y, zoom]).
 - `p` admite números o curvas [[segundo, valor], ...] contadas desde el inicio del plano.
 - Efectos: pop, silbido, boing, caja, pum, error, teclas, papel, mazo, click, tecla, mensaje (`EFX` en `kit/sonido.py`).
-- `musica`: semilla, raiz y bpm distintos en cada vídeo. `silencios`: [[línea, segundo, línea, segundo]] para cortar la música antes de un golpe.
+- `musica`: dict(estilo=…, semilla=…, tono=0): un estilo distinto en cada vídeo (lista en CLAUDE.md). Efectos: nombres en `kit/efectos/indice.json`. `silencios`: [[línea, segundo, línea, segundo]] para cortar la música antes de un golpe.
 - `fin`: pregunta (`|` = salto de línea), A (Nickel), B (Dime), voz y segundos.
 - `miniatura`: dibujo y dos líneas de una o dos palabras.
 

@@ -10,6 +10,9 @@ if MO=="todo":
     P=[subprocess.Popen([sys.executable,B+"kit/largo.py",ID,"parte",str(i/PARTES),str((i+1)/PARTES),f"h{i}"]) for i in range(PARTES)];assert all([p.wait()==0 for p in P])
     open("l.txt","w").write("".join(f"file h{i}.mp4\n" for i in range(PARTES)));subprocess.run("ffmpeg -y -loglevel error -f concat -safe 0 -i l.txt -i a.m4a -map 0:v -map 1:a -c copy -shortest -movflags +faststart video.mp4".split(),check=True)
     r("portada");[os.remove(f) for f in [f"h{i}.mp4" for i in range(PARTES)]+["a.m4a","mix.wav","l.txt"]];print("LISTO",round(time.time()-t0),"s");sys.exit()
+if MO=="audio":
+    subprocess.run([sys.executable,B+"kit/largo.py",ID,"sonido"],check=True)
+    subprocess.run('ffmpeg -y -loglevel error -i video.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -af acompressor=threshold=-20dB:ratio=2:attack=8:release=160,loudnorm=I=-14:TP=-2:LRA=11 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart v2.mp4'.split(),check=True);os.replace("v2.mp4","video.mp4");os.remove("mix.wav");sys.exit()
 VZ=GU["voces"];VEL=GU.get("vel",{})
 if MO=="voces":
     from voces import graba
@@ -49,25 +52,18 @@ def res(v,a):
 for p in PL:p[1]=dict(p[1],p=res(p[1].get("p",{}),p[0]))
 if MO=="sonido":
     import sonido as z
-    z.empieza(END)
+    U=GU["musica"];z.empieza(END,GU.get("semilla",7));z.EFX["orquesta"](0,.5);ms=[]
     for l in LN:
         for q in l.get("efectos",[]):z.EFX[q[0]](s(l["id"])+q[1],*q[2:])
-    z.V=np.zeros(z.N);M=np.zeros(z.N);U=GU["musica"]
     for i,m in enumerate(U):
-        a=s(m["desde"])+m.get("mas",0) if i else 0;b=(s(U[i+1]["desde"])+U[i+1].get("mas",0)) if i+1<len(U) else END-.25
-        if m.get("calla"):continue
-        z.musica(M,a,b,bpm=m["bpm"],raiz=m["raiz"],semilla=m["semilla"],g=m.get("g",.11),prog=[tuple(q) for q in m.get("prog",((0,4,7),(9,12,16),(5,9,12),(7,11,14)))])
-    d=np.ones(z.N)
-    for k,a,k2,b in GU.get("silencios",[]):d[int((s(k)+a)*SR):int((s(k2)+b)*SR)]=0
-    k=int(.03*SR);d=np.convolve(d,np.ones(k)/k,"same")
-    for q,x in X.items():
-        if np.abs(x).max()<1e-6:continue
-        y=z.hp(x,75);y/=np.abs(y).max();y=np.tanh(y*1.4)*.55;z.add(z.V,y,T[q][0])
-    ev=np.sqrt(np.convolve(z.V**2,np.ones(4800)/4800,"same"));du=1-.45*np.clip(ev/.06,0,1);Y=z.V+z.F*.6+M*d*du;Y[-9600:]*=np.linspace(1,0,9600);sf.write("mix.wav",np.tanh(Y*1.05),SR);print("sonido",round(END,1));sys.exit()
-def escena(n,p,t,cam,tl,quien=None,boca=0):
+        a=s(m["desde"])+m.get("mas",0) if i else 0;b=(s(U[i+1]["desde"])+U[i+1].get("mas",0)) if i+1<len(U) else END-.1
+        if not m.get("calla"):ms.append((a,b,m["estilo"],m.get("tono",0)))
+    z.cierra(X,T,END,[(s(k)+a,s(k2)+b) for k,a,k2,b in GU.get("silencios",[])],ms,[p[0] for p in PL],GU.get("semilla",7));print("sonido",round(END,1));sys.exit()
+def escena(n,p,t,cam,tl,quien=None,boca=0,capa=None):
     q=C.ImageSurface(C.FORMAT_RGB24,W,H);c=C.Context(q);x,y,z=cam
     c.translate(W/2,H/2);c.scale(z,z);c.translate(-min(max(x,W/2/z),W-W/2/z),-min(max(y,H/2/z),H-H/2/z))
     dib.ES[n](c,dib.P(p,_t=tl,_quien=quien,_boca=boca),t)
+    if capa:c.identity_matrix();capa(c)
     return np.frombuffer(q.get_data(),np.uint8).reshape(H,W,4)[...,:3].copy()
 if MO=="portada":
     p=GU["miniatura"];cv2.imwrite("miniatura.png",escena(p["dibujo"],p.get("p",{}),p.get("t",1.3),(960,540,1),p.get("tl",9)));im=cv2.imread("miniatura.png");cv2.imwrite("miniatura.jpg",cv2.resize(im,(1280,720),interpolation=cv2.INTER_AREA),[cv2.IMWRITE_JPEG_QUALITY,93]);os.remove("miniatura.png");sys.exit()
@@ -91,13 +87,13 @@ ks=list(T.items())
 def quien(t):
     for k,(a,b) in ks:
         if a<=t<b:return QU.get(k)
+import ritmo as ri
+CH=[tuple(q) for q in CH];RI=ri.Ritmo(LN,T,CH,PL,END,W,H,foco=(W/2,H*.5));PA=ri.palabras(CH)
 def frame(i):
-    t=i/30;a,p,b=[q for q in PL if q[0]<=t][-1];u=es(p01(t,a,b));c0=p.get("de",[960,540,1]);c1=p.get("a",c0);kz=1+.035*max(0,1-(t-a)/.16)*(0 if p.get("suave") else 1)
-    fr=escena(p["dibujo"],p["p"],t,(L(c0[0],c1[0],u),L(c0[1],c1[1],u),L(c0[2],c1[2],u)*kz),t-a,quien(t),float(AE[min(len(AE)-1,int(t*60))]))
-    for x,y,tx,v in CH:
-        if x<=t<y+.04:
-            m,al=sub(tx,v);yy=p.get("sub_y",945);fr[yy:yy+120]=np.clip(fr[yy:yy+120]*al+m,0,255).astype(np.uint8);break
-    return fr
+    t=i/30;a,p,b=[q for q in PL if q[0]<=t][-1];u=es(p01(t,a,b));c0=p.get("de",[960,540,1]);c1=p.get("a",c0);cam=(L(c0[0],c1[0],u),L(c0[1],c1[1],u),L(c0[2],c1[2],u))
+    fr=escena(p["dibujo"],p["p"],t,cam if p.get("suave") else RI.camara(t,cam),t-a,quien(t),float(AE[min(len(AE)-1,int(t*60))]),None if p.get("suave") else RI.capa(t))
+    if not p.get("suave"):fr=RI.barrido(fr,t)
+    ri.pinta_sub(fr,PA,t,p.get("sub_y",945)-10,W,alto=130,z0=64,ancho=1640,col=GU.get("colores"));return fr
 if MO=="tiempos":
     print("END",round(END,1),"palabras",sum(len(l.get("texto","").split()) for l in LN))
     for a,p,b in PL:print(round(a,1),round(b-a,1),p["dibujo"])

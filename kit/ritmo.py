@@ -26,7 +26,7 @@ class Ritmo:
         x,y,z=cam;a=[p for p in s.PL if p[0]<=t][-1][0];k=0;t0=a
         for tt,kk in s.sal:
             if a<=tt<=t:k=kk;t0=tt
-        d=(0,.055,.02,.075)[k%4];pr=(0,.055,.02,.075)[(k-1)%4] if k else 0;w=min(1,(t-t0)/.13);w=1-(1-w)**3;z*=1+pr+(d-pr)*w
+        d=(0,.055,.02,.075)[k%4];pr=(0,.055,.02,.075)[(k-1)%4] if k else 0;w=min(1,(t-t0)/.13);w=1-(1-w)**3;z*=1+(pr+(d-pr)*w)*(1 if s.W<s.H else .5)
         z*=1+.05*max(0,1-(t-a)/.16)
         for tt,f,_ in s.g:
             q=t-tt

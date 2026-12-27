@@ -13,27 +13,30 @@
   "serie": "Who's Paying?",
   "titulo": "How Costco Survives a $1.50 Hot Dog",
   "buffer": "6b2fd0d63b7750b7ea063026",
-  "estado": "programado 2026-12-27 22:00; falta miniatura y primer comentario",
+  "estado": "programado 2026-12-27 22:00; falta miniatura y primer comentario; versión nueva puesta",
   "giro": "se paga por entrar",
-  "youtube": null
+  "youtube": null,
+  "musica": "funk"
  },
  {
   "id": "pick-1-1000",
   "serie": "Pick One",
   "titulo": "$1,000 Now or $100 a Month?",
   "buffer": "6b2fd0d673b72b98a426caf0",
-  "estado": "programado 2026-12-28 22:00; falta miniatura y primer comentario",
+  "estado": "programado 2026-12-28 22:00; falta miniatura y primer comentario; versión nueva puesta",
   "giro": "importa quién paga",
-  "youtube": null
+  "youtube": null,
+  "musica": "disco"
  },
  {
   "id": "whatif-1-bankrun",
   "serie": "What If",
   "titulo": "What If Everyone Wants Their Cash Today?",
   "buffer": "6b2fd2411190b2fe841152ee",
-  "estado": "programado 2026-12-29 22:00; falta miniatura y primer comentario",
+  "estado": "programado 2026-12-29 22:00; falta miniatura y primer comentario; versión nueva puesta",
   "giro": "el dinero está en casa del vecino",
-  "youtube": null
+  "youtube": null,
+  "musica": "western"
  },
  {
   "id": "pick-2-minimum",
@@ -49,9 +52,11 @@
   "serie": "Expensive Oops",
   "titulo": "The Bank That Sent $900 Million by Mistake",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-27 17:00; miniatura puesta; falta primer comentario",
+  "estado": "programado en Studio 2026-12-27 17:00 (versión nueva); miniatura puesta; falta primer comentario",
   "giro": "el juez dijo que se lo quedaran (y luego lo cambió la apelación)",
-  "youtube": "-QkaTIAhlsY"
+  "youtube": "Is9sD2o986o",
+  "version_antigua_privada": "-QkaTIAhlsY",
+  "musica": "atraco"
  },
  {
   "id": "nudge-1-dress",
@@ -60,7 +65,8 @@
   "buffer": null,
   "estado": "programado en Studio 2026-12-28 17:00; miniatura puesta; falta primer comentario",
   "giro": "a 39 se vende más que a 34, pero a 44 no",
-  "youtube": "tbxcC5TYK84"
+  "youtube": "tbxcC5TYK84",
+  "musica": "bossa"
  },
  {
   "id": "pays-2-giftcards",
@@ -69,7 +75,8 @@
   "buffer": null,
   "estado": "programado en Studio 2026-12-29 17:00; FALTA MINIATURA (limite diario de YouTube el 26-12) y primer comentario",
   "giro": "lo que nadie gasta cuenta como ingreso",
-  "youtube": "DoLi8eMCnXo"
+  "youtube": "DoLi8eMCnXo",
+  "musica": "swing"
  },
  {
   "id": "largo-1-hoover",
@@ -78,6 +85,7 @@
   "buffer": null,
   "estado": "programado en Studio 2026-12-29 19:30; pantalla final puesta; FALTA MINIATURA (límite diario) y primer comentario. Borrador sobrante IvSZWo9v7-A: borrar solo con el sí de Artur",
   "giro": "volaron a América para quejarse de que no los llevaban a América",
-  "youtube": "XJwJK5-ekfg"
+  "youtube": "XJwJK5-ekfg",
+  "musica": "varios"
  }
 ]
