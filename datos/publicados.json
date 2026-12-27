@@ -63,27 +63,29 @@
   "serie": "The Nudge",
   "titulo": "They Raised the Price. Sales Went Up.",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-28 17:00; miniatura puesta; falta primer comentario",
+  "estado": "programado en Studio 2026-12-28 17:00 (versión nueva); miniatura puesta; falta primer comentario. OJO: comprobar que la antigua tbxcC5TYK84 queda en PRIVADO antes de esa hora",
   "giro": "a 39 se vende más que a 34, pero a 44 no",
-  "youtube": "tbxcC5TYK84",
-  "musica": "bossa"
+  "youtube": "GOOHQajhuxk",
+  "musica": "bossa",
+  "version_antigua_privada": "tbxcC5TYK84"
  },
  {
   "id": "pays-2-giftcards",
   "serie": "Who's Paying?",
   "titulo": "$222 Million of Coffee Nobody Drank",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-29 17:00; FALTA MINIATURA (limite diario de YouTube el 26-12) y primer comentario",
+  "estado": "programado en Studio 2026-12-29 17:00 (versión nueva); miniatura puesta; falta primer comentario. OJO: poner la antigua DoLi8eMCnXo en PRIVADO antes de esa hora",
   "giro": "lo que nadie gasta cuenta como ingreso",
-  "youtube": "DoLi8eMCnXo",
-  "musica": "swing"
+  "youtube": "-_X6FHrZiZE",
+  "musica": "swing",
+  "version_antigua_privada": "DoLi8eMCnXo"
  },
  {
   "id": "largo-1-hoover",
   "serie": "Largo",
   "titulo": "This $180 Vacuum Came With 2 Free Flights to America",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-29 19:30; pantalla final puesta; FALTA MINIATURA (límite diario) y primer comentario. Borrador sobrante IvSZWo9v7-A: borrar solo con el sí de Artur",
+  "estado": "antiguo XJwJK5-ekfg programado en Studio 2026-12-29 19:30. Versión nueva lista en subidas@e3c8ab9483 (61 MB): subirla, miniatura, pantalla final, programar 19:30 y dejar la antigua en privado. Borrador sobrante IvSZWo9v7-A: borrar solo con el sí de Artur",
   "giro": "volaron a América para quejarse de que no los llevaban a América",
   "youtube": "XJwJK5-ekfg",
   "musica": "varios"

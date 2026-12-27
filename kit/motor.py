@@ -99,7 +99,7 @@ def exporta(frame,END):
         cv2.imwrite("hoja.png",np.vstack([np.hstack(r[q:q+8]) for q in range(0,len(r),8)]))
     else:
         a,b=[int(float(q)*N) for q in sys.argv[2:4]];o=sys.argv[4]
-        ff=subprocess.Popen(f"ffmpeg -y -loglevel error -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r 30 -i - -c:v libx264 -b:v 7500k -maxrate 11000k -bufsize 15000k -preset veryfast -pix_fmt yuv420p -threads 2 {o}.tmp.mp4".split(),stdin=subprocess.PIPE)
+        ff=subprocess.Popen(f"ffmpeg -y -loglevel error -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r 30 -i - -c:v libx264 -crf 18 -maxrate 11000k -bufsize 15000k -preset veryfast -tune animation -pix_fmt yuv420p -threads 2 {o}.tmp.mp4".split(),stdin=subprocess.PIPE)
         for i in range(a,b):ff.stdin.write(cv2.cvtColor(frame(i),cv2.COLOR_BGR2RGB).tobytes())
         ff.stdin.close();assert ff.wait()==0;os.replace(o+".tmp.mp4",o+".mp4");print("OK",a,b)
     salir()
