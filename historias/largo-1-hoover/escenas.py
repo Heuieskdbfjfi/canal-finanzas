@@ -407,15 +407,18 @@ def _(c,p,t):
     if p.t>2.5: letrero(c,"WHO'S PAYING",1310,370,120,WHITE,INK,-.03,pop((p.t-2.4)/.3));letrero(c,"FOR IT?",1310,600,170,BUT,INK,.02,pop((p.t-3.0)/.3) if p.t>3 else 0)
 @es_("fin")
 def _(c,p,t):
-    c.set_source_rgb(*INK);c.paint();txt(c,"Would you have bought the vacuum?",960,130,86,WHITE)
+    # YouTube solo deja enlaces entre y=140 y y=915: los huecos van en y 545-896
+    c.set_source_rgb(*INK);c.paint();txt(c,"Would you have bought the vacuum?",960,98,80,WHITE)
     for i,(k,a,col,w) in enumerate((("A","Yes. Two, please.",CORAL,"N"),("B","No. What's the catch?",SKY,"D"))):
         u=pop((p.t-.0-.35*i)/.3) if p.t>.35*i else 0
         if u<=0: continue
-        x=70+i*910;c.save();c.translate((1-u)*(-1 if i==0 else 1)*1100,0);rr(c,x,190,870,360,44);path_fs(c,col,15);c.save();rr(c,x+7,197,856,346,38);c.clip();hop=abs(math.sin(t*5+i*1.5))*12;coin(c,w,x+165,600-hop,.7 if w=="N" else .95,t,(.5,-.1),"happy" if w=="N" else "smug",(-200,-40),(200,-40));c.restore()
-        c.arc(x+575,285,62,0,7);path_fs(c,WHITE,12);txt(c,k,x+575,314,84);txt(c,a,x+575,455,46);c.restore()
-    if p.t>1.0: letrero(c,"Comment A or B",960,650,74,BUT,INK,0,pop((p.t-1)/.3))
-    # huecos para la pantalla final de YouTube
-    if p.t>1.6: rr(c,330,730,560,315,20);path_fs(c,NOCHE,10,AZUL);rr(c,1030,730,560,315,20);path_fs(c,NOCHE,10,AZUL);txt(c,"more bad ideas",610,900,50,hx("8C97C9"));txt(c,"with Nickel & Dime",1310,900,50,hx("8C97C9"))
+        x=70+i*910;c.save();c.translate((1-u)*(-1 if i==0 else 1)*1100,0);rr(c,x,145,870,265,40);path_fs(c,col,14);c.save();rr(c,x+7,152,856,251,34);c.clip();hop=abs(math.sin(t*5+i*1.5))*12;coin(c,w,x+165,475-hop,.62 if w=="N" else .84,t,(.5,-.1),"happy" if w=="N" else "smug",(-200,-40),(200,-40));c.restore()
+        c.arc(x+575,222,54,0,7);path_fs(c,WHITE,12);txt(c,k,x+575,248,74);txt(c,a,x+575,356,46);c.restore()
+    if p.t>1.0: letrero(c,"Comment A or B",960,478,60,BUT,INK,0,pop((p.t-1)/.3))
+    if p.t>1.6:
+        for x in(290,1005): rr(c,x-6,539,637,363,22);path_fs(c,NOCHE,10,AZUL)
+        txt(c,"more bad ideas",602,735,54,hx("8C97C9"));txt(c,"start here",1317,735,54,hx("8C97C9"))
+        txt(c,"subscribe for more expensive mistakes",960,1000,56,hx("8C97C9"))
 @es_("mini")
 def _(c,p,t):
     fondo(c,hx("2F6BFF"),.4,2000);[(c.move_to(960,560),c.arc(960,560,1500,i*math.pi/9,i*math.pi/9+.17),c.close_path(),c.set_source_rgba(1,1,1,.12),c.fill()) for i in range(18)]
