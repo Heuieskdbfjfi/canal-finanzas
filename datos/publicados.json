@@ -13,7 +13,7 @@
   "serie": "Who's Paying?",
   "titulo": "How Costco Survives a $1.50 Hot Dog",
   "buffer": "6b2fd0d63b7750b7ea063026",
-  "estado": "programado 2026-12-27 21:00; falta miniatura y primer comentario",
+  "estado": "programado 2026-12-27 20:30; falta miniatura y primer comentario",
   "giro": "se paga por entrar",
   "youtube": null
  },
@@ -22,7 +22,7 @@
   "serie": "Pick One",
   "titulo": "$1,000 Now or $100 a Month?",
   "buffer": "6b2fd0d673b72b98a426caf0",
-  "estado": "programado 2026-12-28 21:00; falta miniatura y primer comentario",
+  "estado": "programado 2026-12-28 20:30; falta miniatura y primer comentario",
   "giro": "importa quién paga",
   "youtube": null
  },
@@ -31,7 +31,7 @@
   "serie": "What If",
   "titulo": "What If Everyone Wants Their Cash Today?",
   "buffer": "6b2fd2411190b2fe841152ee",
-  "estado": "programado 2026-12-29 21:00; falta miniatura y primer comentario",
+  "estado": "programado 2026-12-29 20:30; falta miniatura y primer comentario",
   "giro": "el dinero está en casa del vecino",
   "youtube": null
  },
@@ -40,7 +40,7 @@
   "serie": "Pick One",
   "titulo": "Same $86 Payment. 7 Years Apart.",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-26 21:00; miniatura puesta; falta primer comentario",
+  "estado": "publicado 2026-12-26 21:00; miniatura y primer comentario puestos",
   "giro": "el mínimo encoge con la deuda y la alarga",
   "youtube": "9jTP6X7EiU4"
  },
@@ -49,7 +49,7 @@
   "serie": "Expensive Oops",
   "titulo": "The Bank That Sent $900 Million by Mistake",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-27 17:00; miniatura puesta; falta primer comentario",
+  "estado": "programado en Studio 2026-12-27 13:00; miniatura puesta; falta primer comentario",
   "giro": "el juez dijo que se lo quedaran (y luego lo cambió la apelación)",
   "youtube": "-QkaTIAhlsY"
  },
@@ -58,7 +58,7 @@
   "serie": "The Nudge",
   "titulo": "They Raised the Price. Sales Went Up.",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-28 17:00; miniatura puesta; falta primer comentario",
+  "estado": "programado en Studio 2026-12-28 13:00; miniatura puesta; falta primer comentario",
   "giro": "a 39 se vende más que a 34, pero a 44 no",
   "youtube": "tbxcC5TYK84"
  },
@@ -67,7 +67,7 @@
   "serie": "Who's Paying?",
   "titulo": "$222 Million of Coffee Nobody Drank",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-29 17:00; FALTA MINIATURA (limite diario de YouTube el 26-12) y primer comentario",
+  "estado": "programado en Studio 2026-12-29 13:00; FALTA MINIATURA (limite diario de YouTube el 26-12) y primer comentario",
   "giro": "lo que nadie gasta cuenta como ingreso",
   "youtube": "DoLi8eMCnXo"
  }

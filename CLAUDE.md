@@ -31,14 +31,15 @@ Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada 
 3. **Hacer los vídeos que falten para cubrir los dos o tres días siguientes a dos por día**, de series distintas, y revisarlos.
 4. `bash kit/subir.sh <id>`, Buffer `upload_asset` con el enlace y `create_post`. Poner la miniatura en YouTube Studio cuando esté publicado (Buffer no la pone), y escribir el primer comentario con las opciones A y B (campo `comentario` del guion) desde youtube.com, con la cuenta Nickel vs Dime. Al empezar cada encargo, hacerlo con los que ya hayan salido y no lo tengan.
 5. Guardar: `publicados.json`, `git add -A`, commit y push a main. Contar en pocas líneas qué sale, a qué hora y qué cambia. Los lunes, añadir un resumen corto de la semana.
-«estadísticas» = solo el paso 1. «para» = no publicar más: borrar de Buffer lo programado y no publicado de este canal, y decirlo.
+«estadísticas» = solo el paso 1. «para» = no publicar más: quitar lo programado y no publicado de este canal en Buffer y también en YouTube Studio (dejarlo en privado), y decirlo.
 
 ## Publicar
-- Buffer: organización 6b2ed68683bf5bf96a63a941, canal **6b2f916301be4a856c057b96 (Nickel vs Dime)**. Mirar el nombre con `list_channels` antes de programar; el otro canal es de terror y no se toca.
+- Buffer: organización 6b2ed68683bf5bf96a63a941, canal **6b2f916301be4a856c057b96 (Nickel vs Dime)**. Mirar el nombre con `list_channels` antes de programar; los demás (Las Tres y Diez, Past On Sticks) no se tocan.
 - `create_post`: schedulingType automatic, mode customScheduled, type short, categoryId 27, madeForKids false, isAiGenerated true, privacy public. Texto = descripción + tres etiquetas.
 - Buffer gratis: 1 Short cada 24 h por canal y 10 en cola; el segundo del día va por YouTube Studio, gratis. Sin miniatura ni primer comentario.
-- **Dos vídeos al día, de series distintas (Artur, 26-12-2026), sin pagar:** 17:00 de Madrid subido en YouTube Studio desde el navegador de la app (`kit/studio.js`, pasos dentro; ventana 1300x1000) y 21:00 con Buffer. Son horas de prueba, se cambian cuando haya datos.
-- YouTube limita las miniaturas por día sin verificación del canal (el 26-12-2026 entraron 4). Repartirlas; la verificación solo la hace Artur y no hace falta de momento.
+- **Dos vídeos al día, de series distintas, SIEMPRE a las 13:00 y a las 20:30 de Madrid (Artur, 27-12-2026), sin pagar.** El de las 13:00 se sube en YouTube Studio desde el navegador de la app (`kit/studio.js`, pasos dentro; ventana 1300x1000) y el de las 20:30 va con Buffer. No cambiar las horas por cuenta propia: si los datos dicen que otra va mejor, proponérselo.
+- Para cambiar la hora de un vídeo ya programado en Studio: Contenido > Shorts > clic en «Programado», elegir la hora en la lista y Programar. Pasar el ratón por encima enseña la hora guardada.
+- YouTube limita las miniaturas por día sin verificación del canal (el 26-12-2026 entraron 4 y a las 2:10 del 27 seguía bloqueado: esperar 24 h). Repartirlas; la verificación solo la hace Artur y no hace falta de momento.
 - **La configuración del canal la lleva el asistente (Artur, 26-12-2026); él solo pide vídeos.** Avisarle solo si hace falta su contraseña, un gasto o algo que no se pueda deshacer. País de residencia: España (puesto el 26-12-2026). No cambiarlo a EE. UU.: según la ayuda de YouTube no influye en las recomendaciones y sí cuenta para el programa de ingresos.
 - Canal en YouTube: UCCIS883xcYd4ED3S0w2NL8Q. Metricool está ocupado por el otro canal.
 - Foto y banner: `marca/`. Los vídeos se dejan en la rama `subidas` hasta que estén publicados.
