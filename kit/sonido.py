@@ -83,4 +83,4 @@ def cierra(X,T,END,cortes=(),fin=None,out="mix.wav",semilla=3,raiz=48,bpm=116):
     for q,x in X.items():
         y=hp(x,75);y/=np.abs(y).max();y=np.tanh(y*1.4)*.55;add("V",y,T[q][0])
     e=np.sqrt(np.convolve(V**2,np.ones(4800)/4800,"same"));du=1-.45*np.clip(e/.06,0,1);Y=V+F*.6+M*d*du;Y[-4800:]*=np.linspace(1,0,4800);sf.write(out,np.tanh(Y*1.05),sr)
-EFX=dict(pop=pop_,silbido=silbido,boing=boing,caja=caja_reg,pum=pum,error=error,teclas=teclas,papel=papel,mazo=mazo,click=click,tecla=lambda t:tick(t,.16),mensaje=msg)
+EFX=dict(pop=pop_,silbido=silbido,boing=boing,caja=caja_reg,pum=pum,error=error,teclas=teclas,papel=papel,mazo=mazo,click=click,golpes=golpes,tecla=lambda t:tick(t,.16),mensaje=msg)

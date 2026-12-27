@@ -20,5 +20,5 @@ window.todo=async id=>{
   for(let i=0;i<3;i++){q.querySelector('#next-button').click();await zz(1500)}
   q.querySelector('#second-container-expand-button')?.click();await zz(1000);return {s,...r}};
 // Después: abrir el calendario, clic en el día; clic en la hora y ELEGIRLA EN LA LISTA (escribirla a veces falla):
-//   [...document.querySelectorAll('tp-yt-paper-item')].find(x=>x.textContent.trim()=='13:00').scrollIntoView({block:'center'}) y clic encima.
+//   [...document.querySelectorAll('tp-yt-paper-item')].find(x=>x.textContent.trim()=='17:00').scrollIntoView({block:'center'}) y clic encima.
 // Captura para comprobar fecha y hora, Programar, esperar 10 s y leer el aviso. Mirar la miniatura en la lista: hay un límite diario (el 26-12-2026 entraron 4).

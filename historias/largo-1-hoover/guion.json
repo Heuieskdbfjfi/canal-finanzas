@@ -1,0 +1,3364 @@
+{
+ "id": "largo-1-hoover",
+ "serie": "Largo",
+ "titulo": "This $180 Vacuum Came With 2 Free Flights to America",
+ "descripcion": "In 1992, Hoover in Britain offered two free plane tickets with a vacuum cleaner. An estimated 300,000 customers said yes. It did not go well. This is the true story of one of the most expensive promotions ever, told by two coins.\n\n0:00 The deal\n0:28 A warehouse full of vacuums\n1:09 The fine print\n1:48 Then they added America\n2:31 The rush\n3:01 The excuses\n3:19 Dave takes a hostage\n4:00 The bill arrives\n4:37 The customers strike back\n5:01 What it really cost\n5:31 The lesson\n\nNotes: dollar figures from 1992-93 use the exchange rate in the press of the time (100 pounds = about $149). Numbers vary between sources: estimates of the people who qualified go from 200,000 (UPI, March 1993) to 300,000 (The Hustle). UPI (September 1993) reported a minimum spend of 250 pounds for the American flights; other sources say 100 pounds. The phone call, the plane names and all the jokes are ours.\n\nSources:\nUPI, Mar 31, 1993 (three executives fired): https://www.upi.com/Archives/1993/03/31/Hoover-top-executives-fired-for-free-flights-offer/6398733554000/\nUPI, Apr 27, 1993 (cheapest product $177, $30 million charge): https://www.upi.com/Archives/1993/04/27/Promotion-fiasco-leaves-Maytag-with-loss/6906735883200\nUPI, Sep 29, 1993 (1,400 hours, \"extreme gullibility\"): https://www.upi.com/Archives/1993/09/29/Legal-action-over-Hoovers-free-flight-deal-ruled-out/2489749275200/\nTIME, Apr 12, 1993 (inconvenient airports and dates): https://time.com/archive/6722860/marketing-madness/\nThe Spokesman-Review, May 31, 1995 ($72 million, sale and $130 million loss): https://www.spokesman.com/stories/1995/may/31/maytag-plans-to-sell-hoover-europe-unit/\nMaytag, Form 8-K, 1995 (sale to Candy): https://www.sec.gov/Archives/edgar/data/0000063541/000006354195000011/0000063541-95-000011.txt\nMarketing Week (the expert who refused to cover it): https://www.marketingweek.com/the-perils-of-ignoring-risk-management-advice/\nThe Hustle (paperwork, 300,000 buyers, the van, the club): https://thehustle.co/the-worst-sales-promotion-in-history\nMuseum of Failure (50,000 expected, 220,000 flew, courts until 1998): https://www.museumoffailure.com/exhibits/hoover-free-flights\nNow I Know (Dave and the repairman): https://nowiknow.com/the-marketing-stunt-that-vacuumed-up-a-whole-company/\nWikipedia (Iowa meeting, royal warrant): https://en.wikipedia.org/wiki/Hoover_free_flights_promotion\n\nNot affiliated with Hoover, Maytag or Candy.\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "It's 1992 and this vacuum comes with two free flights. A: Yes, two please. B: No, what's the catch?",
+ "etiquetas": [
+  "money",
+  "business",
+  "history"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3,
+  "M": 0,
+  "R": 8
+ },
+ "vel": {
+  "N": 1.08,
+  "K": 1.05,
+  "D": 1.1,
+  "M": 1.1,
+  "R": 1.05
+ },
+ "colores": {
+  "N": [
+   1,
+   1,
+   1
+  ],
+  "K": [
+   1,
+   0.83,
+   0.36
+  ],
+  "D": [
+   0.59,
+   0.84,
+   1
+  ],
+  "M": [
+   1,
+   0.72,
+   0.8
+  ],
+  "R": [
+   0.75,
+   0.93,
+   0.6
+  ]
+ },
+ "cola": 9.5,
+ "musica": [
+  {
+   "desde": "a1",
+   "semilla": 21,
+   "raiz": 50,
+   "bpm": 124
+  },
+  {
+   "desde": "b1",
+   "semilla": 5,
+   "raiz": 45,
+   "bpm": 108,
+   "prog": [
+    [
+     0,
+     4,
+     7
+    ],
+    [
+     5,
+     9,
+     12
+    ],
+    [
+     2,
+     5,
+     9
+    ],
+    [
+     7,
+     11,
+     14
+    ]
+   ]
+  },
+  {
+   "desde": "c1",
+   "semilla": 9,
+   "raiz": 43,
+   "bpm": 100,
+   "prog": [
+    [
+     0,
+     3,
+     7
+    ],
+    [
+     8,
+     12,
+     15
+    ],
+    [
+     5,
+     8,
+     12
+    ],
+    [
+     7,
+     11,
+     14
+    ]
+   ]
+  },
+  {
+   "desde": "d1",
+   "semilla": 14,
+   "raiz": 48,
+   "bpm": 120
+  },
+  {
+   "desde": "e1",
+   "semilla": 33,
+   "raiz": 52,
+   "bpm": 132,
+   "prog": [
+    [
+     0,
+     4,
+     7
+    ],
+    [
+     7,
+     11,
+     14
+    ],
+    [
+     9,
+     12,
+     16
+    ],
+    [
+     5,
+     9,
+     12
+    ]
+   ]
+  },
+  {
+   "desde": "f1",
+   "semilla": 8,
+   "raiz": 45,
+   "bpm": 104,
+   "prog": [
+    [
+     0,
+     3,
+     7
+    ],
+    [
+     5,
+     8,
+     12
+    ],
+    [
+     8,
+     12,
+     15
+    ],
+    [
+     7,
+     11,
+     14
+    ]
+   ]
+  },
+  {
+   "desde": "g1",
+   "semilla": 17,
+   "raiz": 43,
+   "bpm": 112,
+   "prog": [
+    [
+     0,
+     4,
+     7
+    ],
+    [
+     10,
+     14,
+     17
+    ],
+    [
+     5,
+     9,
+     12
+    ],
+    [
+     0,
+     4,
+     7
+    ]
+   ]
+  },
+  {
+   "desde": "h1",
+   "semilla": 26,
+   "raiz": 47,
+   "bpm": 110,
+   "prog": [
+    [
+     0,
+     3,
+     7
+    ],
+    [
+     8,
+     12,
+     15
+    ],
+    [
+     3,
+     7,
+     10
+    ],
+    [
+     10,
+     14,
+     17
+    ]
+   ]
+  },
+  {
+   "desde": "i1",
+   "semilla": 40,
+   "raiz": 50,
+   "bpm": 126
+  },
+  {
+   "desde": "j1",
+   "semilla": 12,
+   "raiz": 45,
+   "bpm": 98,
+   "prog": [
+    [
+     0,
+     3,
+     7
+    ],
+    [
+     5,
+     8,
+     12
+    ],
+    [
+     8,
+     12,
+     15
+    ],
+    [
+     7,
+     11,
+     14
+    ]
+   ]
+  },
+  {
+   "desde": "k1",
+   "semilla": 3,
+   "raiz": 48,
+   "bpm": 116
+  }
+ ],
+ "silencios": [
+  [
+   "a8",
+   0.75,
+   "tit",
+   0
+  ],
+  [
+   "c7",
+   1.0,
+   "c8",
+   0
+  ],
+  [
+   "d3",
+   2.6,
+   "d5",
+   0
+  ],
+  [
+   "d10",
+   1.2,
+   "d11",
+   0
+  ],
+  [
+   "e9",
+   0.9,
+   "f1",
+   0
+  ],
+  [
+   "g1",
+   0.8,
+   "g2",
+   0
+  ],
+  [
+   "g5",
+   3.6,
+   "g7",
+   0
+  ],
+  [
+   "h8",
+   0,
+   "h9",
+   1.2
+  ],
+  [
+   "i6",
+   1.9,
+   "i8",
+   0
+  ],
+  [
+   "k5",
+   1.4,
+   "k7",
+   0
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini"
+ },
+ "lineas": [
+  {
+   "id": "a1",
+   "voz": "N",
+   "texto": "In nineteen ninety-two, a vacuum cleaner in Britain came with two free plane tickets to America.",
+   "efectos": [
+    [
+     "pum",
+     0.3,
+     0.6
+    ],
+    [
+     "pop",
+     3.2
+    ],
+    [
+     "pop",
+     3.6
+    ],
+    [
+     "silbido",
+     4.4,
+     0.7,
+     0.25
+    ]
+   ],
+   "cap": "The deal",
+   "sub": "In 1992, a vacuum cleaner in Britain came with 2 free plane tickets to America.",
+   "plano": {
+    "dibujo": "oferta",
+    "p": {
+     "t1": 3.2,
+     "t2": 3.6
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "voz": "N",
+   "texto": "The vacuum cost about a hundred eighty dollars. The tickets were worth about nine hundred.",
+   "efectos": [
+    [
+     "caja",
+     1.1
+    ],
+    [
+     "caja",
+     3.7
+    ]
+   ],
+   "sub": "The vacuum cost about $180. The tickets were worth about $900.",
+   "plano": {
+    "dibujo": "precio",
+    "p": {
+     "t1": "@a2+1.0",
+     "t2": "@a2+3.6"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "a3",
+   "voz": "K",
+   "texto": "That's a great deal!",
+   "efectos": [
+    [
+     "boing",
+     0.1,
+     0.2
+    ]
+   ],
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "CORAL",
+     "m": "happy"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "a4",
+   "voz": "N",
+   "texto": "An estimated three hundred thousand customers thought so too.",
+   "efectos": [
+    [
+     "papel",
+     0,
+     2.2,
+     0.2
+    ],
+    [
+     "caja",
+     2.2
+    ]
+   ],
+   "sub": "An estimated 300,000 customers thought so too.",
+   "plano": {
+    "dibujo": "multitud",
+    "p": {
+     "n": 300000
+    },
+    "de": [
+     960,
+     540,
+     1.12
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "a5",
+   "voz": "D",
+   "texto": "The company forgot to do the math.",
+   "efectos": [
+    [
+     "teclas",
+     0.2,
+     0.8
+    ]
+   ],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "D",
+     "col": "SKY",
+     "m": "flat",
+     "calc": 1
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "a6",
+   "voz": "N",
+   "texto": "It cost tens of millions of dollars. It got three bosses fired. And a repair van was held hostage, for thirteen days.",
+   "efectos": [
+    [
+     "caja",
+     0.3
+    ],
+    [
+     "silbido",
+     2.2,
+     0.4,
+     0.3
+    ],
+    [
+     "boing",
+     2.4,
+     0.25
+    ],
+    [
+     "pum",
+     5.2
+    ],
+    [
+     "pop",
+     6.0
+    ]
+   ],
+   "sub": "It cost tens of millions of dollars. It got 3 bosses fired. And a repair van was held hostage, for 13 days.",
+   "planos": [
+    [
+     0,
+     {
+      "dibujo": "billetes",
+      "p": {},
+      "de": [
+       960,
+       540,
+       1
+      ],
+      "a": [
+       960,
+       560,
+       1.06
+      ]
+     }
+    ],
+    [
+     2.0,
+     {
+      "dibujo": "sillas",
+      "p": {
+       "t0": 0.35
+      },
+      "de": [
+       960,
+       540,
+       1
+      ],
+      "a": [
+       960,
+       560,
+       1.06
+      ]
+     }
+    ],
+    [
+     4.0,
+     {
+      "dibujo": "furgo13",
+      "p": {
+       "t0": 1.2
+      },
+      "de": [
+       960,
+       540,
+       1
+      ],
+      "a": [
+       960,
+       600,
+       1.12
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "a7",
+   "voz": "K",
+   "texto": "Over a vacuum?",
+   "efectos": [],
+   "despues": 0.12,
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "LILA",
+     "nm": "flat",
+     "dm": "smug",
+     "n": 1.25,
+     "d": 1.4
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "a8",
+   "voz": "D",
+   "texto": "Over a vacuum.",
+   "efectos": [
+    [
+     "pop",
+     0.05
+    ]
+   ],
+   "despues": 0.35
+  },
+  {
+   "id": "tit",
+   "voz": "N",
+   "texto": "",
+   "dur": 2.4,
+   "efectos": [
+    [
+     "pum",
+     0.05
+    ],
+    [
+     "pop",
+     0.35
+    ],
+    [
+     "pop",
+     0.6
+    ],
+    [
+     "caja",
+     1.0
+    ]
+   ],
+   "plano": {
+    "dibujo": "titulo",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ],
+    "suave": 1
+   }
+  },
+  {
+   "id": "b1",
+   "voz": "N",
+   "texto": "This is the story of Hoover. A name so famous in Britain that people there don't vacuum the carpet.",
+   "efectos": [
+    [
+     "papel",
+     0.5,
+     3.6,
+     0.08
+    ]
+   ],
+   "cap": "A warehouse full of vacuums",
+   "plano": {
+    "dibujo": "salon",
+    "p": {
+     "t0": "@b2+0.1"
+    },
+    "de": [
+     960,
+     540,
+     1.0
+    ],
+    "a": [
+     960,
+     560,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "b2",
+   "voz": "N",
+   "texto": "They hoover it.",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "despues": 0.35
+  },
+  {
+   "id": "b3",
+   "voz": "N",
+   "texto": "But in nineteen ninety-two, Britain was in a recession. Hoover's warehouses were full of vacuums and washing machines. And nobody was buying.",
+   "efectos": [
+    [
+     "pop",
+     1.2,
+     0.2
+    ],
+    [
+     "pop",
+     2.0,
+     0.2
+    ],
+    [
+     "pop",
+     2.8,
+     0.2
+    ],
+    [
+     "pop",
+     3.6,
+     0.2
+    ],
+    [
+     "pop",
+     4.4,
+     0.2
+    ],
+    [
+     "papel",
+     5.6,
+     1.2,
+     0.12
+    ]
+   ],
+   "despues": 0.3,
+   "sub": "But in 1992, Britain was in a recession. Hoover's warehouses were full of vacuums and washing machines. And nobody was buying.",
+   "plano": {
+    "dibujo": "almacen",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1.1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "voz": "N",
+   "texto": "The marketing department had to do something. Today, the marketing department will be played by Nickel.",
+   "efectos": [
+    [
+     "silbido",
+     1.6,
+     0.5,
+     0.25
+    ],
+    [
+     "pop",
+     3.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "oficina",
+    "p": {
+     "entra": 1.6,
+     "cartel": 3.4
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b5",
+   "voz": "K",
+   "texto": "Finally. A real job.",
+   "efectos": [],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "oficina",
+    "p": {
+     "entra": -9,
+     "cartel": -9,
+     "nm": "smug"
+    },
+    "de": [
+     800,
+     560,
+     1.35
+    ],
+    "a": [
+     800,
+     560,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "voz": "K",
+   "texto": "Okay. Nobody wants a vacuum. So what do people want?",
+   "efectos": [
+    [
+     "teclas",
+     0.3,
+     0.6,
+     0.15
+    ]
+   ],
+   "plano": {
+    "dibujo": "pizarra",
+    "p": {
+     "t1": "@b7+0.1",
+     "t2": "@b8+0.1",
+     "t3": "@b8+1.2"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "b7",
+   "voz": "D",
+   "texto": "A vacuum that works?",
+   "efectos": [
+    [
+     "pop",
+     0.05
+    ]
+   ],
+   "despues": 0.12
+  },
+  {
+   "id": "b8",
+   "voz": "K",
+   "texto": "A vacation!",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "boing",
+     0.5,
+     0.22
+    ]
+   ],
+   "despues": 0.3
+  },
+  {
+   "id": "b9",
+   "voz": "N",
+   "texto": "So that was the offer. Spend a hundred pounds on Hoover products, about a hundred fifty dollars back then, and get two free round trips to Europe.",
+   "efectos": [
+    [
+     "caja",
+     1.4
+    ],
+    [
+     "pop",
+     3.8
+    ],
+    [
+     "pop",
+     6.5
+    ],
+    [
+     "pop",
+     6.85
+    ],
+    [
+     "silbido",
+     7.4,
+     0.8,
+     0.25
+    ]
+   ],
+   "sub": "So that was the offer. Spend £100 on Hoover products, about $150 back then, and get 2 free round trips to Europe.",
+   "plano": {
+    "dibujo": "trato",
+    "p": {
+     "t1": 1.2,
+     "tb": 3.8,
+     "t2": "@b9+6.5",
+     "t3": "@b9+7.4"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b10",
+   "voz": "D",
+   "texto": "How can you afford that?",
+   "efectos": [],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "MINT",
+     "nm": "smug",
+     "dm": "flat",
+     "n": 1.15,
+     "d": 1.45,
+     "prop": "ticket"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "b11",
+   "voz": "K",
+   "texto": "Simple. Nobody will actually claim the flights.",
+   "efectos": [
+    [
+     "papel",
+     1.0,
+     0.8,
+     0.1
+    ]
+   ],
+   "despues": 0.3
+  },
+  {
+   "id": "c1",
+   "voz": "N",
+   "texto": "And that part wasn't completely crazy. Lots of offers work because most people never get around to claiming them.",
+   "efectos": [
+    [
+     "papel",
+     0.4,
+     1.6,
+     0.12
+    ],
+    [
+     "pop",
+     3.2,
+     0.2
+    ]
+   ],
+   "cap": "The fine print",
+   "plano": {
+    "dibujo": "cajon",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     600,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "voz": "N",
+   "texto": "And just to be safe, Hoover added paperwork.",
+   "efectos": [
+    [
+     "pum",
+     1.6,
+     0.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "papeleo",
+    "p": {
+     "ts": [
+      99,
+      99,
+      99,
+      99,
+      99
+     ],
+     "cae": 0.9
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "voz": "N",
+   "texto": "Mail the receipt within fourteen days. Get a form. Mail that back within fourteen days. Then pick three trips. And Hoover could turn down all three.",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     2.4
+    ],
+    [
+     "pop",
+     2.9
+    ],
+    [
+     "pop",
+     5.4
+    ],
+    [
+     "error",
+     7.6
+    ]
+   ],
+   "despues": 0.2,
+   "sub": "Mail the receipt within 14 days. Get a form. Mail that back within 14 days. Then pick 3 trips. And Hoover could turn down all 3.",
+   "plano": {
+    "dibujo": "papeleo",
+    "p": {
+     "ts": [
+      0.1,
+      2.4,
+      2.9,
+      5.4,
+      7.6
+     ]
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "voz": "D",
+   "texto": "So then you pick three more?",
+   "efectos": [],
+   "despues": 0.12,
+   "sub": "So then you pick 3 more?",
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "BUT",
+     "nm": "smug",
+     "dm": "flat",
+     "n": 1.15,
+     "d": 1.45,
+     "prop": "form"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "voz": "K",
+   "texto": "And if I don't like those, I pick for you.",
+   "efectos": [],
+   "despues": 0.12
+  },
+  {
+   "id": "c6",
+   "voz": "D",
+   "texto": "From an airport near my house?",
+   "efectos": [],
+   "despues": 0.12
+  },
+  {
+   "id": "c7",
+   "voz": "K",
+   "texto": "From an airport near a house.",
+   "efectos": [
+    [
+     "boing",
+     0.9,
+     0.2
+    ]
+   ],
+   "despues": 0.4
+  },
+  {
+   "id": "c8",
+   "voz": "N",
+   "texto": "One expert, whose job was insuring promotions like this, looked at the plan. He warned Hoover about the risks. And he refused to cover it.",
+   "efectos": [
+    [
+     "papel",
+     3.3,
+     1.2,
+     0.14
+    ],
+    [
+     "mazo",
+     7.0
+    ]
+   ],
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "experto",
+    "p": {
+     "t0": 7.0
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "c9",
+   "voz": "K",
+   "texto": "What does he know?",
+   "efectos": [],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "ROSA",
+     "m": "smug"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "voz": "D",
+   "texto": "Numbers.",
+   "efectos": [
+    [
+     "pop",
+     0.05
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "D",
+     "col": "SKY",
+     "m": "smug"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "c11",
+   "voz": "N",
+   "texto": "The ads went out anyway. Two free flights. Unbelievable!",
+   "efectos": [
+    [
+     "papel",
+     0.1,
+     1.0,
+     0.16
+    ],
+    [
+     "pop",
+     1.6
+    ],
+    [
+     "pum",
+     2.8,
+     0.6
+    ]
+   ],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "anuncio",
+    "p": {
+     "t1": 1.6
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "c12",
+   "voz": "D",
+   "texto": "Well. The ad was honest.",
+   "efectos": [],
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "anuncio",
+    "p": {
+     "t1": -9,
+     "dime": 1
+    },
+    "de": [
+     1180,
+     600,
+     1.25
+    ],
+    "a": [
+     1200,
+     600,
+     1.32
+    ]
+   }
+  },
+  {
+   "id": "d1",
+   "voz": "N",
+   "texto": "And at first, it worked. Sales went up. Not that many people asked for the flights.",
+   "efectos": [
+    [
+     "silbido",
+     0.9,
+     1.2,
+     0.2
+    ],
+    [
+     "caja",
+     2.4
+    ]
+   ],
+   "cap": "Then they added America",
+   "plano": {
+    "dibujo": "ventas",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "voz": "K",
+   "texto": "I am a genius.",
+   "efectos": [
+    [
+     "caja",
+     0.3
+    ]
+   ],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "BUT",
+     "m": "smug",
+     "corona": 1
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "voz": "N",
+   "texto": "This was the perfect moment to stop. Take the win. Go home.",
+   "efectos": [],
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "parar",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "voz": "K",
+   "texto": "What if we add America?",
+   "efectos": [
+    [
+     "pum",
+     1.15,
+     0.9
+    ]
+   ],
+   "despues": 0.75,
+   "vel": 0.95,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "CORAL",
+     "m": "happy",
+     "brillo": 1
+    },
+    "de": [
+     960,
+     540,
+     1.0
+    ],
+    "a": [
+     960,
+     520,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "voz": "N",
+   "texto": "New York, or Orlando. Two people. Round trip.",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     1.1
+    ],
+    [
+     "silbido",
+     1.6,
+     1.0,
+     0.25
+    ]
+   ],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "america",
+    "p": {
+     "t1": 0.1,
+     "t2": 1.1
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     900,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "voz": "D",
+   "texto": "How much do you make on one vacuum?",
+   "efectos": [],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "calculo",
+    "p": {
+     "t1": "@d7+0.1",
+     "t2": "@d9+0.3",
+     "t3": "@d11+0.4"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "voz": "K",
+   "texto": "About forty-five dollars!",
+   "efectos": [
+    [
+     "caja",
+     0.1
+    ]
+   ],
+   "despues": 0.12,
+   "sub": "About $45!"
+  },
+  {
+   "id": "d8",
+   "voz": "D",
+   "texto": "And two tickets to America?",
+   "efectos": [],
+   "despues": 0.25
+  },
+  {
+   "id": "d9",
+   "voz": "K",
+   "texto": "About nine hundred.",
+   "efectos": [
+    [
+     "error",
+     0.3
+    ]
+   ],
+   "despues": 0.15,
+   "sub": "About $900."
+  },
+  {
+   "id": "d10",
+   "voz": "D",
+   "texto": "So every time you sell one?",
+   "efectos": [],
+   "despues": 0.35
+  },
+  {
+   "id": "d11",
+   "voz": "K",
+   "texto": "I lose eight hundred fifty dollars.",
+   "efectos": [
+    [
+     "pum",
+     0.4
+    ]
+   ],
+   "despues": 0.2,
+   "sub": "I lose $850."
+  },
+  {
+   "id": "d12",
+   "voz": "D",
+   "texto": "And how many do you want to sell?",
+   "efectos": [],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "ROSA",
+     "nm": "flat",
+     "dm": "flat",
+     "n": 1.2,
+     "d": 1.5,
+     "prop": "aspira"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "d13",
+   "voz": "K",
+   "texto": "As many as possible!",
+   "efectos": [
+    [
+     "boing",
+     0.2
+    ]
+   ],
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "BUT",
+     "m": "happy"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "d14",
+   "voz": "N",
+   "texto": "And that's the whole lesson, in one picture. If you lose money on every sale, selling more doesn't save you. It buries you.",
+   "efectos": [
+    [
+     "pum",
+     3.3,
+     0.5
+    ],
+    [
+     "pum",
+     4.2,
+     0.5
+    ],
+    [
+     "pum",
+     5.1,
+     0.5
+    ],
+    [
+     "pum",
+     6.0,
+     0.7
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "pozo",
+    "p": {
+     "t0": 3.0
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "d15",
+   "voz": "N",
+   "texto": "Imagine a lemonade stand. Lemonade, one dollar. And with every cup, a free pizza.",
+   "efectos": [
+    [
+     "pop",
+     0.2
+    ],
+    [
+     "caja",
+     2.2
+    ],
+    [
+     "pop",
+     4.8
+    ]
+   ],
+   "sub": "Imagine a lemonade stand. Lemonade, $1. And with every cup, a free pizza.",
+   "plano": {
+    "dibujo": "limonada",
+    "p": {
+     "t1": 4.8,
+     "cola": "@d16-0.1",
+     "cartel": "FREE PIZZA"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "d16",
+   "voz": "K",
+   "texto": "Look at that line! They love my lemonade!",
+   "efectos": [
+    [
+     "papel",
+     0,
+     1.2,
+     0.14
+    ]
+   ],
+   "despues": 0.15
+  },
+  {
+   "id": "d17",
+   "voz": "D",
+   "texto": "They're not here for the lemonade.",
+   "efectos": [],
+   "despues": 0.45
+  },
+  {
+   "id": "e1",
+   "voz": "N",
+   "texto": "That winter, Britain went shopping. Not for a vacuum. For a vacation, that happened to come with a free vacuum.",
+   "efectos": [
+    [
+     "caja",
+     1.0
+    ],
+    [
+     "papel",
+     1.6,
+     2.0,
+     0.14
+    ],
+    [
+     "caja",
+     4.2
+    ]
+   ],
+   "cap": "The rush",
+   "plano": {
+    "dibujo": "compras",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1.0
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "voz": "N",
+   "texto": "People bought machines they didn't need. Soon there was a whole second-hand market for them. Never used.",
+   "efectos": [
+    [
+     "pop",
+     0.5,
+     0.2
+    ],
+    [
+     "pop",
+     1.0,
+     0.2
+    ],
+    [
+     "pop",
+     1.5,
+     0.2
+    ],
+    [
+     "pop",
+     2.0,
+     0.2
+    ],
+    [
+     "pop",
+     2.5,
+     0.2
+    ]
+   ],
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "segunda",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1.0
+    ],
+    "a": [
+     960,
+     540,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "voz": "N",
+   "texto": "The factories switched to seven days a week.",
+   "efectos": [
+    [
+     "mazo",
+     0.6,
+     0.3
+    ],
+    [
+     "mazo",
+     1.6,
+     0.3
+    ]
+   ],
+   "sub": "The factories switched to 7 days a week.",
+   "plano": {
+    "dibujo": "fabrica",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "voz": "K",
+   "texto": "We've never been so successful!",
+   "efectos": [],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "MINT",
+     "m": "happy",
+     "corona": 1
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "voz": "D",
+   "texto": "Please stop saying that.",
+   "efectos": [],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "D",
+     "col": "SKY",
+     "m": "flat"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "voz": "N",
+   "texto": "Hoover had expected about fifty thousand people to apply. It got around three hundred thousand. With two tickets each.",
+   "efectos": [
+    [
+     "pop",
+     1.2
+    ],
+    [
+     "silbido",
+     3.6,
+     1.2,
+     0.25
+    ],
+    [
+     "pum",
+     4.8,
+     0.6
+    ]
+   ],
+   "despues": 0.15,
+   "sub": "Hoover had expected about 50,000 people to apply. It got around 300,000. With 2 tickets each.",
+   "plano": {
+    "dibujo": "barras",
+    "p": {
+     "t1": 1.3,
+     "t2": 3.6,
+     "t3": 5.7
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "e7",
+   "voz": "D",
+   "texto": "That's six hundred thousand seats.",
+   "efectos": [
+    [
+     "caja",
+     1.3
+    ]
+   ],
+   "despues": 0.2,
+   "sub": "That's 600,000 seats.",
+   "plano": {
+    "dibujo": "asientos",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1.15
+    ],
+    "a": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "e8",
+   "voz": "K",
+   "texto": "Maybe they'll lose the receipt.",
+   "efectos": [],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "LILA",
+     "nm": "panic",
+     "dm": "flat",
+     "n": 1.2,
+     "d": 1.5
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "e9",
+   "voz": "D",
+   "texto": "They framed the receipt.",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "marco",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "f1",
+   "voz": "N",
+   "texto": "So the travel agents got creative. Inconvenient airports. Terrible dates. Expensive extras.",
+   "efectos": [
+    [
+     "pop",
+     2.2
+    ],
+    [
+     "pop",
+     3.7
+    ],
+    [
+     "pop",
+     4.9
+    ]
+   ],
+   "cap": "The excuses",
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "excusas",
+    "p": {
+     "ts": [
+      2.2,
+      3.7,
+      4.9
+     ]
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "f2",
+   "voz": "K",
+   "texto": "Good news! Your flight is ready.",
+   "efectos": [
+    [
+     "mensaje",
+     -0.35,
+     0.2
+    ]
+   ],
+   "antes": 0.35,
+   "despues": 0.12,
+   "plano": {
+    "dibujo": "telefono",
+    "p": {
+     "nm": "smug"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "f3",
+   "voz": "M",
+   "texto": "Really? When?",
+   "efectos": [],
+   "despues": 0.12
+  },
+  {
+   "id": "f4",
+   "voz": "K",
+   "texto": "Tomorrow. Four in the morning.",
+   "efectos": [],
+   "despues": 0.1,
+   "sub": "Tomorrow. 4 in the morning."
+  },
+  {
+   "id": "f5",
+   "voz": "M",
+   "texto": "From where?",
+   "efectos": [],
+   "despues": 0.2
+  },
+  {
+   "id": "f6",
+   "voz": "K",
+   "texto": "Do you own a boat?",
+   "efectos": [
+    [
+     "boing",
+     0.6,
+     0.2
+    ]
+   ],
+   "despues": 0.45
+  },
+  {
+   "id": "f7",
+   "voz": "N",
+   "texto": "That call is made up. But the complaints were real. Hoover got thousands of them.",
+   "efectos": [
+    [
+     "papel",
+     0,
+     4.2,
+     0.2
+    ],
+    [
+     "pum",
+     3.2,
+     0.4
+    ]
+   ],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "quejas",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "g1",
+   "voz": "N",
+   "texto": "Which brings us to Dave.",
+   "efectos": [
+    [
+     "pum",
+     0.9,
+     0.6
+    ]
+   ],
+   "cap": "Dave takes a hostage",
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "dave",
+    "p": {
+     "solo": 1
+    },
+    "de": [
+     960,
+     540,
+     1.0
+    ],
+    "a": [
+     960,
+     560,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "g2",
+   "voz": "N",
+   "texto": "Dave trained horses in the north of England. He bought a Hoover washing machine, to get the tickets.",
+   "efectos": [
+    [
+     "caja",
+     2.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "dave",
+    "p": {
+     "t1": "@g2+2.4"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "g3",
+   "voz": "N",
+   "texto": "The tickets never came. And then, the washing machine broke.",
+   "efectos": [
+    [
+     "error",
+     0.9,
+     0.16
+    ],
+    [
+     "papel",
+     2.2,
+     1.2,
+     0.3
+    ],
+    [
+     "pum",
+     2.3
+    ]
+   ],
+   "despues": 0.8,
+   "plano": {
+    "dibujo": "dave",
+    "p": {
+     "t1": -9,
+     "roto": 2.3
+    },
+    "de": [
+     960,
+     540,
+     1.05
+    ],
+    "a": [
+     1100,
+     560,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "g4",
+   "voz": "N",
+   "texto": "So Hoover sent a repairman. And according to Dave, the repairman told him this.",
+   "efectos": [
+    [
+     "golpes",
+     0.3,
+     0.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "puerta",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "g5",
+   "voz": "R",
+   "texto": "You bought a washing machine, and you expect two tickets to America? You must be an idiot.",
+   "efectos": [],
+   "vel": 1.08,
+   "despues": 0.9,
+   "sub": "You bought a washing machine, and you expect 2 tickets to America? You must be an idiot."
+  },
+  {
+   "id": "g6",
+   "voz": "D",
+   "texto": "Wrong house.",
+   "efectos": [],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "D",
+     "col": "SKY",
+     "m": "panic"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "g7",
+   "voz": "N",
+   "texto": "Dave went outside. He got into his horse truck. And he parked it right in front of the Hoover van.",
+   "efectos": [
+    [
+     "click",
+     1.6
+    ],
+    [
+     "silbido",
+     2.6,
+     1.3,
+     0.25
+    ],
+    [
+     "pum",
+     4.0,
+     0.7
+    ]
+   ],
+   "despues": 0.55,
+   "plano": {
+    "dibujo": "bloqueo",
+    "p": {
+     "t0": "@g7+2.7"
+    },
+    "de": [
+     960,
+     560,
+     1.05
+    ],
+    "a": [
+     960,
+     560,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "g8",
+   "voz": "N",
+   "texto": "Dave had no tickets. But now, he had a van.",
+   "efectos": [
+    [
+     "caja",
+     2.2
+    ]
+   ],
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "bloqueo",
+    "p": {
+     "t0": -9,
+     "orgullo": 1
+    },
+    "de": [
+     800,
+     600,
+     1.25
+    ],
+    "a": [
+     760,
+     600,
+     1.35
+    ]
+   }
+  },
+  {
+   "id": "g9",
+   "voz": "N",
+   "texto": "The TV cameras came. A day passed. Then a week. And on day thirteen, a court made him give it back.",
+   "efectos": [
+    [
+     "click",
+     0.4
+    ],
+    [
+     "click",
+     0.7
+    ],
+    [
+     "pop",
+     1.6
+    ],
+    [
+     "pop",
+     2.8
+    ],
+    [
+     "mazo",
+     5.0
+    ]
+   ],
+   "despues": 0.35,
+   "sub": "The TV cameras came. A day passed. Then a week. And on day 13, a court made him give it back.",
+   "plano": {
+    "dibujo": "dias",
+    "p": {
+     "t1": 1.6,
+     "t2": 2.8,
+     "t3": 3.7
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "g10",
+   "voz": "K",
+   "texto": "Did he get his tickets?",
+   "efectos": [],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "MINT",
+     "nm": "flat",
+     "dm": "flat",
+     "n": 1.15,
+     "d": 1.45
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "g11",
+   "voz": "D",
+   "texto": "I looked. I couldn't find out.",
+   "efectos": [],
+   "despues": 0.15
+  },
+  {
+   "id": "g12",
+   "voz": "K",
+   "texto": "I need to know, Dime.",
+   "efectos": [],
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "LILA",
+     "m": "panic"
+    },
+    "de": [
+     960,
+     540,
+     1.1
+    ],
+    "a": [
+     960,
+     520,
+     1.3
+    ]
+   }
+  },
+  {
+   "id": "h1",
+   "voz": "N",
+   "texto": "Meanwhile, Hoover's owner, an American company called Maytag, had already seen the bill.",
+   "efectos": [
+    [
+     "papel",
+     3.0,
+     1.4,
+     0.2
+    ]
+   ],
+   "cap": "The bill arrives",
+   "plano": {
+    "dibujo": "maytag",
+    "p": {
+     "t1": 3.2
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h2",
+   "voz": "N",
+   "texto": "In March of nineteen ninety-three, it fired three top bosses, and set aside thirty million dollars to pay for flights.",
+   "efectos": [
+    [
+     "boing",
+     2.9,
+     0.25
+    ],
+    [
+     "boing",
+     3.15,
+     0.25
+    ],
+    [
+     "boing",
+     3.4,
+     0.25
+    ],
+    [
+     "caja",
+     4.4
+    ]
+   ],
+   "despues": 0.15,
+   "sub": "In March of 1993, it fired 3 top bosses, and set aside $30 million to pay for flights.",
+   "plano": {
+    "dibujo": "sillas",
+    "p": {
+     "t0": 2.9,
+     "bolsa": "@h2+4.3"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "h3",
+   "voz": "K",
+   "texto": "Three bosses? For one coupon?",
+   "efectos": [],
+   "despues": 0.1,
+   "sub": "3 bosses? For one coupon?",
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "CORAL",
+     "nm": "panic",
+     "dm": "smug",
+     "n": 1.15,
+     "d": 1.45
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "h4",
+   "voz": "D",
+   "texto": "It was a very good coupon.",
+   "efectos": [],
+   "despues": 0.35
+  },
+  {
+   "id": "h5",
+   "voz": "N",
+   "texto": "Hoover started chartering planes. The vacuum company was now, more or less, an airline.",
+   "efectos": [
+    [
+     "silbido",
+     0.6,
+     1.6,
+     0.25
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "aerolinea",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1.0
+    ],
+    "a": [
+     960,
+     540,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h6",
+   "voz": "K",
+   "texto": "Welcome aboard. In the event of an emergency, a small hose will drop from the ceiling.",
+   "efectos": [
+    [
+     "mensaje",
+     -0.1,
+     0.2
+    ],
+    [
+     "pop",
+     3.2
+    ]
+   ],
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "cabina",
+    "p": {
+     "t0": 3.0
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "h7",
+   "voz": "N",
+   "texto": "British officials spent fourteen hundred hours investigating. They found no crime. But one of them said Hoover could be accused of something else.",
+   "efectos": [
+    [
+     "papel",
+     0.4,
+     1.6,
+     0.16
+    ],
+    [
+     "mazo",
+     4.2,
+     0.4
+    ]
+   ],
+   "despues": 0.3,
+   "sub": "British officials spent 1,400 hours investigating. They found no crime. But one of them said Hoover could be accused of something else.",
+   "plano": {
+    "dibujo": "investiga",
+    "p": {
+     "t1": 0.9,
+     "t2": 4.2,
+     "t3": "@h8+0.05"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "h8",
+   "voz": "N",
+   "texto": "Extreme gullibility.",
+   "efectos": [
+    [
+     "pum",
+     0.05
+    ]
+   ],
+   "despues": 0.35,
+   "sub": "\"Extreme gullibility.\""
+  },
+  {
+   "id": "h9",
+   "voz": "K",
+   "texto": "Is that bad?",
+   "efectos": [],
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "ROSA",
+     "m": "flat"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "i1",
+   "voz": "N",
+   "texto": "But plenty of people were still waiting. So they formed a club, with more than four thousand members. Their message was simple.",
+   "efectos": [
+    [
+     "papel",
+     0.4,
+     2.0,
+     0.14
+    ]
+   ],
+   "cap": "The customers strike back",
+   "sub": "But plenty of people were still waiting. So they formed a club, with more than 4,000 members. Their message was simple.",
+   "plano": {
+    "dibujo": "club",
+    "p": {
+     "t0": "@i2+0.0"
+    },
+    "de": [
+     960,
+     540,
+     1.0
+    ],
+    "a": [
+     960,
+     560,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "i2",
+   "voz": "N",
+   "texto": "We don't want blood. We want tickets.",
+   "efectos": [
+    [
+     "pop",
+     0
+    ],
+    [
+     "pum",
+     1.5,
+     0.6
+    ]
+   ],
+   "despues": 0.4,
+   "sub": "\"We don't want blood. We want tickets.\""
+  },
+  {
+   "id": "i3",
+   "voz": "N",
+   "texto": "Then they had a brilliant idea. They bought shares in Maytag. And shareholders get to walk into the company's annual meeting.",
+   "efectos": [
+    [
+     "pop",
+     1.8
+    ],
+    [
+     "caja",
+     2.4
+    ],
+    [
+     "golpes",
+     5.2,
+     0.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "acciones",
+    "p": {
+     "t1": 1.9,
+     "t2": 4.4
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "i4",
+   "voz": "N",
+   "texto": "In Newton, Iowa.",
+   "efectos": [
+    [
+     "silbido",
+     0,
+     1.0,
+     0.25
+    ]
+   ],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "iowa",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1.0
+    ],
+    "a": [
+     960,
+     540,
+     1.1
+    ]
+   }
+  },
+  {
+   "id": "i5",
+   "voz": "D",
+   "texto": "Wait. They traveled to America...",
+   "efectos": [],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "SKY2",
+     "nm": "flat",
+     "dm": "flat",
+     "n": 1.2,
+     "d": 1.5
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "i6",
+   "voz": "K",
+   "texto": "To complain that nobody would fly them to America?",
+   "efectos": [],
+   "despues": 0.5
+  },
+  {
+   "id": "i7",
+   "voz": "D",
+   "texto": "Yes.",
+   "efectos": [],
+   "despues": 0.6,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "D",
+     "col": "SKY",
+     "m": "smug"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "i8",
+   "voz": "K",
+   "texto": "I respect that so much.",
+   "efectos": [],
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "BUT",
+     "m": "happy",
+     "lagrima": 1
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j1",
+   "voz": "N",
+   "texto": "In the end, about two hundred twenty thousand people did get to fly. The court cases lasted until nineteen ninety-eight.",
+   "efectos": [
+    [
+     "silbido",
+     0.4,
+     1.4,
+     0.25
+    ],
+    [
+     "mazo",
+     5.2,
+     0.4
+    ]
+   ],
+   "cap": "What it really cost",
+   "sub": "In the end, about 220,000 people did get to fly. The court cases lasted until 1998.",
+   "plano": {
+    "dibujo": "vuelan",
+    "p": {
+     "t0": 3.3
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "voz": "N",
+   "texto": "In nineteen ninety-three alone, Maytag lost about seventy-two million dollars on the promotion.",
+   "efectos": [
+    [
+     "silbido",
+     2.6,
+     0.5,
+     0.3
+    ],
+    [
+     "pum",
+     3.05
+    ]
+   ],
+   "despues": 0.2,
+   "sub": "In 1993 alone, Maytag lost about $72 million on the promotion.",
+   "plano": {
+    "dibujo": "yunque",
+    "p": {
+     "n": 72,
+     "cae": 3.1
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "voz": "N",
+   "texto": "Two years later, it sold Hoover's European business to an Italian rival. And took a loss of about a hundred thirty million.",
+   "efectos": [
+    [
+     "pum",
+     1.3,
+     0.6
+    ],
+    [
+     "error",
+     4.8
+    ]
+   ],
+   "despues": 0.25,
+   "sub": "2 years later, it sold Hoover's European business to an Italian rival. And took a loss of about $130 million.",
+   "plano": {
+    "dibujo": "vendido",
+    "p": {
+     "t1": 1.3,
+     "t2": 4.8
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "j4",
+   "voz": "N",
+   "texto": "Then, in two thousand four, a TV documentary brought it all back. And Hoover lost its royal warrant. The crest that says, we supply the royal household.",
+   "efectos": [
+    [
+     "pop",
+     1.2,
+     0.2
+    ],
+    [
+     "silbido",
+     4.9,
+     0.6,
+     0.3
+    ],
+    [
+     "pum",
+     5.5,
+     0.7
+    ]
+   ],
+   "despues": 0.2,
+   "sub": "Then, in 2004, a TV documentary brought it all back. And Hoover lost its royal warrant. The crest that says: we supply the royal household.",
+   "plano": {
+    "dibujo": "escudo",
+    "p": {
+     "t0": 5.0
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j5",
+   "voz": "K",
+   "texto": "The Palace unsubscribed.",
+   "efectos": [
+    [
+     "error",
+     0.3,
+     0.14
+    ]
+   ],
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "cara",
+    "p": {
+     "q": "N",
+     "col": "LILA",
+     "m": "panic"
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "k1",
+   "voz": "N",
+   "texto": "So what went wrong? The customers weren't the problem. They did exactly what the ad asked.",
+   "efectos": [],
+   "cap": "The lesson",
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "leccion",
+    "p": {
+     "t1": 99
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "voz": "N",
+   "texto": "Hoover was betting that nobody would bother. But when the free gift is worth five times the price, everybody bothers.",
+   "efectos": [
+    [
+     "pop",
+     3.2
+    ],
+    [
+     "pop",
+     3.4
+    ],
+    [
+     "pop",
+     3.6
+    ],
+    [
+     "pop",
+     3.8
+    ],
+    [
+     "pop",
+     4.0
+    ],
+    [
+     "pum",
+     4.5,
+     0.6
+    ]
+   ],
+   "despues": 0.3,
+   "sub": "Hoover was betting that nobody would bother. But when the free gift is worth 5 times the price, everybody bothers.",
+   "plano": {
+    "dibujo": "leccion",
+    "p": {
+     "t1": 3.2
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "voz": "D",
+   "texto": "So when a deal looks impossible, ask one question. Who's paying for it?",
+   "efectos": [
+    [
+     "pop",
+     2.6
+    ],
+    [
+     "pop",
+     3.1
+    ]
+   ],
+   "despues": 0.4,
+   "plano": {
+    "dibujo": "pregunta",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "voz": "K",
+   "texto": "Good advice. I would never make that mistake.",
+   "efectos": [],
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "BUT",
+     "nm": "smug",
+     "dm": "flat",
+     "n": 1.2,
+     "d": 1.5
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "voz": "D",
+   "texto": "Nickel. What is that line outside?",
+   "efectos": [
+    [
+     "papel",
+     0.8,
+     1.6,
+     0.2
+    ]
+   ],
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "duo",
+    "p": {
+     "col": "BUT",
+     "nm": "panic",
+     "dm": "flat",
+     "n": 1.2,
+     "d": 1.5,
+     "cola": 1
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "voz": "K",
+   "texto": "Success.",
+   "efectos": [
+    [
+     "pum",
+     0.6
+    ],
+    [
+     "papel",
+     0.5,
+     1.6,
+     0.16
+    ]
+   ],
+   "despues": 1.5,
+   "plano": {
+    "dibujo": "limonada",
+    "p": {
+     "t1": -9,
+     "cola": -9,
+     "cartel": "FREE TV",
+     "larga": 1,
+     "nm": "panic"
+    },
+    "de": [
+     700,
+     560,
+     1.3
+    ],
+    "a": [
+     960,
+     540,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "k7",
+   "voz": "N",
+   "texto": "So be honest. It's nineteen ninety-two. Would you have bought the vacuum?",
+   "efectos": [],
+   "despues": 0.2,
+   "sub": "So be honest. It's 1992. Would you have bought the vacuum?",
+   "plano": {
+    "dibujo": "oferta",
+    "p": {
+     "t1": -9,
+     "t2": -9,
+     "pre": 1
+    },
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     560,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "z1",
+   "voz": "N",
+   "texto": "Comment A, or B.",
+   "efectos": [
+    [
+     "pop",
+     0.0
+    ],
+    [
+     "pop",
+     0.35
+    ]
+   ],
+   "nosub": 1,
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "fin",
+    "p": {},
+    "de": [
+     960,
+     540,
+     1
+    ],
+    "a": [
+     960,
+     540,
+     1
+    ],
+    "suave": 1
+   }
+  },
+  {
+   "id": "z2",
+   "voz": "N",
+   "texto": "And if you enjoy watching bad ideas get expensive, subscribe. We have plenty.",
+   "efectos": [],
+   "nosub": 1,
+   "despues": 0.2
+  }
+ ]
+}

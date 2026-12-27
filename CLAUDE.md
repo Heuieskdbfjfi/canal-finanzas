@@ -24,6 +24,10 @@ Canal de YouTube Shorts en inglés: https://www.youtube.com/@NickelVsDime. Finan
 `bash instalar.sh` → escribir `historias/<id>/guion.py` y `escenas.py` (copiar la forma de oops-1-typo) → `python3 kit/historia.py <id> todo` → mirar `hoja` y miniatura, pasar `asr2.py`, volumen cerca de -14 LUFS. De uno en uno.
 Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada día.
 
+## Vídeo largo (6-8 minutos, horizontal)
+Modelo: `historias/largo-1-hoover`. Una sola historia real que va a más, contada como comedia; Nickel hace de quien mete la pata. `python3 kit/largo.py <id> voces | subs | hoja planos 0:24 | todo | cap`. Piezas de dibujo en `kit/atrezo.py`. En el guion, "@linea+0.3" coloca un cartel justo cuando se dice. Sale un escenario nuevo cada 3-6 segundos, música distinta en cada capítulo, subtítulos abajo y 9-15 segundos finales con la pregunta A/B y huecos para la pantalla final de YouTube.
+Se sube en YouTube Studio como vídeo normal, con capítulos y fuentes en la descripción y con la miniatura antes de que salga.
+
 ## Cuando Artur escriba «haz vídeos» o «vídeos finanzas»
 1. **Estadísticas:** Buffer `list_posts` con `includeMetrics` del canal; completar con YouTube Studio en el navegador de la app si hace falta. Una fila por vídeo en `datos/estadisticas.csv` y lo aprendido en `datos/aprendizajes.md`. Con menos de 10 vídeos o menos de 48 h publicados, no sacar conclusiones.
 2. **Aprender de los datos** (encargo de Artur, 26-12-2026): elegir temas, ganchos y series según lo que mejor funcionó antes; repetir lo que retiene, no la misma historia, y dejar uno de cada cuatro vídeos para probar algo nuevo. Decir siempre en qué dato se basa.
@@ -37,7 +41,7 @@ Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada 
 - Buffer: organización 6b2ed68683bf5bf96a63a941, canal **6b2f916301be4a856c057b96 (Nickel vs Dime)**. Mirar el nombre con `list_channels` antes de programar; los demás (Las Tres y Diez, Past On Sticks) no se tocan.
 - `create_post`: schedulingType automatic, mode customScheduled, type short, categoryId 27, madeForKids false, isAiGenerated true, privacy public. Texto = descripción + tres etiquetas.
 - Buffer gratis: 1 Short cada 24 h por canal y 10 en cola; el segundo del día va por YouTube Studio, gratis. Sin miniatura ni primer comentario.
-- **Dos vídeos al día, de series distintas, SIEMPRE a las 13:00 y a las 20:30 de Madrid (Artur, 27-12-2026), sin pagar.** El de las 13:00 se sube en YouTube Studio desde el navegador de la app (`kit/studio.js`, pasos dentro; ventana 1300x1000) y el de las 20:30 va con Buffer. No cambiar las horas por cuenta propia: si los datos dicen que otra va mejor, proponérselo.
+- **Dos Shorts al día, de series distintas, a las 17:00 y a las 22:00 de Madrid (11:00 y 16:00 en Nueva York), sin pagar.** El de las 17:00 se sube en YouTube Studio desde el navegador de la app (`kit/studio.js`, pasos dentro; ventana 1300x1000) y el de las 22:00 va con Buffer. Artur pidió 13:00 y 20:30 y luego dejó la hora en manos del asistente (27-12-2026). Se cambian solo si lo piden los datos, y se le dice.
 - Para cambiar la hora de un vídeo ya programado en Studio: Contenido > Shorts > clic en «Programado», elegir la hora en la lista y Programar. Pasar el ratón por encima enseña la hora guardada.
 - YouTube limita las miniaturas por día sin verificación del canal (el 26-12-2026 entraron 4 y a las 2:10 del 27 seguía bloqueado: esperar 24 h). Repartirlas; la verificación solo la hace Artur y no hace falta de momento.
 - **La configuración del canal la lleva el asistente (Artur, 26-12-2026); él solo pide vídeos.** Avisarle solo si hace falta su contraseña, un gasto o algo que no se pueda deshacer. País de residencia: España (puesto el 26-12-2026). No cambiarlo a EE. UU.: según la ayuda de YouTube no influye en las recomendaciones y sí cuenta para el programa de ingresos.
