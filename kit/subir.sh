@@ -6,7 +6,7 @@ git clone -q --depth 1 --branch subidas "$R" $T/s 2>/dev/null || { git init -q $
 cd $T/s; python3 - <<'P'
 import json,os
 for p in json.load(open("/home/claude/canal/datos/publicados.json")):
-    if p.get("estado")=="publicado":
+    if p.get("estado","").startswith("publicado"):
         for e in(".mp4",".jpg"):
             if os.path.exists(p["id"]+e):os.remove(p["id"]+e)
 P

@@ -3,7 +3,7 @@ c=lambda a,b=None:dict(de=a,a=b or a)
 G=dict(id="nudge-1-dress",serie="The Nudge",titulo="They Raised the Price. Sales Went Up.",
 descripcion="A US clothing catalog sold the same dress at different prices. Going from $34 to $39 raised demand by a third. Two researchers, from Northwestern and MIT, ran the test.\n\nThe authors say price endings in 9 work as a cue, and that the effect is weaker next to a \"Sale\" sign. It was one retailer, so results elsewhere can be different.\n\nSources:\nAnderson & Simester, Harvard Business Review, Sep 2003 (summary): https://pubmed.ncbi.nlm.nih.gov/12964397/\nAnderson & Simester, Quantitative Marketing and Economics, 2003: https://link.springer.com/content/pdf/10.1023/A:1023581927405.pdf\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
 comentario="Which one feels cheaper? A: $20. B: $19.99. Be honest.",etiquetas=["money","shopping","psychology"],
-voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(semilla=61,raiz=52,bpm=126),silencios=[["f",0,"f",2.4],["j",1.3,"k",.4]],
+voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(estilo="bossa",semilla=7),silencios=[["f",0,"f",2.4],["j",1.3,"k",.4]],
 miniatura=dict(dibujo="mini",lineas=["PRICE UP","SALES UP"],resalta=1,y=150),
 fin=dict(pregunta="Be honest.|Which feels cheaper?",A="$20",B="$19.99",voz="Comment A or B.",seg=2.6,tras=.3),
 lineas=[
@@ -19,4 +19,6 @@ lineas=[
  dict(id="j",voz="K",texto="Nineteen ninety-nine.",sub="$19.99.",despues=.75,efectos=[["caja",.1]],plano=dict(dibujo="corbata",p=dict(mx=[[1.4,.7],[1.6,.1]],my=[[1.4,0],[1.6,.8]],precio=.1),**c([480,1100,1.08],[480,1100,1.15]))),
  dict(id="k",voz="K",texto="Oh, no.",despues=.3,efectos=[["boing",0]],plano=dict(dibujo="corbata",p=dict(cara="panic",precio=-9),**c([480,1100,1.18],[480,1110,1.25]))),
 ])
+EX={"a": [["sube", 0.6], ["gente", 1.7, 0.35]], "b": [["pizzi", 1.4, 0.6]], "c": [["ding", 0.9, 0.4]], "d": [["cuenta", 1.0, 0.5], ["confeti", 1.6, 0.6]], "e": [["monedas", 1.25, 0.6]], "f": [["trombon", 1.65, 0.65]], "g": [["orquesta", 1.35, 0.6], ["bien", 3.75, 0.5]], "h": [["chispa", 0.6, 0.45]], "i": [["pizzi", 0.95, 0.6]], "j": [["chan", 1.0, 0.6]], "k": [["platillo", 0.6, 0.6]]}
+[l.setdefault('efectos',[]).extend(EX.get(l['id'],[])) for l in G['lineas']]
 json.dump(G,open("guion.json","w"),ensure_ascii=False,indent=1)

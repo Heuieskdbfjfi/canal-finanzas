@@ -3,7 +3,7 @@ c=lambda a,b=None:dict(de=a,a=b or a)
 G=dict(id="pick-1-1000",serie="Pick One",titulo="$1,000 Now or $100 a Month?",
 descripcion="A: $1,000 today. B: $100 a month for one year ($1,200 in total). Which one is worth more?\n\nHow we did the math: 12 monthly payments of $100, the first one a month from now, are worth exactly $1,000 today at about 35% a year (2.92% a month). Below that rate, B is worth more on paper. Taxes and inflation are left out.\n\nSource:\nFederal Reserve (US), G.19 Consumer Credit, Dec 7, 2026. Credit card accounts assessed interest, Q3 2026: 22.36%. https://www.federalreserve.gov/releases/g19/current/\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
 comentario="A: $1,000 today. B: $100 a month for a year. Which one, and why?",etiquetas=["money","math","finance"],
-voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(semilla=23,raiz=50,bpm=108),silencios=[["h",2.2,"i",.6]],
+voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(estilo="disco",semilla=2),silencios=[["h",2.2,"i",.6]],
 miniatura=dict(dibujo="mini",lineas=["$1,000 OR","$100 x 12"],resalta=1,y=250),
 fin=dict(pregunta="So, final answer?",A="$1,000 today",B="$100 a month",voz="Comment A or B.",seg=2.6,tras=.3),
 lineas=[
@@ -18,4 +18,6 @@ lineas=[
  dict(id="i",voz="D",texto="B needs ten payments just to catch up with A.",sub="B needs 10 payments just to catch up with A.",efectos=[["pop",.1+i*.2,.15,360+30*i] for i in range(10)]+[["caja",2.1]],plano=dict(dibujo="empate",p=dict(vel=5),**c([540,1000,1.0],[540,1000,1.04]))),
  dict(id="j",voz="N",texto="So the real question isn't the math. It's how much you trust whoever is paying.",sub="So the real question isn't the math. It's how much you trust whoever is paying.",efectos=[["pop",1.8]],plano=dict(dibujo="puertas",p=dict(tb=-9),**c([540,1000,1.05],[640,1010,1.2]))),
 ])
+EX={"a": [["caja", 0.5, 0.6], ["redoble", 2.7, 0.35]], "b": [["billetes", 0.1, 0.6], ["portazo", 1.6, 0.5]], "c": [["bien", 1.9, 0.5]], "d": [["crece", 0.6, 0.5]], "e": [["cuenta", 0.9, 0.5], ["susto", 3.4, 0.4]], "f": [["ding", 1.4, 0.35]], "g": [["desinfla", 0.9, 0.6]], "h": [["reloj", 1.0, 0.4], ["orquesta", 2.75, 0.7], ["cristal", 2.75, 0.5]], "i": [["bien", 2.0, 0.4]], "j": [["chan", 2.6, 0.5]]}
+[l.setdefault('efectos',[]).extend(EX.get(l['id'],[])) for l in G['lineas']]
 json.dump(G,open("guion.json","w"),ensure_ascii=False,indent=1)

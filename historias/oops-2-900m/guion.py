@@ -3,7 +3,7 @@ c=lambda a,b=None:dict(de=a,a=b or a)
 G=dict(id="oops-2-900m",serie="Expensive Oops",titulo="The Bank That Sent $900 Million by Mistake",
 descripcion="In August 2020, Citibank meant to send a $7.8 million interest payment to Revlon's lenders. It sent about $894 million instead. Some lenders kept about $500 million, and a US judge first said they could. In September 2022, a US appeals court said they could not.\n\nSources:\nCNBC, Sep 8, 2022: https://www.cnbc.com/2022/09/08/citigroup-wins-appeal-over-mistaken-revlon-wire-transfer.html\nInsurance Journal, Sep 12, 2022: https://www.insurancejournal.com/news/national/2022/09/12/684628.htm\nCourthouse News: https://www.courthousenews.com/compassion-for-citibank-after-billion-dollar-payment-blunder-panel-weighs-refund-plea/\n\nEducational content. Not financial or legal advice. Not affiliated with any company mentioned.\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).".replace("Educational content. Not financial or legal advice. Not affiliated with any company mentioned.\n","Not affiliated with any company mentioned.\n"),
 comentario="$10,000 lands in your account by mistake. A: vacation. B: call the bank.",etiquetas=["money","banks","history"],
-voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(semilla=53,raiz=41,bpm=122),silencios=[["a",2.3,"b",.9],["h",1.6,"i",.8]],
+voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(estilo="atraco",semilla=3),silencios=[["a",2.3,"b",.9],["h",1.6,"i",.8]],
 miniatura=dict(dibujo="mini",lineas=["$900M","OOPS"],resalta=0,y=170),
 fin=dict(pregunta="$10,000 lands in your|account by mistake.",A="Vacation",B="Call the bank",voz="Comment A or B.",seg=2.6,tras=.3),
 lineas=[
@@ -19,4 +19,6 @@ lineas=[
  dict(id="j",voz="K",texto="So, about that one dollar TV...",sub="So, about that $1 TV...",efectos=[["pop",0]],plano=dict(dibujo="tele",p={},**c([480,1040,1.05],[460,1040,1.12]))),
  dict(id="k",voz="D",texto="Put it down.",despues=.3,efectos=[["boing",.5]],plano=dict(dibujo="tele",p=dict(cara="panic"),**c([620,1080,1.15],[660,1090,1.25]))),
 ])
+EX={"a": [["teclas", 0.2, 1.5], ["sube", 1.45], ["monedas", 3.2, 0.6]], "b": [["pizzi", 0.95]], "c": [["ding", 1.2, 0.4], ["orquesta", 4.2], ["reloj", 5.7, 0.45]], "d": [["cuenta", 1.7, 0.5]], "e": [["chispa", 0.1, 0.6]], "f": [["bien", 2.5, 0.5]], "g": [["arpa", 0.05, 0.6]], "h": [["redoble", 2.2, 0.45]], "i": [["trombon", 0.75, 0.7]], "j": [["crece", 0.1, 0.4]], "k": [["golpe", 0.45], ["platillo", 0.75, 0.6]]}
+[l.setdefault('efectos',[]).extend(EX.get(l['id'],[])) for l in G['lineas']]
 json.dump(G,open("guion.json","w"),ensure_ascii=False,indent=1)

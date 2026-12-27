@@ -3,7 +3,7 @@ c=lambda a,b=None:dict(de=a,a=b or a)
 G=dict(id="pays-2-giftcards",serie="Who's Paying?",titulo="$222 Million of Coffee Nobody Drank",
 descripcion="Some gift card money never gets spent. Companies call the part they expect nobody to use \"breakage\", and they can count it as revenue.\n\nOn screen: Starbucks, fiscal year 2025 (ended Sep 28, 2025). Breakage revenue: $200.4 million in company-operated stores plus $22.0 million in licensed stores. Stored value cards and the loyalty program: $1,751.7 million waiting to be used. The $25 card is an example.\n\nSource:\nStarbucks, Form 10-K, fiscal 2025: https://s203.q4cdn.com/326826266/files/doc_financials/2025/q4/SBUX-9-28-2025-10-K-FINAL.pdf\n\nNot affiliated with Starbucks.\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
 comentario="You find an old gift card. A: save it for later. B: spend it today.",etiquetas=["money","business","coffee"],
-voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(semilla=71,raiz=48,bpm=110),silencios=[["h",.7,"h",3.3]],
+voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(estilo="swing",semilla=5),silencios=[["h",.7,"h",3.3]],
 miniatura=dict(dibujo="mini",lineas=["$222M","NO COFFEE"],resalta=0,y=170),
 fin=dict(pregunta="You find an old|gift card.",A="Save it for later",B="Spend it today",voz="Comment A or B.",seg=2.6,tras=.3),
 lineas=[
@@ -18,4 +18,6 @@ lineas=[
  dict(id="i",voz="K",texto="I have a whole drawer of breakage.",efectos=[["papel",0,.8,.16]],plano=dict(dibujo="cajonN",p={},**c([540,1040,1.0],[540,1050,1.08]))),
  dict(id="j",voz="D",texto="No. You have a drawer full of lattes.",despues=.4,efectos=[["mensaje",1.5]],plano=dict(dibujo="cajonN",p=dict(cara="happy",mx=.6,my=.2),**c([580,1050,1.05],[600,1060,1.12]))),
 ])
+EX={"a": [["monedas", 0.7, 0.6], ["desinfla", 3.6, 0.5]], "b": [["pizzi", 1.0, 0.6]], "c": [["orquesta", 0, 0.6], ["ding", 0.2, 0.5]], "d": [["moneda", 3.5, 0.7], ["portazo", 4.4, 0.6]], "e": [["cuenta", 1.7, 0.5], ["monedas", 2.7, 0.6]], "f": [["susto", 1.35, 0.5]], "g": [["trombon", 0.85, 0.6]], "h": [["redoble", 1.3, 0.45], ["chan", 3.1, 0.6]], "i": [["moneda", 1.45, 0.4]], "j": [["platillo", 1.75, 0.6]]}
+[l.setdefault('efectos',[]).extend(EX.get(l['id'],[])) for l in G['lineas']]
 json.dump(G,open("guion.json","w"),ensure_ascii=False,indent=1)

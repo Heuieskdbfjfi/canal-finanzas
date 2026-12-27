@@ -135,10 +135,32 @@ def tarjeta(c,x,y,s,a=0,col=None,l="CREDIT",num="5 10 25"):
 def globo(c,x,y,w,h,s,sz=60,col=WHITE,tc=INK,pico=1):
     c.move_to(x+pico*20,y+h/2-6);c.line_to(x+pico*70,y+h/2+56);c.line_to(x+pico*90,y+h/2-6);c.close_path();path_fs(c,col,12);rr(c,x-w/2,y-h/2,w,h,38);path_fs(c,col,12)
     L=s.split("|");[txt(c,q,x,y+sz*.36+(i-(len(L)-1)/2)*sz*1.12,sz,tc) for i,q in enumerate(L)]
-def escena(n,p,t,cam=(540,960,1),tl=0,quien=None,boca=0):
+def chispas(c,x,y,q,sem=0,n=14,modo="estrella",r=520):
+    """explosión corta de monedas, estrellas o confeti; q = segundos desde el golpe"""
+    if not 0<=q<.75:return
+    k=ez(q/.6);a=cl((.75-q)/.25)
+    for i in range(n):
+        g=i*2.399+sem;d=r*(.45+.55*((i*7+sem*3)%10)/10)*k;px=x+math.cos(g)*d;py=y+math.sin(g)*d*.8+520*q*q;z=(16+(i*5)%16)*(.4+.6*a)
+        c.save();c.translate(px,py);c.rotate(g+q*7)
+        if modo=="moneda":c.scale(max(.2,abs(math.cos(q*9+i))),1);c.arc(0,0,z*1.35,0,7);path_fs(c,BUT,7);
+        elif modo=="confeti":c.rectangle(-z,-z*.5,z*2,z);path_fs(c,(RED,SKY,BUT,MINT,CORAL)[i%5],5)
+        else:
+            for j in range(10):R=z*1.5 if j%2==0 else z*.65;c.line_to(R*math.cos(j*math.pi/5),R*math.sin(j*math.pi/5))
+            c.close_path();path_fs(c,(WHITE,BUT)[i%2],6)
+        c.restore()
+def rayas(c,x,y,q,w,h):
+    """líneas de velocidad desde los bordes hacia (x,y)"""
+    if not 0<=q<.28:return
+    k=1-q/.28;c.set_source_rgba(1,1,1,.75*k)
+    for i in range(30):
+        g=i*2*math.pi/30+.13*(i%3);R=math.hypot(w,h);r0=(.36+.09*(i%4)+.2*(1-k))*R;b=.012+.010*(i%3)
+        c.move_to(x+math.cos(g)*r0,y+math.sin(g)*r0);c.line_to(x+math.cos(g-b)*R,y+math.sin(g-b)*R);c.line_to(x+math.cos(g+b)*R,y+math.sin(g+b)*R);c.close_path()
+    c.fill()
+def escena(n,p,t,cam=(540,960,1),tl=0,quien=None,boca=0,capa=None):
     s=C.ImageSurface(C.FORMAT_RGB24,W,H); c=C.Context(s); x,y,z=cam
     c.translate(W/2,H/2); c.scale(z,z); c.translate(-min(max(x,W/2/z),W-W/2/z),-min(max(y,H/2/z),H-H/2/z))
     ES[n](c,P(p,_t=tl,_quien=quien,_boca=boca),t)
+    if capa: c.identity_matrix();capa(c)
     return np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[...,:3].copy()
 def parte(c,s,sz,an):
     c.select_font_face("Poppins",0,1); c.set_font_size(sz); o=[]; q=""

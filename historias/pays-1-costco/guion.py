@@ -3,7 +3,7 @@ c=lambda a,b=None:dict(de=a,a=b or a)
 G=dict(id="pays-1-costco",serie="Who's Paying?",titulo="How Costco Survives a $1.50 Hot Dog",
 descripcion="Costco (US) has sold its hot dog and soda combo for $1.50 since 1985. So where does the money come from?\n\nOn screen: fiscal year 2026 (52 weeks ended August 30, 2026). \"Kept\" is net sales minus merchandise costs and operating expenses, before membership fees.\n\nSources:\nCostco fiscal 2026 results: https://finviz.com/news/395411/costco-wholesale-corporation-reports-fourth-quarter-and-fiscal-year-2026-operating-results\nThe Spokesman-Review, Mar 19, 2026 (245 million combos in fiscal 2025): https://www.spokesman.com/stories/2026/mar/19/will-costcos-famous-hot-dog-combo-stay-at-150-ceo-/\nFortune, Jul 4, 2026 ($1.50 since 1985): https://fortune.com/article/costco-hotdog-price-always-1-50-ceo-says/\nMoney ($65 membership): https://money.com/costco-prices-unchanged-for-years/\n\nEducational content. Not financial advice. Not affiliated with Costco.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
 comentario="Would you pay $65 a year just to shop? A: take my money. B: no way.",etiquetas=["money","business","costco"],
-voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(semilla=11,raiz=45,bpm=124),silencios=[["e",.9,"f",.5]],
+voces=dict(N=5,K=6,D=3),vel=dict(N=1.1,K=1.05,D=1.1),musica=dict(estilo="funk",semilla=5),silencios=[["e",.9,"f",.5]],
 miniatura=dict(dibujo="mini",lineas=["$1.50","FOREVER?"],resalta=0,y=170),
 fin=dict(pregunta="$65 a year|just to shop?",A="Take my money",B="No way",voz="Comment A or B.",seg=2.6,tras=.3),
 lineas=[
@@ -19,4 +19,6 @@ lineas=[
  dict(id="i",voz="K",texto="So I pay them, to let me pay them?",sub="So I pay them to let me pay them?",despues=.25,plano=dict(dibujo="kayak",p=dict(cara="mad"),**c([430,1100,1.15],[400,1120,1.25]))),
  dict(id="j",voz="D",texto="And you came for a hot dog, and left with a kayak.",sub="And you came for a hot dog and left with a kayak.",efectos=[["boing",1.4]],despues=.35,plano=dict(dibujo="kayak",p=dict(cara="happy"),**c([540,980,1.0],[540,1000,1.05]))),
 ])
+EX={"a": [["ding", 0.7, 0.5]], "b": [["pizzi", 1.25, 0.6]], "c": [["monedas", 2.0, 0.6]], "d": [["cuenta", 0.8, 0.5], ["golpe", 4.5]], "e": [["susto", 1.55, 0.5]], "f": [["chan", 0.95, 0.6]], "g": [["monedas", 1.7, 0.6], ["portazo", 5.2, 0.6]], "h": [["orquesta", 1.2, 0.6]], "h2": [["chispa", 0.7, 0.5]], "i": [["desinfla", 1.35, 0.6]], "j": [["platillo", 2.15, 0.6]]}
+[l.setdefault('efectos',[]).extend(EX.get(l['id'],[])) for l in G['lineas']]
 json.dump(G,open("guion.json","w"),ensure_ascii=False,indent=1)
