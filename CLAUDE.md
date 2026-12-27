@@ -26,7 +26,7 @@ Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada 
 
 ## Vídeo largo (6-8 minutos, horizontal)
 Modelo: `historias/largo-1-hoover`. Una sola historia real que va a más, contada como comedia; Nickel hace de quien mete la pata. `python3 kit/largo.py <id> voces | subs | hoja planos 0:24 | todo | cap`. Piezas de dibujo en `kit/atrezo.py`. En el guion, "@linea+0.3" coloca un cartel justo cuando se dice. Sale un escenario nuevo cada 3-6 segundos, música distinta en cada capítulo, subtítulos abajo y 9-15 segundos finales con la pregunta A/B y huecos para la pantalla final de YouTube.
-Se sube en YouTube Studio como vídeo normal, con capítulos y fuentes en la descripción y con la miniatura antes de que salga.
+Se sube en YouTube Studio como vídeo normal, con capítulos y fuentes en la descripción y con la miniatura antes de que salga. Pantalla final: plantilla «2 vídeos», inicio 6:00 o cuando empiece la pregunta, arrastrarlos a los huecos; YouTube solo permite enlaces entre y=140 y y=915. GitHub tarda unos minutos en servir un archivo cambiado: bajar con el enlace del commit y comprobar el tamaño.
 
 ## Cuando Artur escriba «haz vídeos» o «vídeos finanzas»
 1. **Estadísticas:** Buffer `list_posts` con `includeMetrics` del canal; completar con YouTube Studio en el navegador de la app si hace falta. Una fila por vídeo en `datos/estadisticas.csv` y lo aprendido en `datos/aprendizajes.md`. Con menos de 10 vídeos o menos de 48 h publicados, no sacar conclusiones.
