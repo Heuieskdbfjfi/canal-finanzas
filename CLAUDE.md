@@ -45,6 +45,13 @@ Se sube en YouTube Studio como vídeo normal, con capítulos y fuentes en la des
 5. Guardar: `publicados.json`, `git add -A`, commit y push a main. Contar en pocas líneas qué sale, a qué hora y qué cambia. Los lunes, añadir un resumen corto de la semana.
 «estadísticas» = solo el paso 1. «para» = no publicar más: quitar lo programado y no publicado de este canal en Buffer y también en YouTube Studio (dejarlo en privado), y decirlo.
 
+## Automático (Artur, 28-12-2026: «tú sigues con los 2 vídeos diarios, de vez en cuando vídeo largo… no me preocupo de nada»)
+Dos tareas programadas llevan el canal solas:
+- **Producción** (días impares, por la mañana, sin su ordenador): cubre hoy y los tres días siguientes. El de las 22:00 lo programa en Buffer. El de las 17:00 lo deja hecho en la rama `subidas` y en `publicados.json` con el estado «LISTO PARA STUDIO fecha hora».
+- **Subida** (cada día, necesita su ordenador encendido con la app abierta): programa en Studio todo lo que esté «LISTO PARA STUDIO», y pone miniaturas y primeros comentarios.
+- Vídeo largo: uno por semana como mucho, desde que haya diez Shorts publicados.
+- Dos sesiones pueden tocar el repositorio: `git pull --rebase` antes de guardar y nunca forzar el push de main.
+
 ## Publicar
 - Buffer: organización 6b2ed68683bf5bf96a63a941, canal **6b2f916301be4a856c057b96 (Nickel vs Dime)**. Mirar el nombre con `list_channels` antes de programar; los demás (Las Tres y Diez, Past On Sticks) no se tocan.
 - `create_post`: schedulingType automatic, mode customScheduled, type short, categoryId 27, madeForKids false, isAiGenerated true, privacy public. Texto = descripción + tres etiquetas.
