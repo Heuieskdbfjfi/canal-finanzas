@@ -11,6 +11,6 @@ U=https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models
 command -v fluidsynth >/dev/null || { apt-get update -q >/dev/null 2>&1; apt-get install -y -q fluidsynth >/dev/null 2>&1; } || echo "AVISO: falta fluidsynth (música)"
 [ -f voces/sf/GeneralUser-GS.sf2 ] || { mkdir -p voces/sf; T=$(mktemp -d); git clone -q --depth 1 https://github.com/mrbumpy409/GeneralUser-GS $T/g; cp $T/g/GeneralUser-GS.sf2 $T/g/documentation/LICENSE.txt voces/sf/; rm -rf $T; }
 command -v google-chrome >/dev/null || python3 -m playwright install chromium
-fc-list | grep -qi "poppins-bold" || echo "AVISO: falta la tipografía Poppins (instalar desde el repositorio google/fonts de GitHub)"
+fc-list | grep -qi "poppins-bold" || { mkdir -p ~/.fonts; for w in Bold SemiBold Medium Regular ExtraBold Black; do curl -sfL -o ~/.fonts/Poppins-$w.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-$w.ttf; done; fc-cache -f; fc-list | grep -qi "poppins-bold" || echo "AVISO: falta la tipografía Poppins"; }
 command -v ffmpeg >/dev/null || echo "AVISO: falta ffmpeg"
 python3 -c "import sys;sys.path.insert(0,'kit');import voces;print('voces listas:',list(voces.VOCES))"

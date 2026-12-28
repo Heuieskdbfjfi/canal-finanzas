@@ -43,7 +43,7 @@ Se sube en YouTube Studio como vídeo normal, con capítulos y fuentes en la des
 3. **Hacer los vídeos que falten para cubrir los dos o tres días siguientes a dos por día**, de series distintas, y revisarlos.
 4. `bash kit/subir.sh <id>`, Buffer `upload_asset` con el enlace y `create_post`. Poner la miniatura en YouTube Studio cuando esté publicado (Buffer no la pone), y escribir el primer comentario con las opciones A y B (campo `comentario` del guion) desde youtube.com, con la cuenta Nickel vs Dime. Al empezar cada encargo, hacerlo con los que ya hayan salido y no lo tengan.
 5. Guardar: `publicados.json`, `git add -A`, commit y push a main. Contar en pocas líneas qué sale, a qué hora y qué cambia. Los lunes, añadir un resumen corto de la semana.
-«estadísticas» = solo el paso 1. «para» = no publicar más: quitar lo programado y no publicado de este canal en Buffer y también en YouTube Studio (dejarlo en privado), y decirlo.
+«estadísticas» = solo el paso 1. «para» = no publicar más: quitar lo programado y no publicado de este canal en Buffer y también en YouTube Studio (dejarlo en privado), apagar las dos tareas programadas («Vídeos de Nickel vs Dime» y «Subida a YouTube de Nickel vs Dime»), y decirlo.
 
 ## Automático (Artur, 28-12-2026: «tú sigues con los 2 vídeos diarios, de vez en cuando vídeo largo… no me preocupo de nada»)
 Dos tareas programadas llevan el canal solas:
