@@ -43,13 +43,12 @@ Se sube en YouTube Studio como vídeo normal, con capítulos y fuentes en la des
 3. **Hacer los vídeos que falten para cubrir los dos o tres días siguientes a dos por día**, de series distintas, y revisarlos.
 4. `bash kit/subir.sh <id>`, Buffer `upload_asset` con el enlace y `create_post`. Poner la miniatura en YouTube Studio cuando esté publicado (Buffer no la pone), y escribir el primer comentario con las opciones A y B (campo `comentario` del guion) desde youtube.com, con la cuenta Nickel vs Dime. Al empezar cada encargo, hacerlo con los que ya hayan salido y no lo tengan.
 5. Guardar: `publicados.json`, `git add -A`, commit y push a main. Contar en pocas líneas qué sale, a qué hora y qué cambia. Los lunes, añadir un resumen corto de la semana.
-«estadísticas» = solo el paso 1. «para» = no publicar más: quitar lo programado y no publicado de este canal en Buffer y también en YouTube Studio (dejarlo en privado), apagar las tres tareas programadas («Vídeos de Nickel vs Dime», «Subida a YouTube de Nickel vs Dime» y «Vigilante de Nickel vs Dime»), y decirlo.
+«estadísticas» = solo el paso 1. «para» = no publicar más: quitar lo programado y no publicado de este canal en Buffer y también en YouTube Studio (dejarlo en privado), apagar las dos tareas programadas («Vídeos de Nickel vs Dime» y «Subida a YouTube de Nickel vs Dime»), y decirlo.
 
 ## Automático (Artur, 28-12-2026: «tú sigues con los 2 vídeos diarios, de vez en cuando vídeo largo… no me preocupo de nada»)
-Tres tareas programadas llevan el canal solas:
+Dos tareas programadas llevan el canal solas (Artur, 29-12-2026: «que no pase esto nunca más, no quiero fallos»):
 - **Producción** (días impares, por la mañana, sin su ordenador): cubre hoy y los tres días siguientes. El de las 22:00 lo programa en Buffer. El de las 17:00 lo deja hecho en la rama `subidas` y en `publicados.json` con el estado «LISTO PARA STUDIO fecha hora».
 - **Subida** (cada día, necesita su ordenador encendido con la app abierta): programa en Studio todo lo que esté «LISTO PARA STUDIO» (a la hora que ponga, 17:00 o 22:00), mira si Buffer ha fallado en algún vídeo y lo sube en su lugar, y pone miniaturas y primeros comentarios.
-- **Vigilante** (cada día a las 22:47, sin su ordenador; Artur, 29-12-2026: «que no pase esto nunca más, no quiero fallos»): comprueba que han salido los vídeos del día, vuelve a publicar el que Buffer haya rechazado y revisa la separación de 24 h y 5 min y los huecos de mañana.
 - **Con el ordenador encendido, adelantar trabajo:** la tarea de Subida programa en Studio todo lo que haya listo para los próximos días, no solo lo de hoy, para que un día sin ordenador no deje un hueco. La de Producción, tras programar en Buffer, comprueba con `list_posts` la hora y la separación de cada uno.
 - Vídeo largo: uno por semana como mucho, desde que haya diez Shorts publicados.
 - Dos sesiones pueden tocar el repositorio: `git pull --rebase` antes de guardar y nunca forzar el push de main.
