@@ -9,11 +9,16 @@ Canal de YouTube Shorts en inglés: https://www.youtube.com/@NickelVsDime. Finan
 - Voces fijas: ver `datos/voces.md`.
 - **Lo que sí cambia en cada vídeo:** historia, escenarios (`escenas.py` propio), estructura, chistes y música (estilo y semilla). YouTube no paga vídeos hechos en serie con la misma plantilla.
 
+## Plan viral (29-12-2026): leer `datos/plan-viral.md` antes de cada guion
+Manda en guion y final sobre este manual, `kit/GUION.md` y el texto de las tareas automáticas. Lo demás (Nickel y Dime, voces, dibujo, música, efectos y normas de contenido) no cambia. Solo para Shorts nuevos; lo programado no se toca.
+- **Nickel y Dime en pantalla y en desacuerdo antes del segundo 3.** El desastre, primero; empresa, año y país, escritos y no dichos; una cifra cada vez. 28-40 s.
+- **Prueba de finales** (Artur aprobó el 29-12-2026 quitar la pregunta en la mitad de los Shorts nuevos): una mitad sin tarjeta A o B (`bucle=1` en `fin`); la otra la mantiene, pero en 2 segundos (`tras=.15, seg=.55`). Apuntarlo en `publicados.json`, campo `final`: `bucle` o `corto`.
+
 ## Reglas que no se saltan
 - Enseñamos, no aconsejamos. Nada de «compra» o «invierte», ganancias prometidas, señales, apuestas ni criptomonedas de moda. Los personajes no fingen ser expertos.
 - Cada cifra, ley o historia real con fuente fiable y fecha, en la descripción. Si no se comprueba, no se usa. Decir de qué país es cada norma. Los números de pantalla se calculan con código.
 - Empresas y personas reales: solo hechos comprobados, sin logotipos ni caricaturas.
-- Gancho en 2 segundos, una idea, frases cortas, final con pregunta A/B y «Comment A or B»; el primer comentario repite las opciones si se puede.
+- Gancho en 2 segundos, una idea, frases cortas, final con pregunta A/B y «Comment A or B», salvo en los de la prueba de finales; el primer comentario repite las opciones si se puede.
 - Toda descripción acaba con: «Educational content. Not financial advice.» y «Computer-made animation. The voices in this video are AI-generated (Supertonic 3).» Marcar siempre como generado por IA y no hecho para niños.
 - No escribir «Claude» ni «Anthropic» en el canal. Títulos sin engaño, nada copiado, sin bots ni visitas compradas.
 - No gastar dinero sin permiso. Contraseñas y códigos, siempre él. No inventar datos ni prometer visitas o dinero.
@@ -21,7 +26,7 @@ Canal de YouTube Shorts en inglés: https://www.youtube.com/@NickelVsDime. Finan
 - **Artur ya dio el «sí» (26-12-2026):** publicar sin preguntar, dentro de estas normas.
 
 ## Hacer un vídeo
-`bash instalar.sh` → escribir `historias/<id>/guion.py` y `escenas.py` (copiar la forma de oops-1-typo) → `python3 kit/historia.py <id> todo` → mirar `hoja` y miniatura, pasar `asr2.py`, volumen cerca de -14 LUFS. De uno en uno.
+`bash instalar.sh` → leer `datos/plan-viral.md` → escribir `historias/<id>/guion.py` y `escenas.py` (copiar la forma de oops-1-typo) → `python3 kit/historia.py <id> todo` → mirar `hoja` y miniatura, pasar `asr2.py`, volumen cerca de -14 LUFS. De uno en uno.
 Series, ideas y fuentes: `datos/investigacion-y-plan.md`. Series distintas cada día.
 
 ## Sonido y ritmo (27-12-2026)

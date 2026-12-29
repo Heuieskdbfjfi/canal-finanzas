@@ -5,6 +5,7 @@ Formato: kit/GUION.md"""
 import sys,os,json,subprocess,runpy
 B="/home/claude/canal/";sys.path.insert(0,B+"kit");ID=sys.argv[1];D=f"{B}historias/{ID}/";os.chdir(D);os.environ["IDIOMA"]="en"
 GU=json.load(open("guion.json"));LN=GU["lineas"];sys.argv=[sys.argv[0]]+sys.argv[2:];M_=sys.argv[1];FN=GU["fin"]
+BU=FN.get("bucle",0)   # final en bucle: sin tarjeta A o B; el vídeo acaba en la última frase y enlaza con la primera imagen
 if M_=="todo":
     import time;t0=time.time()
     def r(*a):subprocess.run([sys.executable,B+"kit/historia.py",ID,*a],check=True)
@@ -18,13 +19,13 @@ if M_=="audio":   # solo cambia el sonido y deja la imagen igual
 VZ=GU["voces"];VEL=GU.get("vel",{})
 if M_=="voces":
     from voces import graba
-    graba([(l["id"],l["texto"],VZ[l["voz"]],l.get("vel",VEL.get(l["voz"]))) for l in LN]+[("z",FN["voz"],VZ["N"],VEL.get("N"))],"vo");sys.exit()
+    graba([(l["id"],l["texto"],VZ[l["voz"]],l.get("vel",VEL.get(l["voz"]))) for l in LN]+([] if BU else [("z",FN["voz"],VZ["N"],VEL.get("N"))]),"vo");sys.exit()
 from motor import *
 import dibujo as dib
 runpy.run_path(D+"escenas.py")
-LN=LN+[dict(id="z",voz="N",texto=FN["voz"],antes=FN.get("tras",.35)+.25,despues=0,nosub=1)]
-T,X,END=tiempos("vo/",[(l["id"],l.get("antes",.03 if i==0 else 0),l.get("despues",.13)) for i,l in enumerate(LN)],FN.get("seg",2.4))
-s=lambda k:T[k][0];e=lambda k:T[k][1];FIN=e(LN[-2]["id"])+FN.get("tras",.35);QU={l["id"]:l["voz"] for l in LN}
+if not BU:LN=LN+[dict(id="z",voz="N",texto=FN["voz"],antes=FN.get("tras",.35)+.25,despues=0,nosub=1)]
+T,X,END=tiempos("vo/",[(l["id"],l.get("antes",.03 if i==0 else 0),l.get("despues",.13)) for i,l in enumerate(LN)],FN.get("cola",.2) if BU else FN.get("seg",2.4))
+s=lambda k:T[k][0];e=lambda k:T[k][1];FIN=END if BU else e(LN[-2]["id"])+FN.get("tras",.35);QU={l["id"]:l["voz"] for l in LN}
 PL=[]
 for l in LN:
     for q in l.get("planos",[[0,l["plano"]]] if "plano" in l else []):PL.append([0 if not PL else s(l["id"])+q[0]-.06,q[1]])
@@ -35,9 +36,10 @@ if M_=="sonido":
     z.EFX["orquesta"](0,.5)
     for l in LN:
         for q in l.get("efectos",[]):z.EFX[q[0]](s(l["id"])+q[1],*q[2:])
-    for i in(0,1):z.EFX["pop"](FIN+.15+.35*i,.4,380+90*i)
-    z.EFX["ding"](FIN+1.0,.4)
-    z.cierra(X,T,END,[(s(k)+a,(s(k2)+b)) for k,a,k2,b in GU.get("silencios",[])],[(0,END,mu["estilo"],mu.get("tono",0))],[p[0] for p in PL]+[FIN],mu.get("semilla",3),FIN);sys.exit()
+    if not BU:
+        for i in(0,1):z.EFX["pop"](FIN+.15+.35*i,.4,380+90*i)
+        z.EFX["ding"](FIN+1.0,.4)
+    z.cierra(X,T,END,[(s(k)+a,(s(k2)+b)) for k,a,k2,b in GU.get("silencios",[])],[(0,END,mu["estilo"],mu.get("tono",0))],[p[0] for p in PL]+([] if BU else [FIN]),mu.get("semilla",3),None if BU else FIN);sys.exit()
 if M_=="portada":
     p=GU["miniatura"];a=dib.escena(p["dibujo"],p.get("p",{}),p.get("t",1.3),tuple(p.get("cam",(540,960,1))),p.get("tl",9));x=Image.fromarray(a[...,::-1]);d=ImageDraw.Draw(x);y=p.get("y",250)
     for i,l in enumerate(p["lineas"]):
