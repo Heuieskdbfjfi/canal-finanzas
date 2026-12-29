@@ -1,0 +1,535 @@
+{
+ "id": "pick-3-payday",
+ "serie": "Pick One",
+ "titulo": "He Paid $315. He Still Owes $300.",
+ "descripcion": "Two people need $300 today. One takes a payday loan. The other sells a guitar.\n\nHow we did the math (US example): a common payday fee is $15 per $100, so a $300 two-week loan costs $45. If you only pay the fee and roll the loan over, you get two more weeks and still owe the $300. Seven fees of $45 are $315, over 14 weeks. Rules change by state: some limit or ban rollovers, or these loans.\n\nSources:\nCFPB (US), reviewed Nov 25, 2024 ($15 per $100, $300 becomes $345, almost 400% APR, rollovers): https://consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/\nFederal Reserve (US), G.19, Dec 7, 2026 (credit card average on screen, 22.36% on accounts assessed interest, Q3 2026): https://www.federalreserve.gov/releases/g19/current/\nCFPB (US), Mar 25, 2014 (over 60% of loans were in sequences of seven or more in a row): https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "You need $300 today. A: borrow it. B: sell something.",
+ "etiquetas": [
+  "money",
+  "loans",
+  "math"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "estilo": "funk",
+  "semilla": 9
+ },
+ "silencios": [
+  [
+   "j",
+   0.0,
+   "k",
+   0.2
+  ],
+  [
+   "n",
+   0.2,
+   "o",
+   0.1
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "PAID $315",
+   "OWES $300"
+  ],
+  "resalta": 0,
+  "y": 200
+ },
+ "fin": {
+  "pregunta": "You need $300|today. You...",
+  "A": "Borrow it",
+  "B": "Sell something",
+  "voz": "Comment A or B.",
+  "bucle": 1
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "K",
+   "texto": "I need three hundred dollars today. Payday loan!",
+   "efectos": [
+    [
+     "silbido",
+     0,
+     0.4,
+     0.3
+    ],
+    [
+     "caja",
+     1.6
+    ]
+   ],
+   "sub": "I need $300 today. Payday loan!",
+   "despues": 0.05,
+   "plano": {
+    "dibujo": "dos",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "D",
+   "texto": "Me too. I'm selling a guitar.",
+   "efectos": [
+    [
+     "arpa",
+     0.7,
+     0.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "dos",
+    "p": {
+     "g": 1
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     580,
+     1010,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "Two weeks later, Nickel owes three hundred forty-five.",
+   "efectos": [
+    [
+     "papel",
+     0.1,
+     0.7,
+     0.2
+    ],
+    [
+     "pum",
+     1.9,
+     0.6
+    ]
+   ],
+   "sub": "Two weeks later, Nickel owes $345.",
+   "plano": {
+    "dibujo": "calendario",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "K",
+   "texto": "Forty-five bucks? That's nothing!",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "sub": "$45? That's nothing!",
+   "plano": {
+    "dibujo": "nada",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "D",
+   "texto": "That's almost four hundred percent a year.",
+   "efectos": [
+    [
+     "sube",
+     0.3,
+     0.5
+    ],
+    [
+     "alarma",
+     1.3,
+     0.3
+    ]
+   ],
+   "sub": "That's almost 400% a year.",
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "tasa",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "He can't pay it all. So he pays the forty-five, and gets two more weeks.",
+   "efectos": [
+    [
+     "mal",
+     0.8,
+     0.4
+    ],
+    [
+     "caja",
+     2.3
+    ]
+   ],
+   "sub": "He can't pay it all. So he pays the $45 and gets two more weeks.",
+   "plano": {
+    "dibujo": "rueda",
+    "p": {
+     "a": 0,
+     "b": 1
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "K",
+   "texto": "And again!",
+   "efectos": [
+    [
+     "caja",
+     0.35
+    ]
+   ],
+   "despues": 0.03,
+   "plano": {
+    "dibujo": "rueda",
+    "p": {
+     "a": 1,
+     "b": 2
+    },
+    "de": [
+     540,
+     1000,
+     1.04
+    ],
+    "a": [
+     540,
+     1010,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "K",
+   "texto": "And again!",
+   "efectos": [
+    [
+     "caja",
+     0.35
+    ]
+   ],
+   "plano": {
+    "dibujo": "rueda",
+    "p": {
+     "a": 2,
+     "b": 3
+    },
+    "de": [
+     540,
+     1000,
+     1.08
+    ],
+    "a": [
+     540,
+     1010,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "D",
+   "texto": "Seven times. You've paid three hundred fifteen dollars.",
+   "efectos": [
+    [
+     "cuenta",
+     0.1,
+     0.5
+    ],
+    [
+     "pum",
+     1.6,
+     0.6
+    ]
+   ],
+   "sub": "Seven times. You've paid $315.",
+   "plano": {
+    "dibujo": "total",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "K",
+   "texto": "So I'm done?",
+   "efectos": [
+    [
+     "grillos",
+     0.7,
+     0.5
+    ]
+   ],
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "hecho",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "D",
+   "texto": "You still owe three hundred.",
+   "efectos": [
+    [
+     "bum",
+     0.9,
+     0.7
+    ],
+    [
+     "trombon",
+     1.3,
+     0.5
+    ]
+   ],
+   "sub": "You still owe $300.",
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "debes",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "N",
+   "texto": "In the US, a study found most of these loans came in chains of seven or more.",
+   "efectos": [
+    [
+     "golpe",
+     0.3,
+     0.6
+    ],
+    [
+     "golpe",
+     0.63,
+     0.6
+    ],
+    [
+     "golpe",
+     0.96,
+     0.6
+    ],
+    [
+     "golpe",
+     1.29,
+     0.6
+    ],
+    [
+     "golpe",
+     1.62,
+     0.6
+    ],
+    [
+     "golpe",
+     1.9500000000000002,
+     0.6
+    ],
+    [
+     "golpe",
+     2.28,
+     0.6
+    ]
+   ],
+   "sub": "In the US, a study found most of these loans came in chains of 7 or more.",
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "cadena",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "K",
+   "texto": "I should have sold my guitar.",
+   "efectos": [
+    [
+     "desinfla",
+     0.9,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "guitarra",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "n",
+   "voz": "D",
+   "texto": "I sold your guitar.",
+   "efectos": [
+    [
+     "susto",
+     0.95,
+     0.6
+    ]
+   ],
+   "despues": 0.45,
+   "plano": {
+    "dibujo": "guitarra",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     700,
+     1070,
+     1.12
+    ],
+    "a": [
+     740,
+     1080,
+     1.24
+    ]
+   }
+  },
+  {
+   "id": "o",
+   "voz": "K",
+   "texto": "Then I need a new guitar!",
+   "efectos": [
+    [
+     "orquesta",
+     0.1,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "dos",
+    "p": {
+     "h": 1
+    },
+    "de": [
+     500,
+     1010,
+     1.05
+    ],
+    "a": [
+     540,
+     1000,
+     1.0
+    ]
+   }
+  }
+ ]
+}

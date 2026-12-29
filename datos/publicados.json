@@ -90,5 +90,74 @@
   "youtube": "X4x6AvL45Ig",
   "musica": "varios",
   "version_antigua_privada": "XJwJK5-ekfg"
+ },
+ {
+  "id": "nudge-2-coins",
+  "serie": "The Nudge",
+  "titulo": "Why Game Coins Never Add Up",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2026-12-30 17:00",
+  "giro": "las monedas solo llegan a cero comprando cuatro sombreros",
+  "youtube": null,
+  "musica": "trap",
+  "final": "bucle"
+ },
+ {
+  "id": "pays-3-ponzi",
+  "serie": "Who's Paying?",
+  "titulo": "He Promised 50% in 45 Days. With Stamps.",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2026-12-30 22:00",
+  "giro": "a los primeros les pagan los segundos; solo había 61 dólares en cupones",
+  "youtube": null,
+  "musica": "mambo",
+  "final": "corto",
+  "nota": "Buffer rechazó programarlo el 2026-12-29: plan gratis sin publicación automática en YouTube."
+ },
+ {
+  "id": "whatif-2-trillion",
+  "serie": "What If",
+  "titulo": "What If You Had $100 Trillion?",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2026-12-31 17:00",
+  "giro": "el billete vale más cuando ya no vale nada",
+  "youtube": null,
+  "musica": "bossa",
+  "final": "corto"
+ },
+ {
+  "id": "oops-3-monopoly",
+  "serie": "Expensive Oops",
+  "titulo": "The Guard Who Stole the Winning Tickets",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2026-12-31 22:00",
+  "giro": "el que guardaba los premios los robaba en el baño del aeropuerto",
+  "youtube": null,
+  "musica": "mision",
+  "final": "bucle",
+  "nota": "Buffer rechazó programarlo el 2026-12-29: plan gratis sin publicación automática en YouTube."
+ },
+ {
+  "id": "pick-3-payday",
+  "serie": "Pick One",
+  "titulo": "He Paid $315. He Still Owes $300.",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-01 17:00",
+  "giro": "paga 315 y sigue debiendo 300; Dime vendió la guitarra de Nickel",
+  "youtube": null,
+  "musica": "funk",
+  "final": "bucle"
+ },
+ {
+  "id": "oops-4-capone",
+  "serie": "Expensive Oops",
+  "titulo": "The Gangster Who Forgot His Taxes",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-01 22:00",
+  "giro": "su propio abogado escribió que tenía ingresos",
+  "youtube": null,
+  "musica": "swing",
+  "final": "corto",
+  "nota": "Buffer rechazó programarlo el 2026-12-29: plan gratis sin publicación automática en YouTube."
  }
 ]

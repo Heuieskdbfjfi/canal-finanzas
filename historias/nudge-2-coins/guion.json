@@ -1,0 +1,545 @@
+{
+ "id": "nudge-2-coins",
+ "serie": "The Nudge",
+ "titulo": "Why Game Coins Never Add Up",
+ "descripcion": "The hat costs 1,000 coins. The store sells packs of 800. Why do game coins never add up?\n\nHow we did the math (made-up game, made-up prices): a pack is 800 coins for $7.99 and every hat costs 1,000 coins. Two packs buy one hat and leave 600 coins. The balance only reaches zero after 4 hats and 5 packs: $39.95.\n\nIn March 2025, consumer authorities in the European Union published principles for in-game currencies: show the price in real money, and don't design games in ways that force people to buy more currency than they need. The principles are guidance, not a new law.\n\nSources:\nReed Smith, Mar 27, 2025 (the principles, one by one): https://www.reedsmith.com/articles/qas-on-the-eu-consumer-protection-authorities-joint-guidance-paper/\nDecrypt, Oct 1, 2026 (new EU action on game currencies): https://decrypt.co/379813\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "You have 600 coins left over. A: buy one more pack. B: walk away.",
+ "etiquetas": [
+  "money",
+  "gaming",
+  "psychology"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "estilo": "trap",
+  "semilla": 4
+ },
+ "silencios": [
+  [
+   "f",
+   0.75,
+   "g",
+   0
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "1,000 COINS",
+   "PACKS OF 800"
+  ],
+  "resalta": 0,
+  "y": 210
+ },
+ "fin": {
+  "pregunta": "600 coins|left over. You...",
+  "A": "Buy one more pack",
+  "B": "Walk away",
+  "voz": "Comment A or B.",
+  "bucle": 1
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "K",
+   "texto": "This hat costs a thousand coins. Mine!",
+   "efectos": [
+    [
+     "silbido",
+     0,
+     0.4,
+     0.3
+    ],
+    [
+     "ding",
+     1.2,
+     0.5
+    ]
+   ],
+   "sub": "This hat costs 1,000 coins. Mine!",
+   "despues": 0.05,
+   "plano": {
+    "dibujo": "tienda",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "D",
+   "texto": "They only sell packs of eight hundred.",
+   "efectos": [
+    [
+     "golpe",
+     0.1
+    ],
+    [
+     "golpe",
+     0.4
+    ],
+    [
+     "golpe",
+     0.7
+    ],
+    [
+     "mal",
+     1.7,
+     0.4
+    ]
+   ],
+   "sub": "They only sell packs of 800.",
+   "plano": {
+    "dibujo": "packs",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "K",
+   "texto": "Then I want two packs.",
+   "efectos": [
+    [
+     "caja",
+     0.5
+    ],
+    [
+     "caja",
+     0.95
+    ]
+   ],
+   "plano": {
+    "dibujo": "compra",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "voz": "D",
+   "texto": "Sixteen dollars, for one hat.",
+   "efectos": [
+    [
+     "cuenta",
+     0.1,
+     0.45
+    ]
+   ],
+   "sub": "$16, for one hat.",
+   "plano": {
+    "dibujo": "compra",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     560,
+     1020,
+     1.08
+    ],
+    "a": [
+     580,
+     1030,
+     1.13
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "D",
+   "texto": "And now you have six hundred coins left over.",
+   "efectos": [
+    [
+     "monedas",
+     0.9,
+     0.6
+    ]
+   ],
+   "sub": "And now you have 600 coins left over.",
+   "plano": {
+    "dibujo": "sobra",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "K",
+   "texto": "Free money!",
+   "efectos": [
+    [
+     "pito_sube",
+     0.1,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "sobra",
+    "p": {
+     "cerca": 1
+    },
+    "de": [
+     400,
+     1080,
+     1.15
+    ],
+    "a": [
+     400,
+     1090,
+     1.25
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "D",
+   "texto": "That's not money. That's bait.",
+   "efectos": [
+    [
+     "chan",
+     1.0,
+     0.6
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "cebo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "K",
+   "texto": "One more pack, one more hat!",
+   "efectos": [
+    [
+     "caja",
+     0.4
+    ],
+    [
+     "boing",
+     1.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "torre",
+    "p": {
+     "a": 1,
+     "b": 2
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "D",
+   "texto": "Four hundred left.",
+   "efectos": [
+    [
+     "mal",
+     0.5,
+     0.4
+    ]
+   ],
+   "sub": "400 left.",
+   "plano": {
+    "dibujo": "torre",
+    "p": {
+     "a": 2,
+     "b": 2
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "K",
+   "texto": "One more pack, one more hat!",
+   "efectos": [
+    [
+     "caja",
+     0.4
+    ],
+    [
+     "boing",
+     1.1
+    ]
+   ],
+   "plano": {
+    "dibujo": "torre",
+    "p": {
+     "a": 2,
+     "b": 3
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1010,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "D",
+   "texto": "To reach zero, you need four hats. That's almost forty dollars.",
+   "efectos": [
+    [
+     "redoble",
+     0.2,
+     0.35
+    ],
+    [
+     "pum",
+     1.75,
+     0.6
+    ],
+    [
+     "caja",
+     3.0
+    ]
+   ],
+   "sub": "To reach zero, you need 4 hats. That's almost $40.",
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "cuenta",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "voz": "K",
+   "texto": "Forty dollars for a hat?",
+   "efectos": [
+    [
+     "susto",
+     0.5,
+     0.45
+    ]
+   ],
+   "sub": "$40 for a hat?",
+   "plano": {
+    "dibujo": "cuenta",
+    "p": {
+     "k": 1
+    },
+    "de": [
+     540,
+     1010,
+     1.02
+    ],
+    "a": [
+     520,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "voz": "D",
+   "texto": "For four hats.",
+   "efectos": [
+    [
+     "pop",
+     0.3
+    ]
+   ],
+   "sub": "For 4 hats.",
+   "plano": {
+    "dibujo": "cabeza",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "K",
+   "texto": "I have one head!",
+   "efectos": [
+    [
+     "pizzi",
+     0.8,
+     0.6
+    ]
+   ],
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "cabeza",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "N",
+   "texto": "In Europe, regulators told game makers: don't force people to buy coins they don't need.",
+   "efectos": [
+    [
+     "papel",
+     0.2,
+     0.6,
+     0.15
+    ],
+    [
+     "sello",
+     2.2,
+     0.6
+    ]
+   ],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "europa",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "K",
+   "texto": "Good! Ooh. New hat.",
+   "efectos": [
+    [
+     "ding",
+     0.75,
+     0.6
+    ],
+    [
+     "silbido",
+     0.6,
+     0.4,
+     0.3
+    ]
+   ],
+   "plano": {
+    "dibujo": "nuevo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  }
+ ]
+}

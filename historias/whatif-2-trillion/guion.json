@@ -1,0 +1,485 @@
+{
+ "id": "whatif-2-trillion",
+ "serie": "What If",
+ "titulo": "What If You Had $100 Trillion?",
+ "descripcion": "A real $100,000,000,000,000 bill, and it couldn't cover a week of bus fares.\n\nZimbabwe issued the 100 trillion dollar note in January 2009, near the end of one of the worst inflations on record. The currency was dropped a few months later. In June 2015 the central bank offered US$1 for every 250 trillion in cash, so this bill was worth 40 US cents.\n\nThe $129 on screen is one dealer's asking price for one new note on Nov 16, 2026. It is not an official value, prices change, and there are many fakes.\n\nSources:\nFortune, Jun 12, 2015 (bus fares): https://fortune.com/2015/06/12/zimbabwe-hyperinflation/\nSBS News, Jun 13, 2015 (40 US cents): https://www.sbs.com.au/news/article/zimbabwe-backs-100-trillion-note-exchange/eb7eopyoh\nReuters via Lincoln Daily News, Jun 13, 2015 (collectors paid more than the bank): https://archives.lincolndailynews.com/2015/Jun/13/News/news_L.shtml\nPlanet Banknote, 2026 price list: https://learn.planetbanknote.com/zimbabwe-100-trillion-price-index/\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "You find a 100 trillion dollar bill in a drawer. A: frame it. B: sell it.",
+ "etiquetas": [
+  "money",
+  "history",
+  "inflation"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "estilo": "bossa",
+  "semilla": 11
+ },
+ "silencios": [
+  [
+   "g",
+   0.0,
+   "h",
+   0.3
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "$100 TRILLION",
+   "NO BUS FOR YOU"
+  ],
+  "resalta": 0,
+  "y": 210
+ },
+ "fin": {
+  "pregunta": "You find one|in a drawer.",
+  "A": "Frame it",
+  "B": "Sell it",
+  "voz": "Comment A or B.",
+  "tras": 0.15,
+  "seg": 0.55
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "K",
+   "texto": "I have a hundred trillion dollars!",
+   "efectos": [
+    [
+     "orquesta",
+     0,
+     0.5
+    ],
+    [
+     "confeti",
+     0.2,
+     0.5
+    ]
+   ],
+   "sub": "I have $100 trillion!",
+   "despues": 0.05,
+   "plano": {
+    "dibujo": "rico",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "D",
+   "texto": "That won't pay your bus this week.",
+   "efectos": [
+    [
+     "frenazo",
+     0,
+     0.5
+    ],
+    [
+     "bocina",
+     1.2,
+     0.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "bus",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "The bill was real. Prices grew so fast, the government kept adding zeros.",
+   "efectos": [
+    [
+     "sello",
+     0.4,
+     0.6
+    ],
+    [
+     "tecla",
+     2.9
+    ],
+    [
+     "tecla",
+     3.02
+    ],
+    [
+     "tecla",
+     3.1399999999999997
+    ],
+    [
+     "tecla",
+     3.26
+    ],
+    [
+     "tecla",
+     3.38
+    ],
+    [
+     "tecla",
+     3.5
+    ],
+    [
+     "tecla",
+     3.62
+    ],
+    [
+     "tecla",
+     3.7399999999999998
+    ],
+    [
+     "tecla",
+     3.86
+    ],
+    [
+     "tecla",
+     3.98
+    ],
+    [
+     "tecla",
+     4.1
+    ],
+    [
+     "tecla",
+     4.22
+    ]
+   ],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "ceros",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "voz": "D",
+   "texto": "Fourteen of them.",
+   "efectos": [
+    [
+     "cuenta",
+     0.1,
+     0.45
+    ]
+   ],
+   "sub": "14 of them.",
+   "plano": {
+    "dibujo": "ceros",
+    "p": {
+     "n": 1
+    },
+    "de": [
+     540,
+     960,
+     1.0
+    ],
+    "a": [
+     540,
+     960,
+     1.05
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "K",
+   "texto": "So I just need a bigger wallet?",
+   "efectos": [
+    [
+     "crece",
+     0.6,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "cartera",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "D",
+   "texto": "Later, the central bank offered real dollars for it.",
+   "efectos": [
+    [
+     "papel",
+     0.2,
+     0.5,
+     0.15
+    ],
+    [
+     "ding",
+     1.2,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "ventanilla",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "K",
+   "texto": "Finally! How much?",
+   "efectos": [
+    [
+     "redoble",
+     0.5,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "ventanilla",
+    "p": {
+     "ansia": 1
+    },
+    "de": [
+     500,
+     1000,
+     1.03
+    ],
+    "a": [
+     490,
+     1000,
+     1.07
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "D",
+   "texto": "Forty cents.",
+   "efectos": [
+    [
+     "moneda",
+     0.35,
+     0.8
+    ]
+   ],
+   "sub": "40 cents.",
+   "despues": 0.5,
+   "plano": {
+    "dibujo": "centavos",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "K",
+   "texto": "I was a trillionaire for ten seconds.",
+   "efectos": [
+    [
+     "trombon",
+     0.5,
+     0.55
+    ]
+   ],
+   "sub": "I was a trillionaire for 10 seconds.",
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "triste",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "D",
+   "texto": "Don't throw it away. It's a collectible.",
+   "efectos": [
+    [
+     "rasga",
+     0.0,
+     0.3
+    ],
+    [
+     "chispa",
+     1.4,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "lupa",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "In late twenty twenty-six, one shop was asking a hundred and twenty-nine dollars.",
+   "efectos": [
+    [
+     "caja",
+     2.4
+    ]
+   ],
+   "sub": "In late 2026, one shop was asking $129.",
+   "plano": {
+    "dibujo": "escaparate",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "K",
+   "texto": "So now that it's worthless, it's worth something?",
+   "efectos": [
+    [
+     "susto",
+     1.0,
+     0.4
+    ]
+   ],
+   "plano": {
+    "dibujo": "museo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "D",
+   "texto": "The money died. The paper got famous.",
+   "efectos": [
+    [
+     "foto",
+     1.2,
+     0.7
+    ],
+    [
+     "foto",
+     1.45,
+     0.7
+    ],
+    [
+     "platillo",
+     1.75,
+     0.5
+    ]
+   ],
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "museo",
+    "p": {
+     "fama": 1
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     580,
+     1020,
+     1.05
+    ]
+   }
+  }
+ ]
+}

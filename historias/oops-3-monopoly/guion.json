@@ -1,0 +1,461 @@
+{
+ "id": "oops-3-monopoly",
+ "serie": "Expensive Oops",
+ "titulo": "The Guard Who Stole the Winning Tickets",
+ "descripcion": "For years, many of the biggest prizes in the McDonald's Monopoly game (US) did not go to random customers. The head of security at the company that ran the game was stealing the winning pieces.\n\nHe opened the sealed packets in airport bathrooms, where the auditor couldn't follow, and closed them again with seals a supplier had sent him by mistake. He was arrested in August 2001. The scheme took more than $24 million in cash and prizes and more than 50 people were convicted. He was sentenced to 37 months in prison and ordered to pay more than $12.5 million back. McDonald's helped the FBI with the investigation.\n\nSources:\nCNBC, Feb 7, 2020: https://www.cnbc.com/2020/02/07/how-mcmillions-scam-rigged-the-mcdonalds-monopoly-game.html\nUS Department of Justice, Aug 21, 2001 (the arrests): https://www.justice.gov/archive/opa/pr/2001/August/422ag.htm\nAOL (the tip to the FBI in 2000): https://www.aol.com/mcdonalds-monopoly-game-smash-hit-195448383.html\n\nNot affiliated with any company mentioned.\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "You find a winning ticket that isn't yours. A: keep quiet. B: give it back.",
+ "etiquetas": [
+  "money",
+  "truecrime",
+  "history"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "estilo": "mision",
+  "semilla": 5
+ },
+ "silencios": [
+  [
+   "e",
+   1.2,
+   "f",
+   0.2
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "$24 MILLION",
+   "INSIDE JOB"
+  ],
+  "resalta": 0,
+  "y": 200
+ },
+ "fin": {
+  "pregunta": "A winning ticket|that isn't yours?",
+  "A": "Keep quiet",
+  "B": "Give it back",
+  "voz": "Comment A or B.",
+  "bucle": 1
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "N",
+   "texto": "The man guarding the winning tickets was stealing them.",
+   "efectos": [
+    [
+     "silbido",
+     0,
+     0.4,
+     0.3
+    ],
+    [
+     "chan",
+     1.6,
+     0.5
+    ]
+   ],
+   "despues": 0.05,
+   "plano": {
+    "dibujo": "caja",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "K",
+   "texto": "I'm keeping them safe!",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "caja",
+    "p": {
+     "b": 1
+    },
+    "de": [
+     500,
+     1010,
+     1.03
+    ],
+    "a": [
+     480,
+     1020,
+     1.08
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "D",
+   "texto": "In your pocket?",
+   "efectos": [
+    [
+     "pizzi",
+     0.5,
+     0.6
+    ]
+   ],
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "bolsillo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "This was the McDonald's Monopoly game. Peel a sticker, win up to a million dollars.",
+   "efectos": [
+    [
+     "rasga",
+     1.9,
+     0.45
+    ],
+    [
+     "caja",
+     3.6
+    ]
+   ],
+   "sub": "This was the McDonald's Monopoly game. Peel a sticker, win up to $1 million.",
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "pegatina",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "An auditor watched the case. Everywhere, except here.",
+   "efectos": [
+    [
+     "pasos",
+     0.3,
+     0.6
+    ],
+    [
+     "pasos",
+     0.8,
+     0.6
+    ],
+    [
+     "pasos",
+     1.3,
+     0.6
+    ],
+    [
+     "portazo",
+     2.3,
+     0.6
+    ]
+   ],
+   "despues": 0.35,
+   "plano": {
+    "dibujo": "aeropuerto",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "K",
+   "texto": "I'll be right back.",
+   "efectos": [
+    [
+     "puerta",
+     0.7,
+     0.8
+    ]
+   ],
+   "plano": {
+    "dibujo": "bano",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "Inside, he swapped the winners for losers, and sealed the packet again.",
+   "efectos": [
+    [
+     "papel",
+     0.9,
+     0.8,
+     0.2
+    ],
+    [
+     "sello",
+     2.8,
+     0.7
+    ]
+   ],
+   "sub": "Inside, he swapped the winners for losers and sealed the packet again.",
+   "plano": {
+    "dibujo": "cambiazo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "D",
+   "texto": "Where did you get the seals?",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "sellos",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "K",
+   "texto": "They mailed them to me. By mistake!",
+   "efectos": [
+    [
+     "mensaje",
+     0.2
+    ],
+    [
+     "susto",
+     1.2,
+     0.4
+    ]
+   ],
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "sellos",
+    "p": {
+     "abre": 1
+    },
+    "de": [
+     530,
+     1000,
+     1.0
+    ],
+    "a": [
+     520,
+     1010,
+     1.04
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "Friends of friends kept winning. More than twenty-four million dollars in prizes.",
+   "efectos": [
+    [
+     "bien",
+     0.5,
+     0.5
+    ],
+    [
+     "bien",
+     1.1,
+     0.5
+    ],
+    [
+     "confeti",
+     1.6,
+     0.5
+    ],
+    [
+     "caja",
+     3.1
+    ]
+   ],
+   "sub": "Friends of friends kept winning. More than $24 million in prizes.",
+   "plano": {
+    "dibujo": "ganadores",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "Until somebody called the FBI. More than fifty people were convicted.",
+   "efectos": [
+    [
+     "telefono",
+     0.1,
+     0.35
+    ],
+    [
+     "sirena",
+     1.0,
+     0.3
+    ],
+    [
+     "mazo",
+     2.9
+    ]
+   ],
+   "sub": "Until somebody called the FBI. More than 50 people were convicted.",
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "fbi",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "D",
+   "texto": "So who guards the tickets now?",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "vacante",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "n",
+   "voz": "K",
+   "texto": "I'm available!",
+   "efectos": [
+    [
+     "platillo",
+     0.75,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "vacante",
+    "p": {
+     "b": 1
+    },
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     530,
+     1010,
+     1.05
+    ]
+   }
+  }
+ ]
+}
