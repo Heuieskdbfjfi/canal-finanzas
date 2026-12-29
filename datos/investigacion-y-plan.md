@@ -81,6 +81,8 @@ Solo leí los de dos vídeos en inglés, así que es una pista y no una conclusi
 - **Riesgo:** dos monedas con cara pueden parecer infantiles. Por eso las historias son de adultos y el humor es seco.
 
 ### Series
+**Nueva desde el 29-12-2026: «He Did What?»**, historias reales de alguien que hace algo raro con dinero. Uno de los dos Shorts de cada día mientras los datos no digan otra cosa. Ideas medidas y fuentes, en `plan-viral.md`.
+
 
 1. **Expensive Oops:** errores reales y carísimos.
 2. **Who's Paying?:** de dónde sale de verdad el dinero de una empresa.

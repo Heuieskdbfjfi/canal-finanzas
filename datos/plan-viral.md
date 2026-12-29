@@ -34,19 +34,40 @@ El 29-12-2026 Artur dijo que sí a probar, en la mitad de los Shorts nuevos, el 
 - Apuntar en `publicados.json` el campo `final`: `bucle` o `corto`.
 - Con cinco de cada uno y 48 h: comparar cuánta gente se queda, visto, visitas y comentarios, quedarse con el que gane y contárselo a Artur.
 
+## Temas: lo que la gente está viendo (medido el 29-12-2026)
+Se buscó cada tema en YouTube (solo Shorts del último mes) y se miraron las visitas de los que salen. **Media = la visita del que queda en el centro de la lista.**
+
+| Tema | Media | Los que despegan |
+|---|---|---|
+| Alguien atraca un banco por un dólar | 1.500 | 7 de 25 pasan de 10.000 (183.000, 171.000, 41.000) |
+| Pagar algo con miles de monedas de un centavo | 790 | 3 de 25 (32.000, 29.000) |
+| Encontrar monedas de oro o un tesoro | 100-860 | 3-4 de 25 (905.000, 136.000) |
+| Billetes falsos de un dólar | 250-380 | 1 por búsqueda (22.000, 11.000) |
+| El perrito de Costco | 440 | ninguno pasa de 20.000; el nuestro lleva 1.263 |
+| Trucos de precios en tiendas, palomitas del cine, «cómo gana dinero X», tarjeta de crédito, inflación | 10-45 | ninguno |
+| Errores de empresas y de bancos | 8-96 | ninguno |
+
+- **Explicar un truco de precios casi no lo ve nadie. Una persona haciendo algo raro con dinero, sí.** Lo que enseña el vídeo va dentro de la historia, no en el título.
+- Los nuestros ya superan la media de su tema. Con un tema que la gente sí busca, la misma fórmula tiene más recorrido. Es una pista, no una garantía.
+- Trampas en casinos también tira (media de 820), pero no se hace: el canal no habla de apuestas.
+- **Serie nueva, «He Did What?»:** historias reales de alguien que hace algo raro con dinero. Mientras los datos no digan otra cosa, uno de los dos Shorts de cada día. El otro, de las series de siempre.
+
 ## Próximas historias
-Temas que un público joven ya conoce: juegos, comida rápida, teléfonos y timos. En todas, Nickel elige una cosa y Dime la otra antes del segundo 3. La fuente de la tabla es solo la primera.
+En todas, Nickel elige una cosa y Dime la otra antes del segundo 3. La fuente de la tabla es solo la primera. Personas que no son famosas: contar el hecho sin decir su nombre.
+
+| Primera frase | Tema | Para empezar, y cuidado |
+|---|---|---|
+| He's robbing this bank. For one dollar. | Gastonia (Carolina del Norte), 9-6-2011: pide un dólar y se sienta a esperar a la policía, para que lo curen en la cárcel. No lo acusan de atraco, sino de hurto: pasa un año preso y sale con la pena cumplida | https://www.npr.org/sections/thetwo-way/2011/06/21/137316604/man-says-he-tried-to-rob-bank-of-1-to-get-health-care-in-prison y https://www.wbtv.com/story/18967542/man-who-robbed-bank-for-free-helalthcare-released · Con respeto: estaba enfermo. Sin opinar de política |
+| He owes $2,987. He's paying it in pennies. | Lebanon (Virginia), 11-1-2017: 298.745 monedas en cinco carretillas. Se gastó 440 $ en gente para sacarlas de los rollos y 400 $ en las carretillas | https://www.foxnews.com/us/not-pocket-change-man-delivers-298745-pennies-to-dmv · Una fuente da otra fecha: comprobarla |
+| This dollar says «Wahsington». It worked for ten years. | «Mister 880», Nueva York, 1938-1948: billetes falsos de un dólar tan malos que nadie los miraba. Un año y un día, y un dólar de multa | https://numismatics.org/kings-of-counterfeiting/ y https://www.snopes.com/fact-check/mister-880/ · No explicar cómo se falsifica |
+| They're fixing a fence. They're standing on half a million dollars. | New Forest (Inglaterra), 2020: 70 monedas de los Tudor en un jardín; vendidas el 5-11-2025 por 403.100 francos suizos. ¿Decirlo o callarse? | https://www.smithsonianmag.com/smart-news/a-family-found-these-rare-tudor-coins-buried-in-their-backyard-now-the-trove-is-heading-to-the-auction-block-180987561/ y https://news.justcollecting.com/flowerbed-find-of-tudor-coins-the-new-forest-hoard-sells-for-nearly-400000/ · Falta comprobar la ley inglesa de tesoros |
+
+Las de antes. Hechas: monedas de los juegos, Ponzi, cien billones, Monopoly, préstamos rápidos y Capone.
 
 | Primera frase | Tema | Para empezar, y cuidado |
 |---|---|---|
 | Same $1,000 phone. One of them pays $1,441. | Pagar solo el mínimo de la tarjeta | Cálculo con la regla de pick-2-minimum: 22,36 % al año, 1 % más intereses, nunca menos de 35 $: 42 meses y 1.441 $ |
-| The skin costs 1,000 coins. The store sells packs of 800. | Por qué las monedas de los juegos nunca cuadran | https://decrypt.co/379813 (normas europeas). Juego inventado, sin marcas |
-| One man decided who won McDonald's Monopoly. For 12 years. | Fraude de 1989 a 2001, más de 24 millones de dólares | https://www.cnbc.com/2020/02/07/how-mcmillions-scam-rigged-the-mcdonalds-monopoly-game.html · Solo hechos juzgados, sin logotipos ni caricaturas |
-| Give me $100. In 45 days I'll give you $150. | Charles Ponzi, Boston, 1920 | https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme |
-| This bill says one hundred trillion dollars. It couldn't buy a bus ticket. | La inflación de Zimbabue, 2009 | https://www.weforum.org/stories/economic-growth/do-you-have-change-for-a-billion-the-mad-world-of-zimbabwe-s-currency/ · Recién salido valía más: hay que dar la fecha |
-| Both need $300 today. In two weeks, one owes $345. | Préstamos rápidos, 15 $ por cada 100 | Sin comprobar. Buscar en la CFPB |
-| Nobody is supposed to buy the medium popcorn. | La opción trampa de los precios | Sin comprobar. Huber, Payne y Puto, 1982 |
-| The police never got Al Capone. His taxes did. | Condena por impuestos, 1931 | Sin comprobar. Buscar en el FBI |
+| Nobody is supposed to buy the medium popcorn. | La opción trampa de los precios | Sin comprobar. Huber, Payne y Puto, 1982. La última: las palomitas tienen una media de 45 visitas |
 
 ## Qué hacer con las cifras (a las 48 h, en Studio: Estadísticas > Interacción)
 | Sale | Significa | Se hace |
@@ -62,4 +83,4 @@ Meta: que los diez próximos aguanten como pick-2-minimum. Cuando uno despegue, 
 Todo por YouTube Studio, el de las 17:00 y el de las 22:00. Buffer gratis ya no publica en YouTube.
 
 ## Antes de escribir
-Buscar la idea en YouTube con el filtro de Shorts. El 29-12-2026 se vio en el canal de terror que las primeras ideas que se le ocurren a cualquiera tienen decenas de copias con unas 1.000 visitas: aquí pasará lo mismo. Si hay varias casi iguales, otro tema u otro choque entre Nickel y Dime.
+**Medir la idea en YouTube.** Se puede sin el ordenador de Artur, con el navegador en la nube y sin entrar en ninguna cuenta: abrir `https://www.youtube.com/results?search_query=…&sp=EgIQCQ%253D%253D` (solo Shorts) o `&sp=EgQIBBAJ` (solo Shorts del último mes) y apuntar las visitas de los 25 primeros. Si la media no llega a 500 y ninguno pasa de 10.000, otra idea. Si hay muchas casi iguales, otro choque entre Nickel y Dime que nadie haya usado. Si el navegador no va, usar solo las ideas ya medidas de la tabla.
