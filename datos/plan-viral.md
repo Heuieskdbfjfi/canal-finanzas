@@ -58,5 +58,8 @@ Temas que un público joven ya conoce: juegos, comida rápida, teléfonos y timo
 
 Meta: que los diez próximos aguanten como pick-2-minimum. Cuando uno despegue, ni borrarlo ni resubirlo: vídeo hermano en 24-48 h.
 
-## Pendiente del sí de Artur (no hacerlo sin él)
-- Programar también el de las 22:00 en YouTube Studio y dejar Buffer solo de repuesto. Además de las 24 horas exactas, Buffer gratis tiene un cupo diario que comparten todos sus usuarios y que se reinicia a las 9:00: cuando se agota, no publica nadie.
+## Publicar (Artur, 29-12-2026: «quiero que esto se lleve a los canales de YouTube, encárgate tú»)
+Todo por YouTube Studio, el de las 17:00 y el de las 22:00. Buffer gratis ya no publica en YouTube.
+
+## Antes de escribir
+Buscar la idea en YouTube con el filtro de Shorts. El 29-12-2026 se vio en el canal de terror que las primeras ideas que se le ocurren a cualquiera tienen decenas de copias con unas 1.000 visitas: aquí pasará lo mismo. Si hay varias casi iguales, otro tema u otro choque entre Nickel y Dime.
