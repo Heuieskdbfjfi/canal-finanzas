@@ -48,13 +48,15 @@ Se sube en YouTube Studio como vídeo normal, con capítulos y fuentes en la des
 ## Automático (Artur, 28-12-2026: «tú sigues con los 2 vídeos diarios, de vez en cuando vídeo largo… no me preocupo de nada»)
 Dos tareas programadas llevan el canal solas:
 - **Producción** (días impares, por la mañana, sin su ordenador): cubre hoy y los tres días siguientes. El de las 22:00 lo programa en Buffer. El de las 17:00 lo deja hecho en la rama `subidas` y en `publicados.json` con el estado «LISTO PARA STUDIO fecha hora».
-- **Subida** (cada día, necesita su ordenador encendido con la app abierta): programa en Studio todo lo que esté «LISTO PARA STUDIO», y pone miniaturas y primeros comentarios.
+- **Subida** (cada día, necesita su ordenador encendido con la app abierta): programa en Studio todo lo que esté «LISTO PARA STUDIO» (a la hora que ponga, 17:00 o 22:00), mira si Buffer ha fallado en algún vídeo y lo sube en su lugar, y pone miniaturas y primeros comentarios.
 - Vídeo largo: uno por semana como mucho, desde que haya diez Shorts publicados.
 - Dos sesiones pueden tocar el repositorio: `git pull --rebase` antes de guardar y nunca forzar el push de main.
 
 ## Publicar
 - Buffer: organización 6b2ed68683bf5bf96a63a941, canal **6b2f916301be4a856c057b96 (Nickel vs Dime)**. Mirar el nombre con `list_channels` antes de programar; los demás (Las Tres y Diez, Past On Sticks) no se tocan.
 - `create_post`: schedulingType automatic, mode customScheduled, type short, categoryId 27, madeForKids false, isAiGenerated true, privacy public. Texto = descripción + tres etiquetas.
+- **LÍMITE DE BUFFER, IMPORTANTE (fallo del 28-12-2026):** cuenta 24 horas exactas desde el último vídeo que publicó Buffer en ese canal. El 27 salió a las 22:01 y el del 28 a las 22:00 fue rechazado. Por eso cada vídeo de Buffer se programa **5 minutos más tarde que el del día anterior** (22:00, 22:05, 22:10…), y nunca con menos de 24 h y 5 min de diferencia. Al llegar a las 22:30, ese día el de la noche va por Studio («LISTO PARA STUDIO fecha 22:00») y al siguiente Buffer vuelve a las 22:00.
+- **Comprobar siempre los fallos:** al empezar cualquier tarea, `list_posts` con status error. Si un vídeo falló, no salió: ponerlo como «LISTO PARA STUDIO» en el siguiente hueco libre, pasar la copia de Buffer a borrador y decírselo a Artur.
 - Buffer gratis: 1 Short cada 24 h por canal y 10 en cola; el segundo del día va por YouTube Studio, gratis. Sin miniatura ni primer comentario.
 - **Dos Shorts al día, de series distintas, a las 17:00 y a las 22:00 de Madrid (11:00 y 16:00 en Nueva York), sin pagar.** El de las 17:00 se sube en YouTube Studio desde el navegador de la app (`kit/studio.js`, pasos dentro; ventana 1300x1000) y el de las 22:00 va con Buffer. Artur pidió 13:00 y 20:30 y luego dejó la hora en manos del asistente (27-12-2026). Se cambian solo si lo piden los datos, y se le dice.
 - Para cambiar la hora de un vídeo ya programado en Studio: Contenido > Shorts > clic en «Programado», elegir la hora en la lista y Programar. Pasar el ratón por encima enseña la hora guardada.
