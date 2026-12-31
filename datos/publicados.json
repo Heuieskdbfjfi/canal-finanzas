@@ -96,7 +96,7 @@
   "serie": "The Nudge",
   "titulo": "Why Game Coins Never Add Up",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-30 17:00; miniatura puesta; falta primer comentario",
+  "estado": "publicado 2026-12-30 17:00; miniatura puesta; falta primer comentario",
   "giro": "las monedas solo llegan a cero comprando cuatro sombreros",
   "youtube": "zUb-hG6Qyvo",
   "musica": "trap",
@@ -107,7 +107,7 @@
   "serie": "Who's Paying?",
   "titulo": "He Promised 50% in 45 Days. With Stamps.",
   "buffer": null,
-  "estado": "programado en Studio 2026-12-30 22:00; miniatura puesta; falta primer comentario",
+  "estado": "publicado 2026-12-30 22:00; miniatura puesta; falta primer comentario",
   "giro": "a los primeros les pagan los segundos; solo había 61 dólares en cupones",
   "youtube": "E7Ax42orsvY",
   "musica": "mambo",
@@ -159,5 +159,71 @@
   "musica": "swing",
   "final": "corto",
   "nota": "Buffer rechazó programarlo el 2026-12-29: plan gratis sin publicación automática en YouTube."
+ },
+ {
+  "id": "didwhat-1-dollar",
+  "serie": "He Did What?",
+  "titulo": "He Robbed a Bank for $1. Then He Sat Down.",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-02 17:00",
+  "giro": "atraca por un dólar para que lo vea un médico; dentro descubre que no era cáncer",
+  "youtube": null,
+  "musica": "atraco",
+  "final": "corto"
+ },
+ {
+  "id": "nudge-3-popcorn",
+  "serie": "The Nudge",
+  "titulo": "Nobody Is Supposed to Buy the Medium",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-02 22:00",
+  "giro": "el mediano está solo para vender el grande, y el mediano se entera",
+  "youtube": null,
+  "musica": "disco",
+  "final": "bucle"
+ },
+ {
+  "id": "whatif-3-fence",
+  "serie": "What If",
+  "titulo": "They Fixed a Fence and Found Tudor Gold",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-03 17:00",
+  "giro": "el tesoro se declara al forense; Nickel rompe su propia valla",
+  "youtube": null,
+  "musica": "mision",
+  "final": "bucle"
+ },
+ {
+  "id": "didwhat-2-pennies",
+  "serie": "He Did What?",
+  "titulo": "He Paid a $2,987 Bill in Pennies",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-03 22:00",
+  "giro": "gasta 840 dólares en fastidiar a la oficina",
+  "youtube": null,
+  "musica": "western",
+  "final": "corto"
+ },
+ {
+  "id": "didwhat-3-880",
+  "serie": "He Did What?",
+  "titulo": "The Worst Fake Dollar Ever Worked for 10 Years",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-04 17:00",
+  "giro": "la multa es de un dólar y quiere pagarla con uno falso",
+  "youtube": null,
+  "musica": "swing",
+  "final": "corto"
+ },
+ {
+  "id": "pick-4-phone",
+  "serie": "Pick One",
+  "titulo": "His Phone Died. The Debt Didn't.",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-04 22:00",
+  "giro": "el móvil muere antes que la deuda",
+  "youtube": null,
+  "musica": "trap",
+  "final": "bucle"
  }
 ]

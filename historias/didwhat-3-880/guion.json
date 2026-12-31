@@ -1,0 +1,430 @@
+{
+ "id": "didwhat-3-880",
+ "serie": "He Did What?",
+ "titulo": "The Worst Fake Dollar Ever Worked for 10 Years",
+ "descripcion": "New York, 1938 to 1948. A retired building superintendent passed fake one-dollar bills so bad that one version spelled the president's name \"Wahsington\". The US Secret Service hunted him for about ten years. His case file was number 880, so they called him Mister 880.\n\nHe passed only a few dollars a week. After a fire, firefighters threw his junk out of a window, and some boys found his printing plates in a vacant lot. He was sentenced to a year and a day, with parole possible after four months, and fined one dollar. In 1950 Hollywood made a film about him.\n\nSources:\nSnopes (the typo, the ten years, the fire, the sentence), with material from The New Yorker, 1949: https://www.snopes.com/fact-check/mister-880/\nThe Hustle (15 dollars a week, the $1 fine): https://thehustle.co/worst-counterfeiter-in-history-mr-880\n\nCounterfeiting money is a serious crime. The dialogue is made up.\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "Someone hands you a dollar. A: straight into the pocket. B: I read it first.",
+ "etiquetas": [
+  "money",
+  "truestory",
+  "history"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "estilo": "swing",
+  "semilla": 27
+ },
+ "silencios": [
+  [
+   "l",
+   0.9,
+   "m",
+   0.1
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "WAHSINGTON?",
+   "IT WORKED"
+  ],
+  "resalta": 0,
+  "y": 200
+ },
+ "fin": {
+  "pregunta": "Do you read|your dollar bills?",
+  "A": "Never",
+  "B": "Every time",
+  "voz": "Comment A or B.",
+  "tras": 0.15,
+  "seg": 0.55
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "K",
+   "texto": "Look! I made a dollar!",
+   "efectos": [
+    [
+     "orquesta",
+     0.1,
+     0.5
+    ]
+   ],
+   "despues": 0.03,
+   "plano": {
+    "dibujo": "billete1",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "D",
+   "texto": "You spelled Washington wrong.",
+   "efectos": [
+    [
+     "mal",
+     0.7,
+     0.5
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "billete1",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     560,
+     900,
+     1.12
+    ],
+    "a": [
+     560,
+     880,
+     1.22
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "K",
+   "texto": "Who reads a dollar?",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "caja",
+     0.8
+    ]
+   ],
+   "plano": {
+    "dibujo": "tienda",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "For ten years, almost nobody did. New York shops kept taking them.",
+   "efectos": [
+    [
+     "cuenta",
+     0.2,
+     0.4
+    ],
+    [
+     "caja",
+     2.3
+    ]
+   ],
+   "sub": "For 10 years, almost nobody did. New York shops kept taking them.",
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "calle",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "N",
+   "texto": "The Secret Service gave the mystery man a file number. Eight eighty.",
+   "efectos": [
+    [
+     "teclas",
+     0.8,
+     1.0,
+     0.2
+    ],
+    [
+     "sello",
+     3.2,
+     0.7
+    ]
+   ],
+   "sub": "The Secret Service gave the mystery man a file number: 880.",
+   "plano": {
+    "dibujo": "archivo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "D",
+   "texto": "They must think you're a mastermind.",
+   "efectos": [
+    [
+     "pizzi",
+     0.8,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "mapa",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "K",
+   "texto": "I make fifteen dollars a week!",
+   "efectos": [
+    [
+     "moneda",
+     0.7,
+     0.6
+    ]
+   ],
+   "sub": "I make $15 a week!",
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "cocina",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "Then, a fire. The firefighters threw his junk out of the window.",
+   "efectos": [
+    [
+     "sirena",
+     0.3,
+     0.35
+    ],
+    [
+     "cristal",
+     2.6,
+     0.6
+    ],
+    [
+     "cae",
+     2.8,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "fuego",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "N",
+   "texto": "And some kids found the printing plates.",
+   "efectos": [
+    [
+     "bien",
+     1.3,
+     0.5
+    ]
+   ],
+   "despues": 0.05,
+   "plano": {
+    "dibujo": "nieve",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "K",
+   "texto": "Those are mine! I mean... no.",
+   "efectos": [
+    [
+     "susto",
+     0.7,
+     0.5
+    ]
+   ],
+   "despues": 0.15,
+   "plano": {
+    "dibujo": "nieve",
+    "p": {
+     "k": 1
+    },
+    "de": [
+     420,
+     1010,
+     1.06
+    ],
+    "a": [
+     400,
+     1020,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "The judge gave him a year and a day. Plus a fine.",
+   "efectos": [
+    [
+     "mazo",
+     0.7
+    ]
+   ],
+   "plano": {
+    "dibujo": "juez",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "D",
+   "texto": "One dollar.",
+   "efectos": [
+    [
+     "caja",
+     0.3
+    ]
+   ],
+   "sub": "$1.",
+   "despues": 0.3,
+   "plano": {
+    "dibujo": "juez",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     620,
+     950,
+     1.08
+    ],
+    "a": [
+     640,
+     940,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "K",
+   "texto": "Do you take these?",
+   "efectos": [
+    [
+     "platillo",
+     0.95,
+     0.6
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "paga",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  }
+ ]
+}

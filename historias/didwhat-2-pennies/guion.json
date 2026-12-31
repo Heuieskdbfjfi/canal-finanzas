@@ -1,0 +1,459 @@
+{
+ "id": "didwhat-2-pennies",
+ "serie": "He Did What?",
+ "titulo": "He Paid a $2,987 Bill in Pennies",
+ "descripcion": "Lebanon, Virginia (US), January 2017. A man owed $2,987.14 in sales tax on two cars. He was angry with the motor vehicle office (DMV) over a phone call and some phone numbers he couldn't get, so he paid with five wheelbarrows of coins: 298,745 pennies, about 1,600 pounds.\n\nHe paid 11 people $440 to break open the rolls with hammers, and $400 for the wheelbarrows. The counting machines jammed, so the staff counted by hand. It took about seven hours.\n\nSources:\nAssociated Press via Fox News, Jan 13, 2017: https://www.foxnews.com/us/not-pocket-change-man-delivers-298745-pennies-to-dmv\nGlobal News, Jan 16, 2017 (seven hours, the jammed machines, the phone call): https://globalnews.ca/news/3184293/virginia-man-pays-3000-dmv-tax-bill-with-pennies/amp\nCBS News Pittsburgh, Jan 13, 2017 (the weight): https://www.cbsnews.com/pittsburgh/news/man-delivers-300000-pennies-as-payment-to-dmv\n\nThe dialogue is made up.\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "A bill you hate. A: pay it in pennies. B: just pay it.",
+ "etiquetas": [
+  "money",
+  "truestory",
+  "funny"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "estilo": "western",
+  "semilla": 17
+ },
+ "silencios": [
+  [
+   "b",
+   0.0,
+   "c",
+   0.1
+  ],
+  [
+   "n",
+   -0.1,
+   "n",
+   0.5
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "PAID $2,987",
+   "IN PENNIES"
+  ],
+  "resalta": 1,
+  "y": 200
+ },
+ "fin": {
+  "pregunta": "A bill you hate.|You pay it...",
+  "A": "In pennies",
+  "B": "By card",
+  "voz": "Comment A or B.",
+  "tras": 0.15,
+  "seg": 0.55
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "K",
+   "texto": "I'm here to pay my taxes. In pennies!",
+   "efectos": [
+    [
+     "monedas",
+     0.9,
+     0.7
+    ],
+    [
+     "monedas",
+     1.5,
+     0.6
+    ]
+   ],
+   "despues": 0.03,
+   "plano": {
+    "dibujo": "ventanilla",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "D",
+   "texto": "Please tell me it's a small bill.",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "despues": 0.12,
+   "plano": {
+    "dibujo": "ventanilla",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     740,
+     1000,
+     1.08
+    ],
+    "a": [
+     770,
+     1010,
+     1.15
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "It was not. Two thousand, nine hundred eighty-seven dollars.",
+   "efectos": [
+    [
+     "cuenta",
+     0.9,
+     0.5
+    ],
+    [
+     "pum",
+     2.6,
+     0.7
+    ]
+   ],
+   "sub": "It was not. $2,987.",
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "monton",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "Almost three hundred thousand pennies. In five wheelbarrows.",
+   "efectos": [
+    [
+     "monedas",
+     0.6,
+     0.6
+    ],
+    [
+     "golpe",
+     2.1,
+     0.4
+    ],
+    [
+     "golpe",
+     2.27,
+     0.4
+    ],
+    [
+     "golpe",
+     2.44,
+     0.4
+    ],
+    [
+     "golpe",
+     2.6100000000000003,
+     0.4
+    ],
+    [
+     "golpe",
+     2.7800000000000002,
+     0.4
+    ]
+   ],
+   "sub": "Almost 300,000 pennies. In 5 wheelbarrows.",
+   "plano": {
+    "dibujo": "carretillas",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "D",
+   "texto": "Why?",
+   "efectos": [
+    [
+     "pizzi",
+     0.1,
+     0.6
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "porque",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "K",
+   "texto": "I called your office, and spent an hour on hold!",
+   "efectos": [
+    [
+     "telefono",
+     0.1,
+     0.35
+    ],
+    [
+     "reloj",
+     1.5,
+     0.4
+    ]
+   ],
+   "sub": "I called your office, and spent an hour on hold!",
+   "plano": {
+    "dibujo": "espera",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "But pennies come in rolls. So he hired eleven people, with hammers.",
+   "efectos": [
+    [
+     "golpe",
+     2.0,
+     0.6
+    ],
+    [
+     "golpe",
+     2.35,
+     0.6
+    ],
+    [
+     "golpe",
+     2.7,
+     0.6
+    ],
+    [
+     "golpe",
+     3.05,
+     0.6
+    ]
+   ],
+   "sub": "But pennies come in rolls. So he hired 11 people, with hammers.",
+   "plano": {
+    "dibujo": "martillos",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "D",
+   "texto": "How much was that?",
+   "efectos": [
+    [
+     "papel",
+     0.1,
+     0.5,
+     0.15
+    ]
+   ],
+   "plano": {
+    "dibujo": "recibo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "K",
+   "texto": "Four hundred forty dollars. Plus four hundred for the wheelbarrows.",
+   "efectos": [
+    [
+     "caja",
+     0.9
+    ],
+    [
+     "caja",
+     2.9
+    ]
+   ],
+   "sub": "$440. Plus $400 for the wheelbarrows.",
+   "plano": {
+    "dibujo": "recibo",
+    "p": {
+     "k": 1
+    },
+    "de": [
+     540,
+     980,
+     1.05
+    ],
+    "a": [
+     540,
+     990,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "At the office, the counting machines jammed. So they counted by hand. For seven hours.",
+   "efectos": [
+    [
+     "alarma",
+     1.1,
+     0.3
+    ],
+    [
+     "explota",
+     1.7,
+     0.35
+    ],
+    [
+     "reloj",
+     4.1,
+     0.4
+    ]
+   ],
+   "sub": "At the office, the counting machines jammed. So they counted by hand. For 7 hours.",
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "maquina",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "D",
+   "texto": "You spent eight hundred forty dollars to annoy me.",
+   "efectos": [
+    [
+     "sello",
+     1.6,
+     0.5
+    ]
+   ],
+   "sub": "You spent $840 to annoy me.",
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "cuentas",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "n",
+   "voz": "K",
+   "texto": "Worth every penny.",
+   "efectos": [
+    [
+     "platillo",
+     1.0,
+     0.6
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "cuentas",
+    "p": {
+     "k": 1
+    },
+    "de": [
+     400,
+     1020,
+     1.08
+    ],
+    "a": [
+     380,
+     1030,
+     1.16
+    ]
+   }
+  }
+ ]
+}

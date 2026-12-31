@@ -62,6 +62,8 @@ En todas, Nickel elige una cosa y Dime la otra antes del segundo 3. La fuente de
 | This dollar says «Wahsington». It worked for ten years. | «Mister 880», Nueva York, 1938-1948: billetes falsos de un dólar tan malos que nadie los miraba. Un año y un día, y un dólar de multa | https://numismatics.org/kings-of-counterfeiting/ y https://www.snopes.com/fact-check/mister-880/ · No explicar cómo se falsifica |
 | They're fixing a fence. They're standing on half a million dollars. | New Forest (Inglaterra), 2020: 70 monedas de los Tudor en un jardín; vendidas el 5-11-2025 por 403.100 francos suizos. ¿Decirlo o callarse? | https://www.smithsonianmag.com/smart-news/a-family-found-these-rare-tudor-coins-buried-in-their-backyard-now-the-trove-is-heading-to-the-auction-block-180987561/ y https://news.justcollecting.com/flowerbed-find-of-tudor-coins-the-new-forest-hoard-sells-for-nearly-400000/ · Falta comprobar la ley inglesa de tesoros |
 
+**Hechas el 31-12-2026 las seis de estas dos tablas** (didwhat-1-dollar, didwhat-2-pennies, didwhat-3-880, whatif-3-fence, pick-4-phone, nudge-3-popcorn; salen del 2 al 4-1-2027). **No quedan ideas medidas: medir otras antes del siguiente encargo.** El 31-12-2026 la producción no pudo abrir YouTube: la red de la nube lo tiene cerrado (error 403 del permiso de red, no de YouTube).
+
 Las de antes. Hechas: monedas de los juegos, Ponzi, cien billones, Monopoly, préstamos rápidos y Capone.
 
 | Primera frase | Tema | Para empezar, y cuidado |

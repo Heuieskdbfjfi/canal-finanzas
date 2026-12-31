@@ -1,0 +1,418 @@
+{
+ "id": "didwhat-1-dollar",
+ "serie": "He Did What?",
+ "titulo": "He Robbed a Bank for $1. Then He Sat Down.",
+ "descripcion": "In June 2011, a 59-year-old man in Gastonia, North Carolina (US) handed a bank teller a note asking for one dollar. Then he sat down and waited for the police.\n\nHe had no job, no health insurance and a growth on his chest, and he said he wanted to be treated in prison. He hoped for three years. The charge was larceny from a person, not bank robbery. After about a year in jail he pleaded guilty to misdemeanor larceny and was released with time served. In jail he learned that he did not have the cancer he feared.\n\nSources:\nNPR, Jun 21, 2011 (the note, the wait, the charge): https://www.npr.org/sections/thetwo-way/2011/06/21/137316604/man-says-he-tried-to-rob-bank-of-1-to-get-health-care-in-prison\nABC11 (no insurance, the growth on his chest): https://abc11.com/archive/8203913\nWBTV, Jul 6, 2012 (the plea, the release, no cancer): https://www.wbtv.com/story/18967542/man-who-robbed-bank-for-free-helalthcare-released\n\nThis is a true story, not an idea. The dialogue is made up.\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "One dollar and a chair. A: a robbery. B: a cry for help.",
+ "etiquetas": [
+  "money",
+  "truestory",
+  "history"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "estilo": "atraco",
+  "semilla": 21
+ },
+ "silencios": [
+  [
+   "f",
+   0.0,
+   "g",
+   0.1
+  ],
+  [
+   "l",
+   0.2,
+   "l",
+   3.2
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "BANK ROBBERY",
+   "FOR $1"
+  ],
+  "resalta": 1,
+  "y": 200
+ },
+ "fin": {
+  "pregunta": "One dollar|and a chair.",
+  "A": "A robbery",
+  "B": "A cry for help",
+  "voz": "Comment A or B.",
+  "tras": 0.15,
+  "seg": 0.55
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "K",
+   "texto": "This is a robbery! Give me one dollar!",
+   "efectos": [
+    [
+     "susto",
+     0.05,
+     0.5
+    ],
+    [
+     "pizzi",
+     1.9,
+     0.6
+    ]
+   ],
+   "sub": "This is a robbery! Give me $1!",
+   "despues": 0.03,
+   "plano": {
+    "dibujo": "atraco",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "D",
+   "texto": "One? The pen costs more.",
+   "efectos": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "boli",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "N",
+   "texto": "This really happened. The note said: please only give me one dollar.",
+   "efectos": [
+    [
+     "papel",
+     0.2,
+     0.6,
+     0.15
+    ],
+    [
+     "ding",
+     3.1,
+     0.4
+    ]
+   ],
+   "sub": "This really happened. The note said: please only give me one dollar.",
+   "despues": 0.12,
+   "plano": {
+    "dibujo": "nota",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "K",
+   "texto": "Now I'll sit here and wait for the police.",
+   "efectos": [
+    [
+     "golpe",
+     0.9,
+     0.6
+    ],
+    [
+     "reloj",
+     1.3,
+     0.35
+    ]
+   ],
+   "plano": {
+    "dibujo": "silla",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "D",
+   "texto": "That's not how robberies work.",
+   "efectos": [
+    [
+     "platillo",
+     1.5,
+     0.4
+    ]
+   ],
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "silla",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     700,
+     1010,
+     1.08
+    ],
+    "a": [
+     740,
+     1020,
+     1.16
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "N",
+   "texto": "But he had no job, no health insurance, and a growth on his chest.",
+   "efectos": [
+    [
+     "pop",
+     0.8
+    ],
+    [
+     "pop",
+     1.7,
+     0.35,
+     360
+    ],
+    [
+     "pop",
+     3.0,
+     0.35,
+     300
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "motivo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "In prison, a doctor would see him.",
+   "efectos": [
+    [
+     "puerta",
+     0.4,
+     0.6
+    ]
+   ],
+   "plano": {
+    "dibujo": "plan",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "K",
+   "texto": "I'd like three years, please.",
+   "efectos": [
+    [
+     "mensaje",
+     0.3
+    ]
+   ],
+   "sub": "I'd like 3 years, please.",
+   "plano": {
+    "dibujo": "plan",
+    "p": {
+     "k": 1
+    },
+    "de": [
+     500,
+     1010,
+     1.06
+    ],
+    "a": [
+     480,
+     1020,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "D",
+   "texto": "For one dollar? That's not even bank robbery.",
+   "efectos": [
+    [
+     "sello",
+     1.9,
+     0.7
+    ]
+   ],
+   "sub": "For $1? That's not even bank robbery.",
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "cargo",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "N",
+   "texto": "The charge was larceny. He spent about a year in jail.",
+   "efectos": [
+    [
+     "portazo",
+     0.9,
+     0.6
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "celda",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "And in there, he found out it wasn't cancer.",
+   "efectos": [
+    [
+     "arpa",
+     1.5,
+     0.5
+    ]
+   ],
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "medico",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "D",
+   "texto": "So the checkup cost one dollar. And one year.",
+   "efectos": [
+    [
+     "caja",
+     1.3
+    ],
+    [
+     "grave",
+     2.0,
+     0.5
+    ]
+   ],
+   "sub": "So the checkup cost $1. And 1 year.",
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "cuenta",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  }
+ ]
+}
