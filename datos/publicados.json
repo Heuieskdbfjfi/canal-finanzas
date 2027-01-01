@@ -225,5 +225,29 @@
   "youtube": "jS5E0NLt-ws",
   "musica": "trap",
   "final": "bucle"
+ },
+ {
+  "id": "oops-5-oily",
+  "serie": "Expensive Oops",
+  "titulo": "He Paid a Worker in Oily Pennies. Bad Idea.",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-05 17:00",
+  "giro": "el jefe paga en centavos con aceite y acaba debiendo casi 40.000 en horas extra; vuelve con la carretilla",
+  "youtube": null,
+  "musica": "funk",
+  "final": "bucle",
+  "nota": "Tema medido el 29-12 (pagar con monedas, media 790)."
+ },
+ {
+  "id": "didwhat-4-wall",
+  "serie": "He Did What?",
+  "titulo": "They Found $182,000 in a Wall. Then They Argued.",
+  "buffer": null,
+  "estado": "LISTO PARA STUDIO 2027-01-05 22:00",
+  "giro": "por pelear entre el 10 y el 40 %, aparecen 21 herederos y cobra menos que el 10 %",
+  "youtube": null,
+  "musica": "mambo",
+  "final": "corto",
+  "nota": "Tema medido el 29-12 (encontrar un tesoro, media 100-860)."
  }
 ]

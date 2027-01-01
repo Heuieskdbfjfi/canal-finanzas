@@ -64,6 +64,8 @@ En todas, Nickel elige una cosa y Dime la otra antes del segundo 3. La fuente de
 
 **Hechas el 31-12-2026 las seis de estas dos tablas** (didwhat-1-dollar, didwhat-2-pennies, didwhat-3-880, whatif-3-fence, pick-4-phone, nudge-3-popcorn; salen del 2 al 4-1-2027). **No quedan ideas medidas: medir otras antes del siguiente encargo.** El 31-12-2026 la producción no pudo abrir YouTube: la red de la nube lo tiene cerrado (error 403 del permiso de red, no de YouTube).
 
+**1-1-2027:** YouTube sigue cerrado desde la nube. Hechas dos historias nuevas dentro de temas ya medidos: oops-5-oily (pagar con monedas) y didwhat-4-wall (encontrar dinero). Medir ideas nuevas desde el ordenador de Artur, o abrir www.youtube.com en los permisos de red. El próximo largo, a partir del 5-1-2027.
+
 Las de antes. Hechas: monedas de los juegos, Ponzi, cien billones, Monopoly, préstamos rápidos y Capone.
 
 | Primera frase | Tema | Para empezar, y cuidado |

@@ -1,0 +1,503 @@
+{
+ "id": "didwhat-4-wall",
+ "serie": "He Did What?",
+ "titulo": "They Found $182,000 in a Wall. Then They Argued.",
+ "descripcion": "In 2006, a contractor in Ohio (US) opened a bathroom wall and found old cash. With more hidden nearby, it came to $182,000. The homeowner offered him 10%. He wanted 40%.\n\nAfter a newspaper told the story in December 2007, 21 descendants of the man who hid the money went to court. Most of it had been in envelopes with his name on them. By then only about $25,000 was left. The homeowner said she spent about $14,000 on a trip to Hawaii and that about $60,000 was stolen from a shoebox. In the end the contractor's share was about $5,400, and half of it went to his lawyer. 10% of $182,000 would have been $18,200.\n\nRules about found money change from place to place.\n\nSources:\nAssociated Press in The Daily Herald, Nov 8, 2008 (the find, the offers, Hawaii, the shoebox, 21 descendants): https://heraldnet.com/news/contractor-homeowner-share-failure-instead-of-windfall\nABA Journal (the envelopes, the money left, the split): https://www.abajournal.com/news/article/contractor_gets_little_money_in_dispute_over_cash_in_homeowners_walls\nCleveland Magazine (the final payment and the lawyer's half): https://clevelandmagazine.com/articles/found-and-lost/\n\nThis is a true story. The dialogue is made up.\n\nEducational content. Not financial advice.\nComputer-made animation. The voices in this video are AI-generated (Supertonic 3).",
+ "comentario": "You find cash in someone else's wall. A: ask for 40%. B: take the 10%.",
+ "etiquetas": [
+  "money",
+  "truestory",
+  "treasure"
+ ],
+ "voces": {
+  "N": 5,
+  "K": 6,
+  "D": 3
+ },
+ "vel": {
+  "N": 1.1,
+  "K": 1.05,
+  "D": 1.1
+ },
+ "musica": {
+  "estilo": "mambo",
+  "semilla": 38
+ },
+ "silencios": [
+  [
+   "g",
+   1.0,
+   "h",
+   0.15
+  ]
+ ],
+ "miniatura": {
+  "dibujo": "mini",
+  "lineas": [
+   "$182,000",
+   "IN A WALL"
+  ],
+  "resalta": 0,
+  "y": 200
+ },
+ "fin": {
+  "pregunta": "You find cash|in someone's wall.",
+  "A": "Ask for 40%",
+  "B": "Take the 10%",
+  "voz": "Comment A or B.",
+  "tras": 0.15,
+  "seg": 0.55
+ },
+ "lineas": [
+  {
+   "id": "a",
+   "voz": "K",
+   "texto": "There's cash in your wall!",
+   "efectos": [
+    [
+     "golpe",
+     0.0,
+     0.9
+    ],
+    [
+     "billetes",
+     0.35,
+     0.8
+    ]
+   ],
+   "despues": 0.03,
+   "plano": {
+    "dibujo": "muro",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "b",
+   "voz": "D",
+   "texto": "Nice! You get ten percent.",
+   "efectos": [
+    [
+     "ding",
+     0.1,
+     0.4
+    ]
+   ],
+   "sub": "Nice! You get 10%.",
+   "despues": 0.03,
+   "plano": {
+    "dibujo": "muro",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     760,
+     1030,
+     1.1
+    ],
+    "a": [
+     790,
+     1040,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "voz": "K",
+   "texto": "I want forty!",
+   "efectos": [
+    [
+     "susto",
+     0.1,
+     0.5
+    ]
+   ],
+   "sub": "I want 40!",
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "pide",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "voz": "N",
+   "texto": "It was a hundred eighty-two thousand dollars, hidden in a bathroom for decades.",
+   "efectos": [
+    [
+     "cuenta",
+     0.3,
+     0.5
+    ],
+    [
+     "pum",
+     1.9,
+     0.7
+    ]
+   ],
+   "sub": "It was $182,000, hidden in a bathroom for decades.",
+   "plano": {
+    "dibujo": "cajas",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "voz": "D",
+   "texto": "Ten.",
+   "efectos": [
+    [
+     "golpe",
+     0.05,
+     0.7
+    ]
+   ],
+   "sub": "10.",
+   "despues": 0.02,
+   "plano": {
+    "dibujo": "pulso",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "voz": "K",
+   "texto": "Forty!",
+   "efectos": [
+    [
+     "golpe",
+     0.05,
+     0.9
+    ]
+   ],
+   "sub": "40!",
+   "despues": 0.05,
+   "plano": {
+    "dibujo": "pulso",
+    "p": {
+     "k": 1
+    },
+    "de": [
+     420,
+     1010,
+     1.08
+    ],
+    "a": [
+     400,
+     1020,
+     1.14
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "voz": "N",
+   "texto": "They argued so long that it got into the newspaper.",
+   "efectos": [
+    [
+     "papel",
+     0.3,
+     0.7,
+     0.15
+    ],
+    [
+     "orquesta",
+     1.9,
+     0.5
+    ]
+   ],
+   "despues": 0.2,
+   "plano": {
+    "dibujo": "diario",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "h",
+   "voz": "N",
+   "texto": "And then the old owner's family showed up. All twenty-one of them.",
+   "efectos": [
+    [
+     "puerta",
+     0.4,
+     0.6
+    ],
+    [
+     "gente",
+     1.9,
+     0.4
+    ],
+    [
+     "bocina",
+     2.6,
+     0.4
+    ]
+   ],
+   "sub": "And then the old owner's family showed up. All 21 of them.",
+   "plano": {
+    "dibujo": "familia",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "i",
+   "voz": "K",
+   "texto": "Who says it's theirs?",
+   "efectos": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "plano": {
+    "dibujo": "sobre",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "j",
+   "voz": "D",
+   "texto": "His name is on the envelopes.",
+   "efectos": [
+    [
+     "sello",
+     0.5,
+     0.6
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "sobre",
+    "p": {
+     "d": 1
+    },
+    "de": [
+     600,
+     1000,
+     1.06
+    ],
+    "a": [
+     620,
+     1000,
+     1.13
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "voz": "N",
+   "texto": "By then, most of it was gone. She said some went on a trip to Hawaii.",
+   "efectos": [
+    [
+     "vuelo",
+     0.5,
+     0.4
+    ],
+    [
+     "arpa",
+     2.2,
+     0.5
+    ]
+   ],
+   "plano": {
+    "dibujo": "hawai",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "l",
+   "voz": "D",
+   "texto": "And some got stolen. From my shoebox.",
+   "efectos": [
+    [
+     "trombon",
+     1.9,
+     0.35
+    ]
+   ],
+   "plano": {
+    "dibujo": "zapatos",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "m",
+   "voz": "K",
+   "texto": "You kept it in a shoebox?",
+   "efectos": [
+    [
+     "boing",
+     0.9,
+     0.5
+    ]
+   ],
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "zapatos",
+    "p": {
+     "k": 1
+    },
+    "de": [
+     330,
+     1010,
+     1.1
+    ],
+    "a": [
+     310,
+     1020,
+     1.18
+    ]
+   }
+  },
+  {
+   "id": "n",
+   "voz": "N",
+   "texto": "He got about five thousand dollars. Half went to his lawyer.",
+   "efectos": [
+    [
+     "caja",
+     0.9
+    ],
+    [
+     "rasga",
+     2.2,
+     0.5
+    ]
+   ],
+   "sub": "He got about $5,000. Half went to his lawyer.",
+   "despues": 0.1,
+   "plano": {
+    "dibujo": "reparto",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  },
+  {
+   "id": "o",
+   "voz": "D",
+   "texto": "Ten percent was over eighteen thousand.",
+   "efectos": [
+    [
+     "pum",
+     1.2,
+     0.6
+    ]
+   ],
+   "sub": "10% was over $18,000.",
+   "despues": 0.25,
+   "plano": {
+    "dibujo": "resta",
+    "p": {},
+    "de": [
+     540,
+     1000,
+     1.0
+    ],
+    "a": [
+     540,
+     1020,
+     1.06
+    ]
+   }
+  }
+ ]
+}
